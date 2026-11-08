@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-08 — BFF’27 checkout: discount codes
+
+- `/27/` checkout dialog: a small "Have a code?" field. The price per ticket updates as soon as a valid code is typed, and the invoice uses that price. A link with `?code=…` opens the dialog with the code already filled in. Codes work only in this form, not with the Lightning address or zaps.
+- Needs the matching bff-tickets Worker version: deploy the Worker first, then publish this.
+
 ## 2026-11-08 — BFF’27 early-bird tickets on sale
 
 - `/27/`: `bff27_tickets_api` is set, so both ticket buttons open the Lightning checkout (55,555 sats, until 31 December 2026). The tickets section says the early bird is on sale and lists the two other ways to pay: a Lightning address and a Nostr zap, each with the e-mail in the note. On-chain is no longer listed, the checkout does not take it.

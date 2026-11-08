@@ -5645,6 +5645,14 @@ button.bff27-btn:disabled { cursor:not-allowed; }
 .bff27-checkout-form select, .bff27-checkout-form input { min-height:44px; padding:var(--space-xs) var(--space-sm); border:1px solid var(--color-ink); border-radius:var(--radius-control); background:oklch(99% 0.005 92); color:var(--color-ink); font:inherit; }
 .bff27-checkout-form .bff27-btn { margin-top:var(--space-sm); justify-self:start; min-height:44px; }
 .bff27-checkout-note { font-size:var(--text-sm); color:var(--color-muted); }
+.bff27-checkout-code > * + * { margin-top:var(--space-xs); }
+.bff27-checkout-code label { display:block; }
+.bff27-checkout-code input { display:block; width:100%; box-sizing:border-box; }
+.bff27-checkout-code { margin-top:var(--space-xs); }
+.bff27-checkout-code summary { padding:.8rem 0; cursor:pointer; font-size:var(--text-sm); text-decoration:underline; text-underline-offset:.2em; }
+.bff27-checkout-code[open] summary { text-decoration:none; color:var(--color-muted); }
+.bff27-checkout-code input { text-transform:uppercase; letter-spacing:.06em; }
+.bff27-checkout-code .bff27-checkout-note { margin:0; }
 .bff27-checkout-error { color:oklch(45% 0.17 27); font-size:var(--text-sm); }
 .bff27-checkout-status { margin-top:var(--space-md); font-family:var(--font-display); letter-spacing:.04em; }
 .bff27-checkout-form + .bff27-checkout-note { margin-top:var(--space-md); }

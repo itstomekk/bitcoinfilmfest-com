@@ -13,6 +13,10 @@
   var type = null;
   var dialog = null;
   var pollTimer = null;
+  // ?code=PLEBS21 in the page link pre-fills the discount code. The server sets every price.
+  var urlCode = '';
+  try { urlCode = (new URLSearchParams(location.search).get('code') || '').trim().toUpperCase().slice(0, 32); } catch (e) {}
+  var last = { qty: '1', email: '', npub: '', code: urlCode };
 
   function el(tag, attrs, children) {
     var node = document.createElement(tag);
@@ -80,26 +84,70 @@
   }
 
   function showForm(error) {
+    var unit = type.priceSats;
     var qty = el('select', { name: 'qty', id: 'bff27-qty' }, [1, 2, 3, 4].map(function (n) {
-      return el('option', { value: String(n), text: n + (n === 1 ? ' ticket' : ' tickets') + ' · ' + sats(n * type.priceSats) });
+      return el('option', { value: String(n), text: n + (n === 1 ? ' ticket' : ' tickets') + ' · ' + sats(n * unit) });
     }));
+    function relabel() {
+      Array.prototype.forEach.call(qty.options, function (o) {
+        var n = Number(o.value);
+        o.textContent = n + (n === 1 ? ' ticket' : ' tickets') + ' · ' + sats(n * unit);
+      });
+    }
     var contact = el('input', { name: 'email', id: 'bff27-contact', type: 'email', required: 'required', autocomplete: 'email',
       inputmode: 'email', placeholder: 'you@example.com', maxlength: '254' });
     var npub = el('input', { name: 'npub', id: 'bff27-npub', type: 'text', autocomplete: 'off', spellcheck: 'false',
       placeholder: 'npub1…', maxlength: '80' });
+    var code = el('input', { name: 'code', id: 'bff27-code', type: 'text', autocomplete: 'off', spellcheck: 'false',
+      autocapitalize: 'characters', placeholder: 'CODE', maxlength: '32' });
+    var codeNote = el('p', { 'class': 'bff27-checkout-note', 'aria-live': 'polite' });
+    var codeBox = el('details', { 'class': 'bff27-checkout-code' }, [
+      el('summary', { text: 'Have a code?' }),
+      el('label', { 'for': 'bff27-code', text: 'Discount code' }), code, codeNote
+    ]);
+    qty.value = last.qty; contact.value = last.email; npub.value = last.npub; code.value = last.code;
+    if (code.value) codeBox.open = true;
+    var checkTimer = null, checkSeq = 0;
+    function checkCode() {
+      clearTimeout(checkTimer);
+      var value = code.value.trim();
+      var seq = ++checkSeq;
+      if (!value) { unit = type.priceSats; relabel(); codeNote.textContent = ''; return; }
+      checkTimer = setTimeout(function () {
+        codeNote.textContent = 'Checking code…';
+        fetch(api + '/api/codes/check', { method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ type: type.id, qty: Number(qty.value), code: value }) })
+          .then(function (r) { return r.json(); })
+          .then(function (res) {
+            if (seq !== checkSeq) return;
+            unit = res.ok ? res.unitSats : type.priceSats;
+            relabel();
+            codeNote.textContent = res.ok
+              ? 'Code ' + res.code + ': ' + sats(res.unitSats) + ' per ticket instead of ' + sats(res.listSats) + '.'
+              : (res.error || 'That code does not work.');
+          })
+          .catch(function () { if (seq === checkSeq) codeNote.textContent = 'Could not check the code. It is checked again when you order.'; });
+      }, 400);
+    }
+    code.addEventListener('input', checkCode);
+    qty.addEventListener('change', function () { if (code.value.trim()) checkCode(); });
+    if (code.value) checkCode();
     var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Get Lightning invoice' });
     var form = el('form', { 'class': 'bff27-checkout-form' }, [
       el('label', { 'for': 'bff27-qty', text: 'How many' }), qty,
       el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact,
       el('label', { 'for': 'bff27-npub', text: 'npub (optional)' }), npub,
+      codeBox,
       el('p', { 'class': 'bff27-checkout-note', text: 'We use your e-mail only for your ticket and the festival. With an npub you also get the ticket as a Nostr DM.' }),
       error ? el('p', { 'class': 'bff27-checkout-error', role: 'alert', text: error }) : null,
       submit
     ]);
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      var payload = { type: type.id, qty: Number(qty.value), email: contact.value.trim() };
-      if (npub.value.trim()) payload.npub = npub.value.trim();
+      last = { qty: qty.value, email: contact.value.trim(), npub: npub.value.trim(), code: code.value.trim() };
+      var payload = { type: type.id, qty: Number(qty.value), email: last.email };
+      if (last.npub) payload.npub = last.npub;
+      if (last.code) payload.code = last.code;
       submit.disabled = true;
       submit.textContent = 'Creating invoice…';
       fetch(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })
@@ -108,7 +156,7 @@
         .catch(function () { showForm('Network error. Try again.'); });
     });
     var zap = type.zaps && type.lightningAddress
-      ? el('p', { 'class': 'bff27-checkout-note', text: 'On Nostr? Zap ' + sats(type.priceSats) + ' per ticket to ' + type.lightningAddress + ' with your e-mail in the zap note.' })
+      ? el('p', { 'class': 'bff27-checkout-note', text: 'On Nostr? Zap ' + sats(type.priceSats) + ' per ticket to ' + type.lightningAddress + ' with your e-mail in the zap note. Codes work only in this form.' })
       : null;
     show([form, zap]);
     contact.focus();
