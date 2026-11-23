@@ -28,15 +28,51 @@
     return node;
   }
   function sats(n) { return Number(n).toLocaleString('en-US') + ' sats'; }
-  function remember(url) {
+  function safeTicketUrl(value) {
+    try {
+      var u = new URL(value), base = new URL(api);
+      if (u.protocol !== 'https:' || u.origin !== base.origin || u.username || u.password || u.search || u.hash || !/^\/t\/[a-f0-9]{32}$/.test(u.pathname)) return null;
+      return u.href;
+    } catch (e) { return null; }
+  }
+  function safeQr(value, pattern) {
+    try {
+      var u = new URL(value), base = new URL(api);
+      if (u.protocol !== 'https:' || u.origin !== base.origin || u.username || u.password || u.search || u.hash || !pattern.test(u.pathname)) return null;
+      return u.href;
+    } catch (e) { return null; }
+  }
+  function renderSaved() {
+    var container = document.getElementById('bff27-saved-tickets');
+    if (!container) return;
+    container.textContent = '';
     try {
       var list = JSON.parse(localStorage.getItem('bff27-tickets') || '[]');
+      if (!Array.isArray(list)) return;
+      var urls = list.map(safeTicketUrl).filter(function (u, i, a) { return u && a.indexOf(u) === i; }).slice(-10);
+      if (!urls.length) return;
+      container.appendChild(el('h3', { text: 'Your saved ticket links' }));
+      container.appendChild(el('p', { text: 'These links are saved in this browser only. Bookmark them and keep them private.' }));
+      urls.forEach(function (url, i) {
+        container.appendChild(el('p', {}, [el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: 'Open ticket page ' + (i + 1) })]));
+      });
+    } catch (e) {}
+  }
+  function remember(url) {
+    url = safeTicketUrl(url);
+    if (!url) return;
+    try {
+      var list = JSON.parse(localStorage.getItem('bff27-tickets') || '[]');
+      if (!Array.isArray(list)) list = [];
       if (list.indexOf(url) === -1) list.push(url);
       localStorage.setItem('bff27-tickets', JSON.stringify(list.slice(-10)));
+      renderSaved();
     } catch (e) {}
   }
 
   function setButtons(label, enabled) {
+    var saleStatus = document.getElementById('bff27-sale-status');
+    if (saleStatus) saleStatus.textContent = enabled ? 'Tickets available · ' + sats(type.priceSats) : label + '. For help, write to hello@bitcoinfilmfest.com.';
     buttons.forEach(function (b) {
       // A button may keep its own label when selling (data-label), e.g. the stub,
       // which already shows the price above it.
@@ -46,14 +82,14 @@
     });
   }
 
-  fetch(api + '/api/types').then(function (r) { return r.json(); }).then(function (data) {
+  fetch(api + '/api/types').then(function (r) { if (!r.ok) throw new Error('unavailable'); return r.json(); }).then(function (data) {
     type = (data.types || [])[0] || null;
-    if (!type) { setButtons('Tickets coming soon', false); return; }
+    if (!type) { setButtons('Checkout unavailable', false); return; }
     if (!type.onSale) { setButtons(type.remaining === 0 ? 'Sold out' : 'Sales closed', false); return; }
     type.lightningAddress = data.lightningAddress;
     type.zaps = data.zaps;
     setButtons('Buy · ' + sats(type.priceSats), true);
-  }).catch(function () { setButtons('Tickets coming soon', false); });
+  }).catch(function () { setButtons('Checkout unavailable', false); });
 
   function body() { return dialog.querySelector('.bff27-checkout-body'); }
   function show(nodes) {
@@ -73,7 +109,7 @@
         el('button', { type: 'button', 'class': 'bff27-checkout-close', 'aria-label': 'Close', text: '×' }),
         el('p', { 'class': 'bff27-section-label', text: 'BFF’27 · tickets' }),
         el('h2', { id: 'bff27-checkout-title', text: type.name }),
-        el('div', { 'class': 'bff27-checkout-body', 'aria-live': 'polite' })
+        el('div', { 'class': 'bff27-checkout-body' })
       ]);
       dialog.querySelector('.bff27-checkout-close').addEventListener('click', close);
       dialog.addEventListener('cancel', function () { clearTimeout(pollTimer); });
@@ -81,6 +117,7 @@
     }
     showForm();
     dialog.showModal();
+    dialog.querySelector('#bff27-contact').focus();
   }
 
   function showForm(error) {
@@ -107,9 +144,10 @@
     ]);
     qty.value = last.qty; contact.value = last.email; npub.value = last.npub; code.value = last.code;
     if (code.value) codeBox.open = true;
-    var checkTimer = null, checkSeq = 0;
+    var checkTimer = null, checkSeq = 0, verifiedCode = '';
     function checkCode() {
       clearTimeout(checkTimer);
+      verifiedCode = '';
       var value = code.value.trim();
       var seq = ++checkSeq;
       if (!value) { unit = type.priceSats; relabel(); codeNote.textContent = ''; return; }
@@ -121,6 +159,7 @@
           .then(function (res) {
             if (seq !== checkSeq) return;
             unit = res.ok ? res.unitSats : type.priceSats;
+            if (res.ok && Number.isFinite(Number(res.unitSats)) && Number(res.unitSats) > 0) verifiedCode = value;
             relabel();
             codeNote.textContent = res.ok
               ? 'Code ' + res.code + ': ' + sats(res.unitSats) + ' per ticket instead of ' + sats(res.listSats) + '.'
@@ -133,78 +172,100 @@
     qty.addEventListener('change', function () { if (code.value.trim()) checkCode(); });
     if (code.value) checkCode();
     var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Get Lightning invoice' });
+    var formError = el('p', { 'class': 'bff27-checkout-error', role: 'alert', text: error || '' });
     var form = el('form', { 'class': 'bff27-checkout-form' }, [
       el('label', { 'for': 'bff27-qty', text: 'How many' }), qty,
       el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact,
       el('label', { 'for': 'bff27-npub', text: 'npub (optional)' }), npub,
       codeBox,
-      el('p', { 'class': 'bff27-checkout-note', text: 'We use your e-mail only for your ticket and the festival. With an npub you also get the ticket as a Nostr DM.' }),
-      error ? el('p', { 'class': 'bff27-checkout-error', role: 'alert', text: error }) : null,
+      el('p', { 'class': 'bff27-checkout-note', text: 'We collect your e-mail to contact you about your ticket. Order details, including your e-mail, are shared with the festival team through Telegram. A provided npub is used to send a Nostr DM. Save your ticket link: e-mail delivery is not available.' }),
+      formError,
       submit
     ]);
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       last = { qty: qty.value, email: contact.value.trim(), npub: npub.value.trim(), code: code.value.trim() };
+      if (last.code && last.code !== verifiedCode) { formError.textContent = 'Check the code before ordering, or remove it to continue without a code.'; return; }
       var payload = { type: type.id, qty: Number(qty.value), email: last.email };
       if (last.npub) payload.npub = last.npub;
       if (last.code) payload.code = last.code;
       submit.disabled = true;
       submit.textContent = 'Creating invoice…';
       fetch(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })
-        .then(function (r) { return r.json(); })
-        .then(function (order) { if (order.ok) showInvoice(order); else showForm(order.error || 'Something went wrong. Try again.'); })
-        .catch(function () { showForm('Network error. Try again.'); });
+        .then(function (r) { if (r.status >= 500) throw new Error('unavailable'); return r.json(); })
+        .then(function (order) {
+          if (!order.ok) { showForm(order.error || 'Something went wrong. Try again.'); return; }
+          if (last.code && Number(order.amountSats) !== Number(unit) * Number(qty.value)) { showForm('The code price could not be confirmed. Do not pay; contact hello@bitcoinfilmfest.com.'); return; }
+          showInvoice(order);
+        })
+        .catch(function () { showForm('Checkout is having trouble. Try again shortly or write to hello@bitcoinfilmfest.com.'); });
     });
-    var zap = type.zaps && type.lightningAddress
-      ? el('p', { 'class': 'bff27-checkout-note', text: 'On Nostr? Zap ' + sats(type.priceSats) + ' per ticket to ' + type.lightningAddress + ' with your e-mail in the zap note. Codes work only in this form.' })
-      : null;
-    show([form, zap]);
-    contact.focus();
+    show([form]);
+    if (dialog.open) contact.focus();
   }
 
   function showInvoice(order) {
+    var ticketUrl = safeTicketUrl(order.ticketUrl);
+    if (!ticketUrl) { showForm('Could not create a safe ticket link. Please write to hello@bitcoinfilmfest.com before paying.'); return; }
     var copy = el('button', { type: 'button', 'class': 'bff27-btn bff27-btn--ghost', text: 'Copy invoice' });
+    var invoice = el('input', { id: 'bff27-invoice', readonly: 'readonly', value: order.paymentRequest });
     copy.addEventListener('click', function () {
-      navigator.clipboard.writeText(order.paymentRequest).then(function () { copy.textContent = 'Copied'; });
+      if (!navigator.clipboard || !navigator.clipboard.writeText) { invoice.focus(); invoice.select(); copy.textContent = 'Select and copy invoice'; return; }
+      navigator.clipboard.writeText(order.paymentRequest).then(function () { copy.textContent = 'Copied'; }).catch(function () { invoice.focus(); invoice.select(); copy.textContent = 'Select and copy invoice'; });
     });
-    var status = el('p', { 'class': 'bff27-checkout-status', text: 'Waiting for payment…' });
+    var status = el('p', { 'class': 'bff27-checkout-status', role: 'status', tabindex: '-1', text: 'Waiting for payment…' });
+    var invoiceQr = safeQr(order.invoiceQr, /^\/api\/orders\/[a-f0-9]{32}\/invoice\.svg$/);
     show([
       el('p', { text: sats(order.amountSats) + ' · scan with any Lightning wallet.' }),
-      el('img', { 'class': 'bff27-checkout-qr', src: order.invoiceQr, alt: 'Lightning invoice QR code', width: '260', height: '260' }),
+      invoiceQr ? el('img', { 'class': 'bff27-checkout-qr', src: invoiceQr, alt: 'Lightning invoice QR code', width: '260', height: '260', referrerpolicy: 'no-referrer' }) : el('p', { text: 'Invoice QR unavailable. Copy the invoice below instead.' }),
+      el('label', { 'for': 'bff27-invoice', text: 'Lightning invoice (select to copy)' }), invoice,
       el('div', { 'class': 'bff27-checkout-actions' }, [
         el('a', { 'class': 'bff27-btn', href: 'lightning:' + order.paymentRequest, text: 'Open in wallet' }),
         copy
       ]),
       status,
-      el('p', { 'class': 'bff27-checkout-note', text: 'The invoice is valid for 15 minutes. Keep this window open.' })
+      el('p', {}, [el('a', { href: ticketUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Save your ticket page now' })]),
+      el('p', { 'class': 'bff27-checkout-note', text: 'Bookmark this private link before paying. Use it to return if you close this window.' })
     ]);
     remember(order.ticketUrl);
+    status.focus();
     poll(order, status);
   }
 
   function poll(order, status) {
     clearTimeout(pollTimer);
+    var deadline = Date.parse(order.expiresAt);
+    if (Number.isFinite(deadline) && Date.now() >= deadline) {
+      status.textContent = 'The reservation time has ended. Do not pay this invoice. If you paid, open your ticket page or contact hello@bitcoinfilmfest.com.';
+      return;
+    }
     pollTimer = setTimeout(function () {
       fetch(api + '/api/orders/' + order.orderId).then(function (r) { return r.json(); }).then(function (o) {
         if (o.status === 'paid') showTickets(o);
-        else if (o.status === 'expired') showForm('That invoice expired. Nothing was charged.');
+        else if (o.status === 'expired') showForm('The invoice has expired. If you paid, contact hello@bitcoinfilmfest.com for help.');
         else poll(order, status);
       }).catch(function () { status.textContent = 'Checking…'; poll(order, status); });
     }, 2500);
   }
 
   function showTickets(order) {
-    var nodes = [el('p', { 'class': 'bff27-checkout-status', text: 'Paid. See you in Warsaw.' })];
+    var ticketUrl = safeTicketUrl(order.ticketUrl);
+    var paidStatus = el('p', { 'class': 'bff27-checkout-status', role: 'status', tabindex: '-1', text: 'Paid. See you in Warsaw.' });
+    var nodes = [paidStatus];
     order.tickets.forEach(function (t, i) {
+      var ticketQr = safeQr(t.qr, /^\/api\/tickets\/[a-f0-9]{32}\/qr\.svg$/);
       nodes.push(el('figure', { 'class': 'bff27-checkout-ticket' }, [
-        el('img', { 'class': 'bff27-checkout-qr', src: t.qr, alt: 'Ticket QR code ' + (i + 1), width: '220', height: '220' }),
+        ticketQr ? el('img', { 'class': 'bff27-checkout-qr', src: ticketQr, alt: 'Ticket QR code ' + (i + 1), width: '220', height: '220', referrerpolicy: 'no-referrer' }) : el('p', { text: 'Ticket QR unavailable here. Open your ticket page.' }),
         el('figcaption', { text: 'Admit one · ' + (i + 1) + ' of ' + order.tickets.length })
       ]));
     });
-    nodes.push(el('a', { 'class': 'bff27-btn', href: order.ticketUrl, target: '_blank', rel: 'noopener', text: 'Save your ticket page' }));
+    if (ticketUrl) nodes.push(el('a', { 'class': 'bff27-btn', href: ticketUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Save your ticket page' }));
+    else nodes.push(el('p', { role: 'alert', text: 'Ticket link unavailable. Contact hello@bitcoinfilmfest.com for help.' }));
     nodes.push(el('p', { 'class': 'bff27-checkout-note', text: 'Bookmark that page and show the QR code at the door. Keep the link private.' }));
     show(nodes);
+    paidStatus.focus();
   }
 
+  renderSaved();
   buttons.forEach(function (b) { b.addEventListener('click', openDialog); });
 })();
