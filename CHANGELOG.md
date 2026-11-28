@@ -2,7 +2,7 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; Dutch & Razzlekhan page removed
+## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; three film pages added, Dutch & Razzlekhan removed
 
 - Chronicle film titles are now bold capitals. A title with a film page on this site gets an orange marker stripe and links to that page.
 - The Chronicle's left column shows only the date; the source name and category label are gone. Every entry keeps its "Read more" link.
@@ -11,6 +11,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Thirteen old newsletter addresses (for example /june-2024/ and /newsletters/2024-01/) now redirect to their Bitcoin Cinema Digest pages in the Reel archive.
 - Dutch & Razzlekhan: remove the film page (owner decision). /cinema/films/dutch-and-razzlekhan/ now returns 404.
 - MaxisClub in the BFF26 Golden Rabbits entry now links to The Maxis Club Show page.
+- New film pages: Follow the Money (Peter McCormack series), Bigger Than Bitcoin (My First Bitcoin series) and Block 170: The First Transaction (animated short). Their Reel entries link to them.
 
 ## 2026-11-27 — Correct Unbanked and Unbankable film credits
 

@@ -8,4 +8,4 @@ source_url: https://indieshortfest.com/award-winners-january-2023/
 category: cinema
 display_date: Jan 2023
 ---
-<span class="film-title">Block 170: The First Transaction</span> wins Best Animation Short and Best Microfilm at Indie Short Fest
+<a class="film-title" href="/cinema/films/block-170-the-first-transaction/">Block 170: The First Transaction</a> wins Best Animation Short and Best Microfilm at Indie Short Fest
