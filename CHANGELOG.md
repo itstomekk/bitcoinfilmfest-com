@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-28 — Follow the Money: five films, not six
+
+- Follow the Money: list all five released films with their YouTube links and directors (parts 4 Argentina and 5 Lebanon were missing). The page said six parts; only five are published.
+
 ## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; three film pages added, Dutch & Razzlekhan removed
 
 - Chronicle film titles are now bold capitals. A title with a film page on this site gets an orange marker stripe and links to that page.
