@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-28 — Credits: one contributor is now listed as "Gadaj" with a Nostr link
+
+- One contributor is now listed on the Credits page by his Nostr name, "Gadaj", instead of his full name, at his request. The link opens his Nostr profile instead of his X account.
+
 ## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; three film pages added, Dutch & Razzlekhan removed
 
 - Chronicle film titles are now bold capitals. A title with a film page on this site gets an orange marker stripe and links to that page.
