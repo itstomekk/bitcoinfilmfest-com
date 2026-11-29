@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-22 — Correct The Crypto Castle profile
+
+- Replaced unrelated documentary claims and a placeholder trailer with verified details and public sources for Viv Ford's comedy series.
+
 ## 2026-12-22 — Films database redesign and a poster for every film
 
 - `/cinema/films/` opens with a full-width header image like the film pages, then a full-width table: poster, title and director, year, length, country and type. Posters are much larger, the year has its own column, and the status tags are gone. Films in development or production move to their own section below, "Films we are waiting for", on a dark navy band.
