@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-28 — Reel Chronicle: news since September, Doug Liman's Bitcoin removed
+
+- Five new Chronicle entries (owner-approved): Blood Before Bitcoin on Prime Video, Bigger Than Bitcoin Ep. 2 (Indonesia) free on YouTube and Nostr, Tristan Thompson joins Jason Zada's Satoshi, RTBF streams La Révolution Bitcoin, and Bitcoin FilmFest's partnership with Freedom Fest UK in Manchester.
+- The Bitfest (The Six Billion Dollar Man) and The Hague (Finding Satoshi) screenings move to their event dates, 19 and 21 November; the Bitfest entry now names the Bitflix programme.
+- All five entries about Doug Liman's Bitcoin (formerly Killing Satoshi) are removed from the Chronicle (owner decision).
+
 ## 2026-11-28 — Follow the Money: five films, not six
 
 - Follow the Money: list all five released films with their YouTube links and directors (parts 4 Argentina and 5 Lebanon were missing). The page said six parts; only five are published.
