@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-28 — Trailers now fill the whole cinema screen
+
+- Embedded trailers on every film page and on the Bitcoin Cinema Podcast page now run edge to edge across the screen, like a projection, instead of stopping at about 60% of its width. The "Trailer" label and the link below stay in the text column.
+
 ## 2026-11-28 — Reel Chronicle: news since September, Doug Liman's Bitcoin removed
 
 - Five new Chronicle entries (owner-approved): Blood Before Bitcoin on Prime Video, Bigger Than Bitcoin Ep. 2 (Indonesia) free on YouTube and Nostr, Tristan Thompson joins Jason Zada's Satoshi, RTBF streams La Révolution Bitcoin, and Bitcoin FilmFest's partnership with Freedom Fest UK in Manchester.

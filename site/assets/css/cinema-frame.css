@@ -2473,6 +2473,19 @@ body.is-navigating {
   margin-inline: auto;
 }
 
+/* Trailers fill the whole cinema screen, edge to edge, like a projection.
+   .screen-canvas is a size container, so 100cqw is the screen width itself
+   (not the viewport: the screen is clipped by the room frame). The negative
+   margin cancels the ancestors' own offset, so no padding value is hard-coded. */
+.screen-canvas { container-type: inline-size; }
+
+.cinema-trailer-embed,
+.breakout .cinema-trailer-embed {
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+}
+
 .cinema-trailer-embed iframe {
   display: block;
   width: 100%;
