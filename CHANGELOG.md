@@ -11,6 +11,9 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-11-28 — Follow the Money: five films, not six
 
 - Follow the Money: list all five released films with their YouTube links and directors (parts 4 Argentina and 5 Lebanon were missing). The page said six parts; only five are published.
+## 2026-11-28 — Credits: one contributor is now listed as "Gadaj" with a Nostr link
+
+- One contributor is now listed on the Credits page by his Nostr name, "Gadaj", instead of his full name, at his request. The link opens his Nostr profile instead of his X account.
 
 ## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; three film pages added, Dutch & Razzlekhan removed
 
