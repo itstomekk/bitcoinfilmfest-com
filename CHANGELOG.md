@@ -2,9 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-11-28 — Trailers now fill the whole cinema screen
+## 2026-11-28 — Trailers, Warsaw map and photo gallery now fill the cinema screen
 
 - Embedded trailers on every film page and on the Bitcoin Cinema Podcast page now run edge to edge across the screen, like a projection, instead of stopping at about 60% of its width. The "Trailer" label and the link below stay in the text column.
+- The Warsaw map on the BFF'26 page also runs edge to edge.
+- The photo gallery now shows two columns of photos edge to edge, in their original proportions with no cropping, instead of one narrow column (one column on phones). The page is about three times shorter.
 
 ## 2026-11-28 — Reel Chronicle: news since September, Doug Liman's Bitcoin removed
 
