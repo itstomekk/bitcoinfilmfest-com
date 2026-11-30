@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-29 — Credits: Fernando Martins removed
+
+- Fernando Martins is no longer listed in the Support crew on the credits page, at the owner's request.
+
 ## 2026-11-29 — Two Bitcoin documentary stories added to the Chronicle
 
 - Added CBC's streaming listing for Searching for Satoshi and Cointelegraph's documentary on Bitcoin in Cuba.
