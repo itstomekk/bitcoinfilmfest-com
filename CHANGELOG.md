@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-29 — Credits: Fernando Martins removed
+
+- Fernando Martins is no longer listed in the Support crew on the credits page, at the owner's request.
+
 ## 2026-11-28 — Trailers, Warsaw map and photo gallery now fill the cinema screen
 
 - Embedded trailers on every film page and on the Bitcoin Cinema Podcast page now run edge to edge across the screen, like a projection, instead of stopping at about 60% of its width. The "Trailer" label and the link below stay in the text column.
