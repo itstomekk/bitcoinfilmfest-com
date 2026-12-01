@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-30 — Film page: Parallel Space
+
+- Added a film page for Parallel Space, Martin Piga's documentary in development about people building structures outside state power, with the CinePunkt teaser, credits, the DocsBarcelona Pro 2026 DOCXS Consultancy Award and its 2025 Bitcoin FilmFest programme appearance, at the owner's request. No poster or stills yet: rights are still to be confirmed with the producer.
+
 ## 2026-11-30 — Film page: BitChamler
 
 - Added a film page for BitChamler, the Serbian documentary series about turning river scrap into Bitcoin, at the owner's request.
