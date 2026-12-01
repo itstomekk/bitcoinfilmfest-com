@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-11-30 — Film page: BitChamler
+
+- Added a film page for BitChamler, the Serbian documentary series about turning river scrap into Bitcoin, at the owner's request.
+
 ## 2026-11-29 — Credits: Fernando Martins removed
 
 - Fernando Martins is no longer listed in the Support crew on the credits page, at the owner's request.
