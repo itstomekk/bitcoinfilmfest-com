@@ -1989,6 +1989,30 @@ body.is-navigating {
   text-decoration-color: currentColor;
 }
 
+/* Film titles inside Chronicle notes: bold capitals in ink. A title that has
+   a film page on this site carries an orange marker stripe and links to it;
+   no stripe means no page yet. Capitals come from CSS so the source text
+   stays in normal case for search and screen readers. */
+.chronicle-body .film-title {
+  color: var(--color-ink);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.chronicle-body a.film-title {
+  padding-inline: 0.1em;
+  background-image: linear-gradient(transparent 58%, color-mix(in oklch, var(--color-accent) 55%, transparent) 58%);
+  text-decoration: none;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.chronicle-body a.film-title:hover {
+  background-image: linear-gradient(transparent 58%, var(--color-accent) 58%);
+  color: var(--color-ink);
+}
+
 @media (min-width: 40rem) {
   .chronicle-entry {
     grid-template-columns: 8rem minmax(0, 1fr);
@@ -2447,6 +2471,50 @@ body.is-navigating {
 .breakout .cinema-trailer-embed {
   max-width: 64rem;
   margin-inline: auto;
+}
+
+/* Trailers fill the whole cinema screen, edge to edge, like a projection.
+   .screen-canvas is a size container, so 100cqw is the screen width itself
+   (not the viewport: the screen is clipped by the room frame). The negative
+   margin cancels the ancestors' own offset, so no padding value is hard-coded. */
+.screen-canvas { container-type: inline-size; }
+
+.cinema-trailer-embed,
+.breakout .cinema-trailer-embed {
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+}
+
+/* The Warsaw map on /26/ also runs edge to edge across the screen. */
+.edition-page--bff26 .map-wrap {
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+  border-inline: 0;
+}
+
+/* Photo gallery: two columns edge to edge across the screen. Photos keep their
+   own proportions (no cropping); CSS columns flow them without empty slots. */
+.reel-page .photo-row {
+  display: block;
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+  columns: 2;
+  column-gap: 2px;
+}
+
+.reel-page .photo-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 2px;
+  break-inside: avoid;
+}
+
+@media (max-width: 40rem) {
+  .reel-page .photo-row { columns: 1; }
 }
 
 .cinema-trailer-embed iframe {
@@ -5660,3 +5728,16 @@ button.bff27-btn:disabled { cursor:not-allowed; }
 .bff27-checkout-actions { display:flex; flex-wrap:wrap; gap:var(--space-xs); justify-content:center; }
 .bff27-checkout-actions .bff27-btn { min-height:44px; display:inline-flex; align-items:center; }
 .bff27-checkout-ticket { margin:0 0 var(--space-md); padding-bottom:var(--space-sm); border-bottom:1px dashed var(--color-ink); text-align:center; font-size:var(--text-sm); }
+
+/* Film profile status: readable over artwork and in the plain masthead. */
+.cinema-profile .cinema-film-status {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--color-screen);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}

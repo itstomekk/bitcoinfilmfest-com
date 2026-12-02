@@ -7,11 +7,115 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Add ticket terms, refund policy and privacy information; link them from the ticket section and checkout.
 - Say that the ticket link is e-mailed after payment (the ticket Worker now sends it).
 
+## 2026-11-30 — Film page: Parallel Space
+
+- Added a film page for Parallel Space, Martin Piga's documentary in development about people building structures outside state power, with the CinePunkt teaser, credits, the DocsBarcelona Pro 2026 DOCXS Consultancy Award and its 2025 Bitcoin FilmFest programme appearance, at the owner's request. No poster or stills yet: rights are still to be confirmed with the producer.
+
+## 2026-11-30 — Film page: BitChamler
+
+- Added a film page for BitChamler, the Serbian documentary series about turning river scrap into Bitcoin, at the owner's request.
+
+## 2026-11-29 — Credits: Fernando Martins removed
+
+- Fernando Martins is no longer listed in the Support crew on the credits page, at the owner's request.
+
+## 2026-11-29 — Two Bitcoin documentary stories added to the Chronicle
+
+- Added CBC's streaming listing for Searching for Satoshi and Cointelegraph's documentary on Bitcoin in Cuba.
+
+## 2026-11-28 — Trailers, Warsaw map and photo gallery now fill the cinema screen
+
+- Embedded trailers on every film page and on the Bitcoin Cinema Podcast page now run edge to edge across the screen, like a projection, instead of stopping at about 60% of its width. The "Trailer" label and the link below stay in the text column.
+- The Warsaw map on the BFF'26 page also runs edge to edge.
+- The photo gallery now shows two columns of photos edge to edge, in their original proportions with no cropping, instead of one narrow column (one column on phones). The page is about three times shorter.
+
+## 2026-11-28 — Reel Chronicle: news since September, Doug Liman's Bitcoin removed
+
+- Five new Chronicle entries (owner-approved): Blood Before Bitcoin on Prime Video, Bigger Than Bitcoin Ep. 2 (Indonesia) free on YouTube and Nostr, Tristan Thompson joins Jason Zada's Satoshi, RTBF streams La Révolution Bitcoin, and Bitcoin FilmFest's partnership with Freedom Fest UK in Manchester.
+- The Bitfest (The Six Billion Dollar Man) and The Hague (Finding Satoshi) screenings move to their event dates, 19 and 21 November; the Bitfest entry now names the Bitflix programme.
+- All five entries about Doug Liman's Bitcoin (formerly Killing Satoshi) are removed from the Chronicle (owner decision).
+
+## 2026-11-28 — Follow the Money: five films, not six
+
+- Follow the Money: list all five released films with their YouTube links and directors (parts 4 Argentina and 5 Lebanon were missing). The page said six parts; only five are published.
+
+## 2026-11-28 — Credits: one contributor is now listed as "Gadaj" with a Nostr link
+
+- One contributor is now listed on the Credits page by his Nostr name, "Gadaj", instead of his full name, at his request. The link opens his Nostr profile instead of his X account.
+
+## 2026-11-27 — Reel Chronicle: film titles, seven new entries, old newsletter links; three film pages added, Dutch & Razzlekhan removed
+
+- Chronicle film titles are now bold capitals. A title with a film page on this site gets an orange marker stripe and links to that page.
+- The Chronicle's left column shows only the date; the source name and category label are gone. Every entry keeps its "Read more" link.
+- Seven new Chronicle entries (owner-approved): the first Bitcoin FilmFest at Kinoteka (March 2023), The Bitcoin Executor casting call, the Searching for Satoshi announcement, Anatomy of Bitcoin, Blood Before Bitcoin, Filmweb's BFF24 partnership, and the Tuttle Twins Season 3 premiere.
+- The Lightning Luminary entry now links to the live Summer 2024 Bitcoin Cinema Digest instead of a dead page.
+- Thirteen old newsletter addresses (for example /june-2024/ and /newsletters/2024-01/) now redirect to their Bitcoin Cinema Digest pages in the Reel archive.
+- Dutch & Razzlekhan: remove the film page (owner decision). /cinema/films/dutch-and-razzlekhan/ now returns 404.
+- MaxisClub in the BFF26 Golden Rabbits entry now links to The Maxis Club Show page.
+- New film pages: Follow the Money (Peter McCormack series), Bigger Than Bitcoin (My First Bitcoin series) and Block 170: The First Transaction (animated short). Their Reel entries link to them.
+
+## 2026-11-27 — Correct Unbanked and Unbankable film credits
+
+- Unbanked: show directors David Kuhn and Lauren Sieckmann and correct the Bitcoin description using the film team’s sources.
+- Unbankable: correct the production company, filming-country description and use the filmmaker’s 70-minute festival-listing runtime; add the film’s own credits and BFF interview sources. Runtime varies across listings.
+
+## 2026-11-26 — Take down the Satoshi (Jason Zada) page for now
+
+- Satoshi (Jason Zada): remove the film page and its page test. The project is still only announced, with filming planned for spring 2027. The page may return when there is more to show.
+
 ## 2026-11-22 — BFF’27 checkout recovery and accessibility
 
 - Show the private ticket link before payment and restore saved links on the same browser; validate links before displaying them.
 - Disable checkout until availability is known, improve unavailable and no-JavaScript guidance, invoice copying, focus, errors and privacy wording; remove unverified address and zap promotion.
 - Require a confirmed code and matching order amount before displaying an invoice. The matching Worker still needs deployment and independent security review before launch.
+
+## 2026-11-21 — Add Coined in Watercolor, fill in Bond to Unbind
+
+- Coined in Watercolor: new page for Gavin Robertson's documentary about the watercolor artist TJ Murphy, premiered at Bitcoin FilmFest 2026, with the YouTube link and the festival poster.
+- Bond to Unbind: add the director (Tomer Kantor), Proof of Work Media, the free YouTube link and the March 26, 2023 Bitcoin FilmFest screening with its sources.
+
+## 2026-11-19 — Add Anatomy of Bitcoin, rewrite Maxis Club Show and Bitcoin and Friends pages
+
+- Anatomy of Bitcoin: new page for the open-source, community-funded film led by Pedro, with clips, the 3D explorer, GitHub source and the Plan B Lugano 2023 screening.
+- The Maxis Club Show: replace the generic talk-show description with the real animated sitcom (Chapters 1 to 3), the Geyser funding, and the BFF26 Golden Rabbit for Best Short.
+- Bitcoin and Friends: correct the series to the 2019 adult animated comedy (eight episodes, Uncle Chris Productions), replace the placeholder trailer link and add the Bitcoin.com News and Decrypt sources.
+
+## 2026-11-19 — The Satoshi Mystery credits
+
+- Add Leslie Menahem and Rémi Forte to the writer credit (per Unifrance) and drop the expired ARTE availability date.
+
+## 2026-11-18 — Immutable History page corrected, linked to Immutable Democracy
+
+- Immutable History: replace wrong credits (Andreas Antonopoulos, Bitcoin Design Community, 58 min, invented trailer link) with the real film: Chapter 1 by Javier Borrayo for Simple Proof, about Screven County, Georgia. Add the real trailer, full-film links and the Simple Proof sources.
+- The page now also covers the earlier Immutable Democracy film, and Immutable Democracy links back to it.
+
+## 2026-11-15 — Build on Bitcoin and The Legend of Landi page fixes
+
+- Build on Bitcoin: add the teaser post, Geyser and creator links, point the podcast source at the actual episode, and align the description with the director's own wording.
+- The Legend of Landi: fix the Free Cities Podcast link, note that the official site is now titled Free at Sea, remove the unconfirmed Summer 2027 release date and unverified claims about the filmmaker.
+
+## 2026-11-15 — Bitcoin Season and Dare to Dream page updates
+
+- Bitcoin Season: add Stacey Herbert to the cast, the July 13, 2026 worldwide YouTube release, the official trailer link and an interview source.
+- Dare to Dream: add the official trailer, official site, Apple TV and Tubi links, DVD date and the profit pledge to Bitcoin Beach; list Graham Rittener as producer.
+
+## 2026-11-15 — Add Lekker Feeling to the cinema catalogue
+
+- Added a sourced profile for Lekker Feeling: A Bitcoin Ekasi Story (2023 short documentary, 14 minutes, free on YouTube), directed by Alexander Heil and produced and written by Aubrey Strobel. The poster is the official premiere poster from the film's site. The page carries the BFF'24 ShortFest screening that the BFF'24 edition record lists.
+
+## 2026-11-10 — Remove dead source link
+
+- Remove the defunct Looking Glass Education link from The Bitcoin Executor sources (domain no longer resolves; reported by the filmmaker).
+
+## 2026-11-10 — Film production status and cast
+
+- Clarify unreleased film status on profiles and metadata; update The Bitcoin Executor production status and cast.
+
+## 2026-11-09 — Add 16 Chronicle entries from the Bitcoin FilmFest X archive
+
+- Completed the review of the @bitcoinfilmfest X/Twitter archive for the Bitcoin Cinema Chronicle: 16 new verified milestones, N0099 and N0110-N0124 (124 entries in total).
+- New entries cover the first Golden Rabbit winners (BFF23), the BFF Mini editions in Lisbon, San Salvador, Cape Town and Funchal, the Pitch Your Movie win at BFF24, the Bitcoin FilmFest movie night in Dublin, and releases, premieres and awards for Block 170, the first Nostr documentary, Bitcoin & Friends, Revolución Bitcoin, The Maxis Club Show, Death Athletic, Forging a Country, Dirty Coin and UNBANKED.
+- Each item is dated to the verified event, not the announcement, and links a public source. Announcements, teasers, ticket promotion and unverified premieres were left out.
 
 ## 2026-11-08 — BFF’27 checkout: discount codes
 
@@ -25,11 +129,20 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Payments go straight to bitcoinfilmfest@getalby.com. Tested live with real sats on all three ways to pay before switching on.
 - To switch sales off, remove `bff27_tickets_api` from `_config.yml`: the page goes back to "Tickets coming soon".
 
+## 2026-11-08 — Sister event: Revolution.Rocks
+
+- The Minis & roadshows page (`/festivals/roadshows/`) lists Revolution.Rocks, a free music night at Samo Centrum in Warsaw on 25 June 2027, as a sister event of the Warsaw edition, with a link to revolution.rocks.
+
 ## 2026-11-07 — BFF’27 tickets block redesigned as a ticket with a stub
 
 - `/27/`: the tickets section now shows an early-bird pass (a paper ticket with a tear-off stub) and a short "Pay with Bitcoin" panel. Still no price or link: the stub button stays "Tickets coming soon" until the ticket URL exists.
 - Layout holds on desktop, tablet and phone.
 - Checkout on the page, ready but switched off: once `bff27_tickets_api` is set in `_config.yml`, both ticket buttons open a Lightning checkout (invoice QR, then the ticket QR) served by the bff-tickets Worker. Until then the page looks and behaves as before, plus one small script that does nothing.
+
+## 2026-11-07 — Mark Hummingbird: The Bitcoin Jungle Story as released
+
+- The film is no longer labelled "upcoming". The full film is free on YouTube and also on IndeeHub.studio, both already listed on its page, so the status is now "released". Nothing else on the page changed.
+
 
 ## 2026-11-07 — Enrich the six newest film and series pages with trailers, stills, credits and sources
 
@@ -105,6 +218,11 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-10-20 — Studio Gulch profiles removed
 
 - Removed the Studio Gulch company profile and its two short film profiles (*Bitcoin is like a tidal wave...*, *Not everyone is prepared to pay the Bitcoin Toll of Hormuz...*), added earlier the same day. They are too small for the Cinema database.
+
+## 2026-10-19 — BFF26 Future of Money AI Film Contest winner
+
+- Added the public Chronicle record for *The Agreement* by Nartamoto, chosen by live audience vote at BFF26 on 7 June 2026 and awarded 1,500,000 sats.
+
 
 ## 2026-10-15 — HodL film profile
 
