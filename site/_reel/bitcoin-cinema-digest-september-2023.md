@@ -8,6 +8,7 @@ category: newsletters
 archived: true
 status: owner-review
 description: "September 2023 Bitcoin Cinema Digest — free ticket giveaway, new Bitcoin film announcements, BFF24 dates, and the second Bitcoin FilmClub livestream."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-september-2023.jpg"
 ---
 
 > Editorial note: This issue was recovered from the original Notion source (sent copy, September 5, 2023). Some internal links referenced the Notion workspace or Mailchimp editor and have been omitted; a few Telegram/embed placeholders from the original draft were left unresolved by the team and are noted as such below.

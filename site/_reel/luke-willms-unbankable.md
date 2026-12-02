@@ -6,8 +6,12 @@ category: interviews
 archived: true
 author: "Bitcoin FilmFest"
 description: "Luke Willms discusses UNBANKABLE, African economic innovations, community resilience, and the seven-year road to his directorial debut."
+poster: "/assets/images/cinema/films/unbankable-poster.jpg"
+poster_thumb: "/assets/images/reel/luke-willms-unbankable-poster.jpg"
+poster_alt: "UNBANKABLE film poster"
 source_url: "https://bitcoinfilmfest.com/luke-willms-unbankable-may-2025/"
 legacy_url: "/luke-willms-unbankable-may-2025/"
+backdrop: "/assets/images/reel/backdrops/luke-willms-unbankable.jpg"
 ---
 # LUKE WILLMS
 

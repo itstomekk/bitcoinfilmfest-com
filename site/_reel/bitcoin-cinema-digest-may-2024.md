@@ -5,6 +5,7 @@ date: 2024-05-19
 category: newsletters
 archived: true
 description: "May 2024 Bitcoin Cinema Digest — BFF24 and European Halving Party highlights, new releases, and films to watch."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-may-2024.jpg"
 ---
 
 # Hey Orange Rabbits. Welcome to the 5th Bitcoin epoch!

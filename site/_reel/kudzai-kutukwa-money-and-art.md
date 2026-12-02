@@ -9,6 +9,7 @@ author: "Kudzai Kutukwa"
 description: "Kudzai Kutukwa examines the relationship between money, culture, art, beauty, and the incentives that shape creative work."
 source_url: "https://bitcoinfilmfest.com/bff-magazine-2024-kudzai-kutukwa/"
 legacy_url: "/bff-magazine-2024-kudzai-kutukwa/"
+backdrop: "/assets/images/reel/backdrops/kudzai-kutukwa-money-and-art.jpg"
 ---
 
 # **BEHIND THE BIG SCREEN, BEHIND THE STORIES UNFORLD**, 2024

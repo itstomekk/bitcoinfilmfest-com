@@ -6,8 +6,12 @@ category: interviews
 archived: true
 author: "Bitcoin FilmFest"
 description: "Graham Rittener talks about making DARE TO DREAM, Bitcoin Beach, independent distribution, and the human stories behind Bitcoin."
+poster: "/assets/images/cinema/films/dare-to-dream-poster.jpg"
+poster_thumb: "/assets/images/reel/graham-rittener-dare-to-dream-poster.jpg"
+poster_alt: "DARE TO DREAM film poster"
 source_url: "https://bitcoinfilmfest.com/graham-rittener-jan-2024/"
 legacy_url: "/graham-rittener-jan-2024/"
+backdrop: "/assets/images/reel/backdrops/graham-rittener-dare-to-dream.jpg"
 ---
 # GRAHAM RITTENER
 

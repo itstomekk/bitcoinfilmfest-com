@@ -5,6 +5,7 @@ published_label: "September 18, 2026"
 category: articles
 author: "Bitcoin FilmFest"
 description: "The story of Bitcoin FilmFest's first main edition in Warsaw and the early BFF Mini Lisboa activation in 2023."
+backdrop: "/assets/images/reel/backdrops/our-history-begins-2023.jpg"
 ---
 
 Bitcoin FilmFest began its main festival story in Warsaw in March 2023.

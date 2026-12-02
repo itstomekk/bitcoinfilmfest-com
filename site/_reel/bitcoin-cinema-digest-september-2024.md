@@ -5,6 +5,7 @@ date: 2024-09-29
 category: newsletters
 archived: true
 description: "September 2024 Bitcoin Cinema Digest special edition — IndeeHub Studio, independent screenings, and new films."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-september-2024.jpg"
 ---
 
 # This fall, we’re bringing a SPECIAL EDITION with a fresh take on ‘cinematic (r)evolution’.

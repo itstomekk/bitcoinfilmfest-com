@@ -6,8 +6,12 @@ category: interviews
 archived: true
 author: "Bitcoin FilmFest"
 description: "Jessica Solce discusses DEATH ATHLETIC, independent filmmaking, cypherpunk history, and building parallel systems for film."
+poster: "/assets/images/cinema/films/death-athletic-official-poster.jpg"
+poster_thumb: "/assets/images/reel/jessica-solce-death-athletic-poster.jpg"
+poster_alt: "DEATH ATHLETIC film poster"
 source_url: "https://bitcoinfilmfest.com/jessica-solce-feb-2024/"
 legacy_url: "/jessica-solce-feb-2024/"
+backdrop: "/assets/images/reel/backdrops/jessica-solce-death-athletic.jpg"
 ---
 # JESSICA SOLCE
 

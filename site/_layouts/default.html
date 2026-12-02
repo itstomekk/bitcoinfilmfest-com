@@ -26,6 +26,9 @@
   <div class="screen-canvas">
     <!-- Contained film projection texture. It belongs only inside this screen,
          never on the persistent navigation, room frame, footer, or seat layer. -->
+    {% if page.backdrop %}
+    <div class="screen-backdrop" aria-hidden="true"><img src="{{ page.backdrop | relative_url }}" alt="" width="900" loading="eager" decoding="async"></div>
+    {% endif %}
     <div class="cinema-atmosphere" aria-hidden="true">
       <i class="cinema-grain"></i>
       <i class="cinema-scratch cinema-scratch--one"></i>

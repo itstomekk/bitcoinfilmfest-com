@@ -8,6 +8,7 @@ author: "Bitcoin FilmFest"
 description: "An introduction to IndeeHub Studio, a cinema-centric streaming platform built to connect independent filmmakers, audiences, and Bitcoin payments."
 source_url: "https://bitcoinfilmfest.com/indeehub-bitcoin-friendly-vod-platform/"
 legacy_url: "/indeehub-bitcoin-friendly-vod-platform/"
+backdrop: "/assets/images/reel/backdrops/indeehub-bitcoin-friendly-streaming.jpg"
 ---
 # INDEEHUB STUDIO
 

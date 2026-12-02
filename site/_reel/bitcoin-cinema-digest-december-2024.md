@@ -5,6 +5,7 @@ date: 2024-12-25
 category: newsletters
 archived: true
 description: "December 2024 Bitcoin Cinema Digest — BFF25 news, the first DIRTY COIN virtual screening, and holiday film recommendations."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-december-2024.jpg"
 ---
 
 # The last issue of the year. A slightly different format, yet still filled with great content + warm holiday wishes.

@@ -5,6 +5,7 @@ date: 2025-04-20
 category: newsletters
 archived: true
 description: "March-April 2025 Bitcoin Cinema Digest — new films, Bitcoin video ads, BFF25, and creative projects in progress."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-march-april-2025.jpg"
 ---
 
 # Your quick cinematic rundown from March + April at once: 2 announcements, 5 updates, 11 movies, 1 unique podcast, 6 video-ads.
