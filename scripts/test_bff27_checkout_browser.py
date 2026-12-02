@@ -51,6 +51,18 @@ class CheckoutTests(unittest.TestCase):
             return r.fulfill(json={'status':'pending'})
         self.page.route('**/*', route)
     def tearDown(self): self.context.close()
+    def test_ticket_terms_link_from_section_and_checkout(self):
+        p = self.page
+        p.goto(self.base)
+        p.locator('#tickets a[href$="/27/ticket-terms/"]').click()
+        p.wait_for_url('**/27/ticket-terms/')
+        self.assertIn('mandatory consumer rights', p.locator('article').inner_text())
+        p.goto(self.base)
+        p.locator('#tickets [data-bff27-buy]').click()
+        p.locator('dialog a[href="ticket-terms/"]').click()
+        p.wait_for_url('**/27/ticket-terms/')
+        self.assertIn('Telegram', p.locator('article').inner_text())
+
     def test_ticket_is_recoverable_after_closing_and_reloading(self):
         p = self.page
         p.goto(self.base)
@@ -86,7 +98,7 @@ class CheckoutTests(unittest.TestCase):
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
         self.assertEqual(p.evaluate('document.activeElement.id'), 'bff27-contact')
         p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
-        self.assertIn('trouble', p.locator('[role=alert]').inner_text().lower())
+        p.locator('[role=alert]').filter(has_text='Checkout is having trouble').wait_for()
         self.mode = 'normal'
         p.locator('dialog button[type=submit]').click()
         self.assertEqual(p.locator('dialog input[readonly]').input_value(), 'lnbc123test')

@@ -178,7 +178,8 @@
       el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact,
       el('label', { 'for': 'bff27-npub', text: 'npub (optional)' }), npub,
       codeBox,
-      el('p', { 'class': 'bff27-checkout-note', text: 'We collect your e-mail to contact you about your ticket. Order details, including your e-mail, are shared with the festival team through Telegram. A provided npub is used to send a Nostr DM. Save your ticket link: e-mail delivery is not available.' }),
+      el('p', { 'class': 'bff27-checkout-note', text: 'We collect your e-mail to contact you about your ticket. Order details, including your e-mail, are shared with the festival team through Telegram. A provided npub is used to send a Nostr DM. After payment we e-mail you the link to your ticket; save it here too.' }),
+      el('p', {}, [el('a', { href: 'ticket-terms/', text: 'Ticket terms, refunds and privacy' })]),
       formError,
       submit
     ]);

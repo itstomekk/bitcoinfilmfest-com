@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-01 — BFF’27 ticket terms and privacy
+
+- Add ticket terms, refund policy and privacy information; link them from the ticket section and checkout.
+- Say that the ticket link is e-mailed after payment (the ticket Worker now sends it).
+
 ## 2026-11-22 — BFF’27 checkout recovery and accessibility
 
 - Show the private ticket link before payment and restore saved links on the same browser; validate links before displaying them.
