@@ -5,6 +5,7 @@ date: 2024-08-23
 category: newsletters
 archived: true
 description: "August 2024 Bitcoin Cinema Digest — Riga events, new screenings, IndeeHub news, and films in progress."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-august-2024.jpg"
 ---
 
 # The last issue of this summer, let’s see what Mr. Rabbit had for you in August.

@@ -5,6 +5,7 @@ published_label: "September 22, 2025"
 category: articles
 author: "Bitcoin FilmFest"
 description: "A roundup of podcast and interview appearances by the people making Bitcoin cinema — Dare to Dream, Stranded, Cryptopia, A Sly Roundabout Way, Bitcoin and Friends, Death Athletic and more."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-podcast-conversations.jpg"
 ---
 
 <aside class="rail-note toc">

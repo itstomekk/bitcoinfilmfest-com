@@ -6,8 +6,12 @@ category: interviews
 archived: true
 author: "Bitcoin FilmFest"
 description: "Alana Mediavilla discusses DIRTY COIN, STRANDED, Bitcoin mining, energy access, and making films on a negative budget"
+poster: "/assets/images/cinema/films/dirty-coin-official-poster.jpg"
+poster_thumb: "/assets/images/reel/alana-mediavilla-dirty-coin-poster.jpg"
+poster_alt: "DIRTY COIN film poster"
 source_url: "https://bitcoinfilmfest.com/alana-mediavilla-dec-2023/"
 legacy_url: "/alana-mediavilla-dec-2023/"
+backdrop: "/assets/images/reel/backdrops/alana-mediavilla-dirty-coin.jpg"
 ---
 # ALANA MEDIAVILLA
 

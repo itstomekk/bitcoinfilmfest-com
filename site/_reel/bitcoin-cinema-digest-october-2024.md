@@ -5,6 +5,7 @@ date: 2024-10-28
 category: newsletters
 archived: true
 description: "October 2024 Bitcoin Cinema Digest — Bitcoin Whitepaper Day inspiration, European screenings, and new films."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-october-2024.jpg"
 ---
 
 # Since many of you are probably preparing their meetups to celebrate Bitcoin WhitePaper Day, we hope that this issue sparks some cinematic inspiration along the way. Let’s go!

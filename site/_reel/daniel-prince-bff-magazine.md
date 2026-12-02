@@ -9,6 +9,7 @@ author: "Daniel Prince"
 description: "Daniel Prince follows the history of moving pictures from Louis Le Prince and Muybridge to the flickering light of prehistoric cave art."
 source_url: "https://bitcoinfilmfest.com/guest-post-bff-magazine-daniel-prince-2024/"
 legacy_url: "/guest-post-bff-magazine-daniel-prince-2024/"
+backdrop: "/assets/images/reel/backdrops/daniel-prince-bff-magazine.jpg"
 ---
 
 # **BEHIND THE BIG SCREEN, BEHIND THE STORIES UNFORLD**, 2024

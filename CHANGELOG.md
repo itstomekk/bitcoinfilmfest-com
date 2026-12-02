@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-01 — Reel entries: softly blurred picture behind the headline, film posters on interviews
+
+- Every Reel entry now opens with a soft, blurred picture spread across the full width of the cinema screen from its top edge, fading out below the headline. Entries about a specific film use that film's poster; the rest use a photo from festival archives.
+- The generic Bitcoin FilmFest 2027 banner (rabbit, dates) no longer appears at the top of every Reel entry. It remains the default preview card when a link is shared.
+- The five interviews about a specific film (DARE TO DREAM, DIRTY COIN, DEATH ATHLETIC, UNBANKABLE, GODS OF THEIR OWN RELIGION) also show that film's poster on the left of the headline. Link previews for these five use the poster too.
+
 ## 2026-12-01 — BFF’27 ticket terms and privacy
 
 - Add ticket terms, refund policy and privacy information; link them from the ticket section and checkout.

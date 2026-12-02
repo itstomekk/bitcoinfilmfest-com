@@ -5,6 +5,7 @@ published_label: "18 września 2026"
 category: articles
 author: "Bitcoin FilmFest"
 description: "Retrospektywa filmowej części Bitcoin FilmFest 2025: kina generatywnego, nowych produkcji, PoWies oraz pokazów REVOLUCIÓN BITCOIN, UNBANKABLE i HOTEL BITCOIN."
+backdrop: "/assets/images/reel/backdrops/bff25-kino-poza-schematami.jpg"
 ---
 
 Trzecia edycja Bitcoin FilmFest Warsaw – wydarzenia na styku kultury i technologii – powróciła do Warszawy w dniach 23–25 maja, łącząc filmy fabularne, reklamy i eksperymentalne formy wizualne związane ze sztuczną inteligencją z edukacją i zabawą w gronie kilkuset osób z różnych zakątków świata.

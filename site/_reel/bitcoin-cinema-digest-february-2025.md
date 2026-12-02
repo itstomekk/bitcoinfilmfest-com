@@ -5,6 +5,7 @@ date: 2025-02-26
 category: newsletters
 archived: true
 description: "February 2025 Bitcoin Cinema Digest — BFF25 tickets, new films, podcasts, and stories from independent cinema."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-february-2025.jpg"
 ---
 
 # Your cinematic wrap-up of last month: 2 announcements, 4 podcasts, 5 updates, 7 movie titles to enjoy!

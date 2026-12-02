@@ -5,6 +5,7 @@ date: 2025-01-28
 category: newsletters
 archived: true
 description: "January 2025 Bitcoin Cinema Digest — filmmaker grants, BFF25 news, new releases, and classics for freedom fighters."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-january-2025.jpg"
 ---
 
 # Ready for the wrap-up of last month? This January we have for you: 2 announcements, 4 updates, 10 titles to explore.

@@ -14,9 +14,11 @@ layout: default
     </dl>
   </header>
 
-  {% if page.image %}
-    <figure class="reel-entry-image">
-      <img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title }}" loading="eager">
+  {% comment %}Only entries about a specific film carry a poster. The generic festival card in
+     `image` is for link previews (see head-meta.html) and is not shown on the page.{% endcomment %}
+  {% if page.poster_thumb %}
+    <figure class="reel-entry-poster">
+      <img src="{{ page.poster_thumb | relative_url }}" alt="{{ page.poster_alt | default: page.title | escape }}" width="400" loading="eager">
     </figure>
   {% endif %}
 

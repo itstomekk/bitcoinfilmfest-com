@@ -5,6 +5,7 @@ date: 2024-11-29
 category: newsletters
 archived: true
 description: "November 2024 Bitcoin Cinema Digest — new releases, BFF25 news, films in progress, and the God Candle."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-november-2024.jpg"
 ---
 
 # Welcome to the month of All-Time Highs! Let’s dive into the latest from the world of Bitcoin + independent cinema, with the overall spirits running high too.

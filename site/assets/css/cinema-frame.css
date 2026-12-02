@@ -952,6 +952,54 @@ article,
   border-inline-end: var(--rule-thin) solid var(--color-ink);
 }
 
+/* A page can set `backdrop:` in its front matter: a soft, blurred picture that
+   spreads across the full width of the screen from its top edge and fades out
+   below the headline. Text sits above it (.inner is raised). */
+.screen-backdrop {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 0;
+  height: min(100%, 53rem);
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%);
+}
+
+.screen-backdrop img {
+  position: absolute;
+  inset: -40px;
+  width: calc(100% + 80px);
+  height: calc(100% + 80px);
+  max-width: none;
+  object-fit: cover;
+  object-position: center 29%;
+  opacity: 0.42;
+  filter: blur(20px);
+}
+
+.newsletter > h1,
+.reel-entry > .page-masthead h1 {
+  font-weight: 700;
+}
+
+/* Film poster next to the header of an interview about that film. */
+.reel-entry .reel-entry-poster {
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: end;
+  align-self: start;
+  width: min(100%, 11rem);
+  margin: var(--space-md) 0 0;
+}
+
+.reel-entry .reel-entry-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--rule-thin) solid var(--color-ink);
+}
+
 .rail-note.toc {
   position: sticky;
   top: calc(var(--nav-height) + var(--space-lg));
@@ -983,6 +1031,13 @@ article,
   .newsletter > *,
   .page-content > * {
     grid-column: 1;
+  }
+
+  .reel-entry .reel-entry-poster {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+    width: 8rem;
   }
 
   .reel-entry .rail-note,

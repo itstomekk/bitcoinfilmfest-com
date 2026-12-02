@@ -6,8 +6,12 @@ category: interviews
 archived: true
 author: "Bitcoin FilmFest"
 description: "Naeem Mahmood explores the making of GODS OF THEIR OWN RELIGION, creative freedom, technology, and independent film outside the rule book."
+poster: "/assets/images/cinema/films/gods-of-their-own-religion-poster.jpg"
+poster_thumb: "/assets/images/reel/naeem-mahmood-poster.jpg"
+poster_alt: "GODS OF THEIR OWN RELIGION film poster"
 source_url: "https://bitcoinfilmfest.com/naeem-mahmood-april-2024/"
 legacy_url: "/naeem-mahmood-april-2024/"
+backdrop: "/assets/images/reel/backdrops/naeem-mahmood.jpg"
 ---
 # NAEEM MAHMOOD
 

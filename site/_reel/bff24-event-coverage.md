@@ -9,6 +9,7 @@ author: "Sean McNamara"
 description: "Sean McNamara reports from Bitcoin FilmFest 2024 in Warsaw, from the Kinoteka screenings to the conversations around Bitcoin cinema."
 source_url: "https://bitcoinfilmfest.com/bff24-event-coverage-bitesize-media-may-2024/"
 legacy_url: "/bff24-event-coverage-bitesize-media-may-2024/"
+backdrop: "/assets/images/reel/backdrops/bff24-event-coverage.jpg"
 ---
 
 <p><em>Guest contribution originally published in the online magazine, Bitesize Media (free from hype and hidden agendas, Bitcoin-themed content provider).</em> | <em>BITESIZE BITCOIN, NO NOISE, JUST SIGNAL. Issue No. 1. May 2024</em></p>

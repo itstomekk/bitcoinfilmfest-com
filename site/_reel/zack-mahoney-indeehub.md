@@ -8,6 +8,7 @@ author: "Bitcoin FilmFest"
 description: "Zack Mahoney explains IndeeHub Studio, streaming sats, and a different relationship between filmmakers, audiences, and payment."
 source_url: "https://bitcoinfilmfest.com/zack-mahoney-and-indeehub-sep-2024/"
 legacy_url: "/zack-mahoney-and-indeehub-sep-2024/"
+backdrop: "/assets/images/reel/backdrops/zack-mahoney-indeehub.jpg"
 ---
 # ZACK MAHONEY
 

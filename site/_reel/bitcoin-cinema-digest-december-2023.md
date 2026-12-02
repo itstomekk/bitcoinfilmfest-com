@@ -8,6 +8,7 @@ category: newsletters
 archived: true
 status: owner-review
 description: "December 2023 Bitcoin Cinema Digest — holiday reflections, filmmaker interviews, and films to keep an eye on."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-december-2023.jpg"
 ---
 
 > Editorial note: This issue was recovered from a Wayback Machine snapshot. Several source links and formatting elements are incomplete, so please review it before treating it as a final archival copy.

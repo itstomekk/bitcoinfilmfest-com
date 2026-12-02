@@ -9,6 +9,7 @@ author: "Bitcoin FilmFest"
 description: "Bitcoin FilmFest sat down with Bitcoin News for a conversation about the festival's mission, values, and the role of Bitcoin in independent cinema, ahead of BFF25 in Warsaw."
 source_url: "https://bitcoinfilmfest.com/bitcoin-news-chatting-with-mr-rabbit/"
 legacy_url: "/bitcoin-news-chatting-with-mr-rabbit/"
+backdrop: "/assets/images/reel/backdrops/bitcoin-news-chatting-with-mr-rabbit.jpg"
 ---
 
 # Bitcoin FilmFest Joins Bitcoin News for an Exclusive Chat

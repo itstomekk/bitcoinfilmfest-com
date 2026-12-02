@@ -5,6 +5,7 @@ date: 2024-07-21
 category: newsletters
 archived: true
 description: "July 2024 Bitcoin Cinema Digest — AI-made films, summer premieres, and independent cinema worth watching."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-july-2024.jpg"
 ---
 
 # Are you ready for a quick summer update from the world of Bitcoin Cinema?

@@ -8,6 +8,7 @@ category: newsletters
 archived: true
 status: owner-review
 description: "February 2024 Bitcoin Cinema Digest — Binema Cape Town recap, Bitcoin Atlantis and BFF Mini, the European Halving Party, and new films to watch."
+backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-february-2024.jpg"
 ---
 
 > Editorial note: This issue was recovered from the original Notion source (sent copy, February 18, 2024). A few internal placeholder links (marked "X link" or "link EB" in the original working draft) could not be resolved to a specific URL and have been left as plain text rather than guessed at.
