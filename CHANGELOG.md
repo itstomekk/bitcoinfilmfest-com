@@ -8,6 +8,15 @@ Short, human-readable record of public website changes. One dated entry is requi
 - The generic Bitcoin FilmFest 2027 banner (rabbit, dates) no longer appears at the top of every Reel entry. It remains the default preview card when a link is shared.
 - The five interviews about a specific film (DARE TO DREAM, DIRTY COIN, DEATH ATHLETIC, UNBANKABLE, GODS OF THEIR OWN RELIGION) also show that film's poster on the left of the headline. Link previews for these five use the poster too.
 
+## 2026-12-01 — BFF’27 ticket terms and privacy
+
+- Add ticket terms, refund policy and privacy information; link them from the ticket section and checkout.
+- Say that the ticket link is e-mailed after payment (the ticket Worker now sends it).
+
+## 2026-11-30 — Film page: Parallel Space
+
+- Added a film page for Parallel Space, Martin Piga's documentary in development about people building structures outside state power, with the CinePunkt teaser, credits, the DocsBarcelona Pro 2026 DOCXS Consultancy Award and its 2025 Bitcoin FilmFest programme appearance, at the owner's request. No poster or stills yet: rights are still to be confirmed with the producer.
+
 ## 2026-11-30 — Film page: BitChamler
 
 - Added a film page for BitChamler, the Serbian documentary series about turning river scrap into Bitcoin, at the owner's request.
@@ -35,6 +44,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-11-28 — Follow the Money: five films, not six
 
 - Follow the Money: list all five released films with their YouTube links and directors (parts 4 Argentina and 5 Lebanon were missing). The page said six parts; only five are published.
+
 ## 2026-11-28 — Credits: one contributor is now listed as "Gadaj" with a Nostr link
 
 - One contributor is now listed on the Credits page by his Nostr name, "Gadaj", instead of his full name, at his request. The link opens his Nostr profile instead of his X account.
@@ -58,6 +68,12 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-11-26 — Take down the Satoshi (Jason Zada) page for now
 
 - Satoshi (Jason Zada): remove the film page and its page test. The project is still only announced, with filming planned for spring 2027. The page may return when there is more to show.
+
+## 2026-11-22 — BFF’27 checkout recovery and accessibility
+
+- Show the private ticket link before payment and restore saved links on the same browser; validate links before displaying them.
+- Disable checkout until availability is known, improve unavailable and no-JavaScript guidance, invoice copying, focus, errors and privacy wording; remove unverified address and zap promotion.
+- Require a confirmed code and matching order amount before displaying an invoice. The matching Worker still needs deployment and independent security review before launch.
 
 ## 2026-11-21 — Add Coined in Watercolor, fill in Bond to Unbind
 
@@ -107,13 +123,32 @@ Short, human-readable record of public website changes. One dated entry is requi
 - New entries cover the first Golden Rabbit winners (BFF23), the BFF Mini editions in Lisbon, San Salvador, Cape Town and Funchal, the Pitch Your Movie win at BFF24, the Bitcoin FilmFest movie night in Dublin, and releases, premieres and awards for Block 170, the first Nostr documentary, Bitcoin & Friends, Revolución Bitcoin, The Maxis Club Show, Death Athletic, Forging a Country, Dirty Coin and UNBANKED.
 - Each item is dated to the verified event, not the announcement, and links a public source. Announcements, teasers, ticket promotion and unverified premieres were left out.
 
+## 2026-11-08 — BFF’27 checkout: discount codes
+
+- `/27/` checkout dialog: a small "Have a code?" field. The price per ticket updates as soon as a valid code is typed, and the invoice uses that price. A link with `?code=…` opens the dialog with the code already filled in. Codes work only in this form, not with the Lightning address or zaps.
+- Needs the matching bff-tickets Worker version: deploy the Worker first, then publish this.
+
+## 2026-11-08 — BFF’27 early-bird tickets on sale
+
+- `/27/`: `bff27_tickets_api` is set, so both ticket buttons open the Lightning checkout (55,555 sats, until 31 December 2026). The tickets section says the early bird is on sale and lists the two other ways to pay: a Lightning address and a Nostr zap, each with the e-mail in the note. On-chain is no longer listed, the checkout does not take it.
+- The early-bird pass is capped at 100 tickets; the page says so, and the buttons turn to "Sold out" when they are gone.
+- Payments go straight to bitcoinfilmfest@getalby.com. Tested live with real sats on all three ways to pay before switching on.
+- To switch sales off, remove `bff27_tickets_api` from `_config.yml`: the page goes back to "Tickets coming soon".
+
 ## 2026-11-08 — Sister event: Revolution.Rocks
 
 - The Minis & roadshows page (`/festivals/roadshows/`) lists Revolution.Rocks, a free music night at Samo Centrum in Warsaw on 25 June 2027, as a sister event of the Warsaw edition, with a link to revolution.rocks.
 
+## 2026-11-07 — BFF’27 tickets block redesigned as a ticket with a stub
+
+- `/27/`: the tickets section now shows an early-bird pass (a paper ticket with a tear-off stub) and a short "Pay with Bitcoin" panel. Still no price or link: the stub button stays "Tickets coming soon" until the ticket URL exists.
+- Layout holds on desktop, tablet and phone.
+- Checkout on the page, ready but switched off: once `bff27_tickets_api` is set in `_config.yml`, both ticket buttons open a Lightning checkout (invoice QR, then the ticket QR) served by the bff-tickets Worker. Until then the page looks and behaves as before, plus one small script that does nothing.
+
 ## 2026-11-07 — Mark Hummingbird: The Bitcoin Jungle Story as released
 
 - The film is no longer labelled "upcoming". The full film is free on YouTube and also on IndeeHub.studio, both already listed on its page, so the status is now "released". Nothing else on the page changed.
+
 
 ## 2026-11-07 — Enrich the six newest film and series pages with trailers, stills, credits and sources
 
