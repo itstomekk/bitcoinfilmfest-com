@@ -5,6 +5,7 @@ nav_label: "Reel"
 description: "Bitcoin FilmFest press, blog stories, and the Bitcoin Cinema Chronicle."
 permalink: /reel/
 screen: paper
+backdrop: "/assets/images/reel/backdrops/reel-index.jpg"
 ---
 
 <article class="reel-page">

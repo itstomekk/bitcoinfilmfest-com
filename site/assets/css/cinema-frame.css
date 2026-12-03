@@ -983,6 +983,10 @@ article,
   font-weight: 700;
 }
 
+.reel-page > .page-masthead h1 {
+  font-weight: 700;
+}
+
 /* Film poster next to the header of an interview about that film. */
 .reel-entry .reel-entry-poster {
   grid-column: 1;
@@ -5499,6 +5503,20 @@ body:has(.edition-page--bff26) .topnav .nav-link {
 .edition-page--bff25 .bff25-photo-ledger--full img { aspect-ratio:4 / 3; }
 @media (max-width:60rem) { .edition-page--bff25 .bff25-photo-ledger--full { grid-template-columns:repeat(4,minmax(0,1fr)); } }
 @media (max-width:40rem) { .edition-page--bff25 .bff25-photo-ledger--full { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* BFF'25: the two photo ledgers run edge to edge across the screen, like the photo rail above them.
+   Kept after the base ledger rules so the 2px gap and borderless cards win. */
+.edition-page--bff25 .bff25-photo-ledger {
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+  gap: 2px;
+  background: var(--color-room);
+}
+
+.edition-page--bff25 .bff25-photo-ledger figure {
+  border: 0;
+}
 
 /* Homepage rabbit on tablet and phone: Mr. Rabbit used to sit on top of the
    Enter / Rewind / Join rows. Below 64rem he is shrunk and tucked into the bottom
