@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-03 — BFF’27 programme ideas
+
+- Add proposed programme sections for review, with details subject to confirmation.
+
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
 - The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
