@@ -47,6 +47,15 @@ body::before {
   padding: calc(var(--frame-h) + 1rem) calc(var(--frame-w) + clamp(1rem,4vw,2.5rem)) calc(var(--frame-h) + 9vh);
 }
 .wrap { max-width: 680px; margin: 0 auto; }
+/* Soft blurred photo across the top of the page, fading into the paper. Same look as Reel entries. */
+.stage { position: relative; isolation: isolate; }
+.stage > .wrap { position: relative; z-index: 1; }
+.screen-backdrop { position: absolute; inset: 0 0 auto 0; z-index: 0; height: min(100%, 53rem); overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%); }
+.screen-backdrop img { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); max-width: none; border: 0;
+  object-fit: cover; object-position: center 29%; opacity: 0.42; filter: blur(20px); }
+
 .wrap.wide { max-width: 860px; }
 
 /* top bar */
@@ -72,7 +81,7 @@ body::before {
   color: var(--blue); margin-bottom: 0.9rem;
 }
 h1 {
-  font-family: var(--font-display); font-weight: 400;
+  font-family: var(--font-display); font-weight: 700;
   font-size: clamp(1.9rem, 4.6vw, 3.1rem); line-height: 1.08;
   text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 0.8rem;
 }
