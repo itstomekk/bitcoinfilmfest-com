@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-02 — Route inventory brought up to date
+
+- The route inventory (`SITEMAP-PLAN.md` and `site/_data/sitemap.json`) still carried the September counts. It now matches the current build: 212 generated pages, 173 of them public (78 films, 7 companies, 30 Reel entries, 34 press-room pages, 20 core pages) and 36 old-address redirects.
+- The public `/sitemap/` page and `sitemap.xml` are generated from the pages themselves and were already correct; no page was added or removed.
+
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
 - The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
