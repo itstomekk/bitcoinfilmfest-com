@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
+
+- The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
+- On the BFF’25 page the two photo grids (the 20 highlights and the full archive) now run edge to edge across the screen, like the photo rail above them, instead of sitting in a narrower column. The photo rails on the BFF’25, ’26 and ’27 pages already ran edge to edge.
+
 ## 2026-12-02 — BFF’26 press room: soft photo backdrop and bold titles
 
 - The 17 press-room articles (English and Polish) now open with the same soft, blurred photo spread across the top of the page that the Reel entries have, using each article's own photo. Article titles are bold.
