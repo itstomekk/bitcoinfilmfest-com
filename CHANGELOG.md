@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-02 — BFF’26 press room: soft photo backdrop and bold titles
+
+- The 17 press-room articles (English and Polish) now open with the same soft, blurred photo spread across the top of the page that the Reel entries have, using each article's own photo. Article titles are bold.
+
 ## 2026-12-01 — Reel entries: softly blurred picture behind the headline, film posters on interviews
 
 - Every Reel entry now opens with a soft, blurred picture spread across the full width of the cinema screen from its top edge, fading out below the headline. Entries about a specific film use that film's poster; the rest use a photo from festival archives.
