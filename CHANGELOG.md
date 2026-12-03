@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-24 — BFF’27 programme ideas
+
+- The BFF’27 page adds a "Programme ideas" section: Revolution.Rocks, Pitch Stage, Art Hall, Film & Bitcoin workshops and a Community Stage, all marked as proposals with dates and details subject to confirmation.
+
 ## 2026-12-24 — Hummingbird: more official videos
 
 - The Hummingbird page links the official trailer, sizzle reel and teaser hosted on the film’s own website, under the YouTube trailer.
