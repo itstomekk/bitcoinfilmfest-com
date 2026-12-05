@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-04 — Press room design
+
+- Gave the English and Polish 2026 press hub the main site's navigation and footer, and made press pages darker and easier to read.
+- Moved the other 2026 press pages (articles, FAQ and info-base, English and Polish) onto the same navigation, footer and readable dark layout.
+
 ## 2026-12-04 — Film page details
 
 - Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
