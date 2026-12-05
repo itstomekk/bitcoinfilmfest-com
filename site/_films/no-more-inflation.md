@@ -92,7 +92,7 @@ sources:
   - label: "No More Inflation — official film site and credited participants"
     url: "https://nomoreinflation.com/"
   - label: "Bitcoin FilmFest — BFF25 official selection"
-    url: "https://bitcoinfilmfest.com/part-one-official-selection-feature-films-at-bff25"
+    url: "https://bitcoinfilmfest.com/25/#bff25-features"
   - label: "Bitcoin FilmFest — BFF25 programme and dates"
     url: "https://bitcoinfilmfest.com/bff25"
   - label: "BFF25 Event Recap — Golden Rabbit award"

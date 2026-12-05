@@ -38,7 +38,7 @@ The bitcoin-friendly streaming platform where you can watch, for example 📽️
 
 Yet, it’s not just the content available on this platform that makes it special…
 
-We ran an exclusive 👀 interview with Zack, founder of IndeeHub, to show you in details how unique this platform is. [Read the whole thing.](https://bitcoinfilmfest.com/interviews/zack-mahoney-and-indeehub-sep-2024/)
+We ran an exclusive 👀 interview with Zack, founder of IndeeHub, to show you in details how unique this platform is. [Read the whole thing.](https://bitcoinfilmfest.com/reel/zack-mahoney-indeehub/)
 
 “The revolution is in payments, but the evolution is in the business of filmmaking. (…) We hope that audience members appreciate the value of their time, and that filmmakers are rewarded for the effort you spend watching their work. This exchange of value is unique and fundamental to the experience.”
 

@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-05 — Reel: last news from the X archive
+
+- Added eight film news items found in the last pass over the Bitcoin FilmFest X archive: Bitcoin Is Beautiful (2023), Tuttle Twins "Bitcoin and the Beast" (2023), Futurama "How the West Was 1010001" (2023), Who Is Bitcoin? (2023), The Legendary Treasure of Satoshi Nakamoto (2024), Inside Peru's Hidden Bitcoin Revolution (2024), Tuttle Twins "A Bitcoin Bash & Corrupted Cash" (2024) and Inconfiscable (2025). Each is dated to its release or air date.
+
 ## 2026-12-04 — Film page: One Attempt Remaining status
 
 - Added the film's real stage to the One Attempt Remaining page: shot from March 2026 in Los Angeles, Long Beach and Puerto Plata, now in post-production, no release date, trailer or official stills yet. Added three sources.
@@ -10,12 +14,17 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
 - Awards and screenings on film pages now read as plain sentences instead of raw data (The Fall of 2008).
+- Fixed broken links in film pages, Reel stories and the BFF’26 page, and removed a private source from a film page.
 
 ## 2026-12-04 — Film pages: hero no longer squeezes or cuts off the title
 
 - On film pages with a poster, the title, type line, chips and synopsis could be squeezed into a thin column or cut off at the top of the hero, on phones and tablets and on a few desktop pages. The hero now grows to fit its text, the poster sits above the text on phones, and long titles and platform chips wrap instead of running out of the box.
 - Film pages with a backdrop but no poster use the full width for their text.
 - Film hero text now has a dark translucent backdrop for readability over bright artwork; the type line on plain film pages is darker too.
+
+## 2026-12-03 — Film page: Tuttle Twins corrected
+
+- Rewrote the Tuttle Twins page from sources. The old page named the wrong studio (Libertas Media), gave a wrong release date and a placeholder trailer link, and mentioned DVD sales. It now credits Angel Studios and the Harmon Brothers, Connor Boyack's books and the two Bitcoin episodes (Bitcoin and the Beast, 2023; A Bitcoin Bash & Corrupted Cash, 2024), with Angel and press-release sources.
 
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
