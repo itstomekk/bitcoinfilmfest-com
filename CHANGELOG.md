@@ -14,6 +14,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - Gave the English and Polish 2026 press hub the main site's navigation and footer, and made press pages darker and easier to read.
 - Moved the other 2026 press pages (articles, FAQ and info-base, English and Polish) onto the same navigation, footer and readable dark layout.
+- Gave the press kit page (logos, laurels, posters, rabbit, colours and type) the main site's navigation and footer, with a darker, roomier layout and larger text; all downloads and links are unchanged.
 
 ## 2026-12-04 — Film page details
 

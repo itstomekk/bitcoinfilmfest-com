@@ -1,0 +1,258 @@
+/*
+  Press kit (/presskit/) — dark, roomy layout on the shared site shell.
+  Everything is scoped under body.presskit so it cannot leak to other pages.
+  Colours come from /tokens.css; the only literals are the brand swatches in the HTML.
+  Nothing here is smaller than 0.75rem (12px).
+*/
+
+body.presskit {
+  --pk-bg: var(--color-room-raised);
+  --pk-card: var(--color-footer);
+  --pk-line: color-mix(in oklch, var(--color-on-dark) 24%, var(--color-room-raised));
+  --pk-soft: color-mix(in oklch, var(--color-on-dark) 78%, var(--color-room-raised));
+  --pk-dim: color-mix(in oklch, var(--color-on-dark) 66%, var(--color-room-raised));
+  --pk-wrap: 1312px;
+  --blue: var(--color-screen);
+  --blue-light: var(--color-screen-soft);
+  --text-white: var(--color-on-dark);
+
+  background: var(--color-room);
+  color: var(--color-on-dark);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+
+}
+body.presskit::before { display: none; }
+
+/* ---- shell ---- */
+.presskit .pk-main {
+  background: var(--pk-bg);
+  padding: calc(var(--nav-height) + var(--space-md)) 0 var(--space-3xl);
+}
+.presskit .wrap {
+  width: 100%;
+  max-width: var(--pk-wrap);
+  margin: 0 auto;
+  padding-inline: var(--frame-side);
+}
+.presskit .pk-main a { color: var(--blue-light); }
+.presskit .pk-main a:hover { color: var(--color-on-dark); }
+
+/* quiet edition row (kept from the old page; the site menu is the main nav) */
+.presskit .pk-edition-nav { padding: var(--space-md) 0 0; }
+.presskit .pk-edition-inner { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); }
+.presskit .pk-edition-nav a {
+  font-size: var(--text-sm);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--pk-soft);
+  padding-block: var(--space-xs);
+}
+.presskit .pk-edition-nav a.pk-edition-current { color: var(--color-on-dark); }
+
+/* ---- headings ---- */
+.presskit h1, .presskit h2, .presskit h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+.presskit h1 { font-size: clamp(2.2rem, 5.3vw, 4.65rem); max-width: 950px; margin-bottom: 0; }
+.presskit h2 { font-size: clamp(2rem, 3.4vw, 3rem); margin-bottom: 0; }
+.presskit h3 { font-size: 1.0625rem; line-height: 1.3; margin-bottom: 0; }
+.presskit .bff-name { color: var(--color-on-dark); }
+
+.presskit .section-label {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: var(--space-sm);
+}
+
+/* ---- hero ---- */
+.presskit .hero {
+  padding: clamp(3.5rem, 7vw, 6.5rem) 0 clamp(2.5rem, 4.5vw, 4.5rem);
+  border-bottom: 1px solid var(--pk-line);
+}
+.presskit .hero-tagline {
+  max-width: 64ch;
+  margin: 1.75rem 0 0;
+  color: var(--pk-soft);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.presskit .hero-meta {
+  display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem;
+  margin-top: 1.75rem;
+  font-size: 0.875rem;
+  color: var(--pk-soft);
+}
+.presskit .hero-meta a { text-decoration: none; border-bottom: 1px dotted currentColor; }
+.presskit .jump { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 3rem; }
+.presskit .jump a {
+  display: inline-flex; align-items: center;
+  min-height: 44px; padding: 0 1.1rem;
+  border: 1px solid var(--pk-line);
+  color: var(--color-paper-2);
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.presskit .jump a:hover { border-color: var(--blue-light); color: var(--blue-light); }
+
+/* ---- sections ---- */
+.presskit .section {
+  padding: clamp(3.5rem, 6vw, 4.75rem) 0 var(--space-md);
+  scroll-margin-top: calc(var(--nav-height) + var(--space-md));
+}
+.presskit .section-head {
+  display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: 2rem; padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--pk-line);
+}
+.presskit .section-head .note { font-size: 0.875rem; color: var(--pk-soft); }
+.presskit .group-title {
+  margin: 3rem 0 1.25rem;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+}
+.presskit .group-title:first-of-type { margin-top: 0.5rem; }
+
+/* ---- asset cards ---- */
+.presskit .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.625rem; }
+.presskit .card {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: transparent;
+  border: 1px solid var(--pk-line);
+}
+.presskit .card:hover { border-color: var(--blue-light); }
+.presskit .preview {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 3; overflow: hidden;
+  background: var(--pk-card);
+  border-bottom: 1px solid var(--pk-line);
+}
+.presskit .preview.light { background: #f0f0f0; }
+.presskit .preview img { max-width: 70%; max-height: 70%; object-fit: contain; }
+.presskit .pdf-icon { width: 50%; max-width: 130px; opacity: 0.85; }
+.presskit .preview .format-tag {
+  position: absolute; top: 0.75rem; right: 0.75rem;
+  background: var(--color-room); color: var(--blue-light);
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--pk-line);
+}
+.presskit .card-body { display: flex; flex-direction: column; flex: 1; gap: 0.5rem; padding: 1.25rem; min-height: 150px; }
+.presskit .card-title { color: var(--color-on-dark); }
+.presskit .card-filename { font-size: 0.8125rem; color: var(--pk-soft); overflow-wrap: anywhere; }
+.presskit .card-note { margin: 0; font-size: 0.875rem; line-height: 1.5; color: var(--pk-soft); }
+.presskit .card-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; padding-top: 0.75rem; }
+
+.presskit .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  flex: 1; min-width: 5rem; min-height: 44px; padding: 0 0.85rem;
+  border: 1px solid var(--blue-light);
+  background: transparent;
+  color: var(--blue-light);
+  font-family: var(--font-body);
+  font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-align: center;
+  text-decoration: none; cursor: pointer;
+}
+.presskit .pk-main .btn:hover { background: var(--blue-light); color: var(--color-room); }
+.presskit .pk-main .btn-primary { background: var(--blue-light); color: var(--color-room); }
+.presskit .pk-main .btn-primary:hover { background: var(--color-on-dark); border-color: var(--color-on-dark); color: var(--color-room); }
+
+/* ---- colours & type ---- */
+.presskit .swatch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+.presskit .swatch { border: 1px solid var(--pk-line); background: transparent; overflow: hidden; }
+.presskit .swatch .chip {
+  display: block; height: 96px; padding: 0; border: 0; border-radius: 0; background-color: transparent;
+}
+.presskit .swatch .chip.bordered { box-shadow: inset 0 0 0 1px var(--pk-line); }
+.presskit .swatch .meta { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.9rem 1rem 1.05rem; }
+.presskit .swatch .name { font-family: var(--font-display); font-size: 1rem; text-transform: uppercase; }
+.presskit .swatch .hex { color: var(--blue-light); font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.presskit .swatch .role { font-size: 0.8125rem; color: var(--pk-soft); }
+
+.presskit .type-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1.625rem; }
+.presskit .type-card { border: 1px solid var(--pk-line); padding: clamp(1.5rem, 3vw, 2.25rem); }
+.presskit .type-card .specimen-display {
+  font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.2rem);
+  text-transform: uppercase; line-height: 1.05; margin-bottom: 1rem; overflow-wrap: anywhere;
+}
+.presskit .type-card .specimen-body { font-size: 1.15rem; line-height: 1.5; margin-bottom: 1rem; }
+.presskit .type-card .type-name { font-family: var(--font-display); font-size: 1.0625rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.presskit .type-card .type-role,
+.presskit .type-card .type-meta { font-size: 0.875rem; color: var(--pk-soft); }
+.presskit .type-card .type-role { margin: 0.2rem 0 1rem; }
+.presskit .type-card .type-meta { margin-bottom: 1rem; }
+.presskit .type-card .type-meta a { text-decoration: none; border-bottom: 1px dotted currentColor; }
+.presskit .type-card .charset {
+  font-size: 0.8125rem; color: var(--pk-dim); letter-spacing: 0.05em;
+  border-top: 1px solid var(--pk-line); padding-top: 1rem; overflow-wrap: anywhere;
+}
+
+/* ---- usage note ---- */
+.presskit .usage {
+  margin: 1.75rem 0 0; padding: 1.5rem 1.75rem;
+  background: var(--pk-card);
+  border-left: 3px solid var(--blue-light);
+  color: var(--color-paper-2);
+  font-size: 0.9375rem; line-height: 1.7;
+}
+.presskit .usage p { margin-bottom: 0; }
+.presskit .usage strong { color: var(--color-on-dark); }
+
+/* ---- old footer band (kept for its links), then the shared footer ---- */
+.presskit .footer-band { background: var(--color-room); }
+.presskit .footer-band .footer-inner {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;
+  width: 100%; max-width: var(--pk-wrap); margin: 0 auto;
+  padding: 3rem var(--frame-side);
+  font-size: 0.875rem; line-height: 1.7;
+  color: var(--pk-soft);
+}
+.presskit .footer-band h4 {
+  margin-bottom: 0.6rem;
+  font-family: var(--font-display); font-size: 1rem; font-weight: 400; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--color-on-dark);
+}
+.presskit .footer-band p { margin-bottom: 0; }
+.presskit .footer-band a { color: var(--blue-light); text-underline-offset: 2px; }
+.presskit .footer-band a:hover { color: var(--color-on-dark); }
+.presskit .footer-band .footer-logo { display: block; width: auto; height: 42px; margin-bottom: 0.75rem; opacity: 0.9; }
+.presskit .footer-band .footer-bottom {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;
+  padding-top: 1.25rem; border-top: 1px solid var(--pk-line);
+  font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pk-dim);
+}
+
+/* ---- responsive ---- */
+@media (max-width: 980px) {
+  .presskit .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 740px) {
+  .presskit .hero { padding: 3rem 0 2.5rem; }
+  .presskit h1 { font-size: clamp(1.9rem, 9vw, 2.7rem); }
+  .presskit .hero-tagline { font-size: 1rem; }
+  .presskit .jump { margin-top: 2rem; gap: 0.5rem; }
+  .presskit .jump a { padding: 0 0.85rem; }
+  .presskit .section { padding: 3.25rem 0 0.75rem; }
+  .presskit .section-head { display: block; }
+  .presskit .section-head .note { margin-top: 0.75rem; }
+  .presskit .grid { grid-template-columns: 1fr; gap: 1.125rem; }
+  .presskit .footer-band .footer-inner { grid-template-columns: 1fr; padding-block: 2.25rem; }
+}
