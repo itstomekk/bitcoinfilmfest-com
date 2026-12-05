@@ -51,7 +51,7 @@ Propagandizing a bright orange future through creative expression. Our short com
 - BITCOIN IS MY LOVE LANGUAGE (TsunamyPower)
 - UPDATE THE SYSTEM (unknown)
 
-📺 [Check them out](https://bitcoinfilmfest.com/bff-magazine/unique-bitcoin-video-ads/)!
+📺 [Check them out](https://bitcoinfilmfest.com/reel/unique-bitcoin-video-ads/)!
 
 — **Bitcoin Cinema: Reels to Keep an Eye On** —
 
