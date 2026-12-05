@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-05 — Small front-end fixes
+
+- Kept the festival menu links and dates within the screen on phones.
+- Delayed loading below-the-fold BFF’24 artwork to make the page lighter on first visit.
+
 ## 2026-12-05 — Press FAQ for BFF’27
 
 - Updated the English and Polish press FAQ for the next festival, keeping its existing addresses.

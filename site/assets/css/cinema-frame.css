@@ -5871,3 +5871,17 @@ button.bff27-btn:disabled { cursor:not-allowed; }
   line-height: 1.4;
   text-transform: uppercase;
 }
+
+/* Keep the festival dropdown inside the mobile menu, including long locations. */
+@media (max-width: 51.999rem) {
+  .nav-menu > *,
+  .nav-dropdown a {
+    min-width: 0;
+  }
+
+  .nav-dropdown a {
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
