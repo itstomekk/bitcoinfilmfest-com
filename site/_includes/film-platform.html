@@ -1,0 +1,25 @@
+{%- assign platform_json = page.platform | jsonify -%}
+{%- assign platform_first = platform_json | slice: 0, 1 -%}
+{%- if platform_first == '[' -%}
+  {%- assign platforms = page.platform -%}
+{%- else -%}
+  {%- assign platforms = page.platform | split: '|||platform-separator|||' -%}
+{%- endif -%}
+{%- assign platform_separator = '' -%}
+{%- for platform in platforms -%}
+  {%- assign item_json = platform | jsonify -%}
+  {%- assign item_first = item_json | slice: 0, 1 -%}
+  {%- if item_first == '{' -%}
+    {%- for pair in platform -%}
+      {%- assign platform_value = pair[1] | strip -%}
+      {%- if platform_value != '' -%}
+        {%- if include.chips -%}<span class="chip chip--platform">{{ platform_value | escape }}</span>{%- else -%}{{ platform_separator }}{{ platform_value | escape }}{%- assign platform_separator = ', ' -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- else -%}
+    {%- assign platform_value = platform | strip -%}
+    {%- if platform_value != '' -%}
+      {%- if include.chips -%}<span class="chip chip--platform">{{ platform_value | escape }}</span>{%- else -%}{{ platform_separator }}{{ platform_value | escape }}{%- assign platform_separator = ', ' -%}{%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

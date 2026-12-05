@@ -1,6 +1,8 @@
 ---
 layout: film
 title: "Dare to Dream: A Story From El Salvador"
+year: 2023
+type: Documentary
 release_year: 2023
 release_date: 2023-09-05
 duration: 96

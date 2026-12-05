@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-04 — Film page details
+
+- Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
+
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
 - The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
