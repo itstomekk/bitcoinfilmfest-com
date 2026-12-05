@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-05 — Reel: last news from the X archive
+
+- Added eight film news items found in the last pass over the Bitcoin FilmFest X archive: Bitcoin Is Beautiful (2023), Tuttle Twins "Bitcoin and the Beast" (2023), Futurama "How the West Was 1010001" (2023), Who Is Bitcoin? (2023), The Legendary Treasure of Satoshi Nakamoto (2024), Inside Peru's Hidden Bitcoin Revolution (2024), Tuttle Twins "A Bitcoin Bash & Corrupted Cash" (2024) and Inconfiscable (2025). Each is dated to its release or air date.
+
 ## 2026-12-04 — Film page details
 
 - Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
