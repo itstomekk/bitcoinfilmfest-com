@@ -56,7 +56,7 @@ More and more videos from [Ioni Appelberg](https://x.com/IoniAppelberg), not onl
 
 There are many rabbit holes worth exploring… film is definitely one of them 🕳️🐇
 
-“The Earliest Movie Ever Produced: The Mystery Of A Vanishing French Inventor and Prehistoric Caves” — [guest post](https://bitcoinfilmfest.com/bff-magazine/guest-post-bff-magazine-daniel-prince-2024) by Daniel Prince ✍️
+“The Earliest Movie Ever Produced: The Mystery Of A Vanishing French Inventor and Prehistoric Caves” — [guest post](https://bitcoinfilmfest.com/reel/daniel-prince-bff-magazine/) by Daniel Prince ✍️
 
 ## A Glimpse: Making Films to Bring a Change
 

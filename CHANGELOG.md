@@ -10,6 +10,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
 - Awards and screenings on film pages now read as plain sentences instead of raw data (The Fall of 2008).
+- Fixed broken links in film pages, Reel stories and the BFF’26 page, and removed a private source from a film page.
 
 ## 2026-12-04 — Film pages: hero no longer squeezes or cuts off the title
 

@@ -55,9 +55,6 @@ links:
     url: "https://www.youtube.com/watch?v=XhL3Sl5KJu8"
 
 sources:
-  - title: "Bitcoin FilmFest Private Knowledge Base"
-    url: "bitcoin-cinema-kb.md"
-  
   - title: "Filmweb — Polish Cinema Database"
     url: "https://www.filmweb.pl/film/Carl+Menger.+Notatki+na+marginesie-2023-10032724"
   
