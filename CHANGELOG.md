@@ -8,6 +8,10 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Film pages with a backdrop but no poster use the full width for their text.
 - Film hero text now has a dark translucent backdrop for readability over bright artwork; the type line on plain film pages is darker too.
 
+## 2026-12-03 — Film page: Tuttle Twins corrected
+
+- Rewrote the Tuttle Twins page from sources. The old page named the wrong studio (Libertas Media), gave a wrong release date and a placeholder trailer link, and mentioned DVD sales. It now credits Angel Studios and the Harmon Brothers, Connor Boyack's books and the two Bitcoin episodes (Bitcoin and the Beast, 2023; A Bitcoin Bash & Corrupted Cash, 2024), with Angel and press-release sources.
+
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
 - The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
