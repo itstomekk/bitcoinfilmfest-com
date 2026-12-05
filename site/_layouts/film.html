@@ -111,7 +111,7 @@ layout: default
     <section class="cinema-profile-section">
       <p class="section-label">Awards and recognition</p>
       <ul class="cinema-profile-list">
-        {% for award in page.awards %}<li>{{ award }}</li>{% endfor %}
+        {% for award in page.awards %}{% if award.title %}<li>{{ award.title }}{% assign award_bits = award.ceremony | append: '|' | append: award.year | append: '|' | append: award.location | split: '|' %}{% assign award_parts = '' | split: '' %}{% for bit in award_bits %}{% assign bit_s = bit | strip %}{% if bit_s != '' %}{% assign award_parts = award_parts | push: bit_s %}{% endif %}{% endfor %}{% if award_parts.size > 0 %} — {{ award_parts | join: ', ' }}{% endif %}</li>{% else %}<li>{{ award }}</li>{% endif %}{% endfor %}
       </ul>
     </section>
   {% endif %}
@@ -120,7 +120,7 @@ layout: default
     <section class="cinema-profile-section">
       <p class="section-label">Screenings and festivals</p>
       <ul class="cinema-profile-list">
-        {% for screening in page.screenings %}<li>{{ screening }}</li>{% endfor %}
+        {% for screening in page.screenings %}{% if screening.venue %}<li>{{ screening.venue }}{% assign scr_bits = screening.location | append: '|' | append: screening.date | split: '|' %}{% assign scr_parts = '' | split: '' %}{% for bit in scr_bits %}{% assign bit_s = bit | strip %}{% if bit_s != '' %}{% assign scr_parts = scr_parts | push: bit_s %}{% endif %}{% endfor %}{% if scr_parts.size > 0 %} — {{ scr_parts | join: ', ' }}{% endif %}{% if screening.notes %}. {{ screening.notes }}{% endif %}</li>{% else %}<li>{{ screening }}</li>{% endif %}{% endfor %}
       </ul>
     </section>
   {% endif %}
