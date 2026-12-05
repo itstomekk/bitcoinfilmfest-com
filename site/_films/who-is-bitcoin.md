@@ -44,7 +44,7 @@ sources:
   - label: "Spiral Substack — puppet creation process (Plushie Confidential)"
     url: "https://spiralbtc.substack.com/p/plushie-confidential-2-rooting-for"
   - label: "BFF24 event page (European Halving Party)"
-    url: "https://bitcoinfilmfest.com/europeanhalvingparty/"
+    url: "https://bitcoinfilmfest.com/24/"
   - label: "Collaboration contact"
     url: "mailto:hello@herecomesbitcoin.org"
   - label: "Discord community"
