@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-04 — Film page details
+
+- Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
+- Awards and screenings on film pages now read as plain sentences instead of raw data (The Fall of 2008).
+
 ## 2026-12-04 — Film pages: hero no longer squeezes or cuts off the title
 
 - On film pages with a poster, the title, type line, chips and synopsis could be squeezed into a thin column or cut off at the top of the hero, on phones and tablets and on a few desktop pages. The hero now grows to fit its text, the poster sits above the text on phones, and long titles and platform chips wrap instead of running out of the box.

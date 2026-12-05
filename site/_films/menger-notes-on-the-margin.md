@@ -3,6 +3,7 @@ layout: film
 title: "Menger. Notes on the Margin"
 slug: menger-notes-on-the-margin
 year: 2023
+type: Documentary
 runtime: "100 min"
 director: "Tomasz Agencki"
 production_company: "Mises Institute (Poland)"
