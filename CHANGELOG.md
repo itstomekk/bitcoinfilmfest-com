@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-04 — Film page: One Attempt Remaining status
+
+- Added the film's real stage to the One Attempt Remaining page: shot from March 2026 in Los Angeles, Long Beach and Puerto Plata, now in post-production, no release date, trailer or official stills yet. Added three sources.
+
 ## 2026-12-04 — Film page details
 
 - Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
