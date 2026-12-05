@@ -52,4 +52,18 @@ sources:
     url: "https://variety.com/2025/film/news/netflix-jennifer-garner-cryptocurrency-one-attempt-remaining-1236606649/"
   - label: "TMDB — public synopsis and production status"
     url: "https://www.themoviedb.org/movie/1596838"
+  - label: "Production List: status and credits (18 November 2026)"
+    url: "https://www.productionlist.com/production/one-attempt-remaining"
+  - label: "Wikipedia: One Attempt Remaining (principal photography from 4 March 2026)"
+    url: "https://en.wikipedia.org/wiki/One_Attempt_Remaining"
+  - label: "Periódico Dominicano, 23 April 2026: filming at Playa El Pueblito, Puerto Plata"
+    url: "https://elperiodico.com.do/2026/04/23/john-cena-y-jennifer-garner-filman-en-puerto-plata/"
 ---
+
+## Status
+
+Principal photography began in Los Angeles and Long Beach in March 2026, with scenes shot on the beach at Puerto Plata in the Dominican Republic in April. Production List lists the film as in post-production on 18 November 2026. Netflix has not announced a release date and has published no trailer, poster or official still.
+
+## Why it is here
+
+A Netflix comedy from 21 Laps about a lost cryptocurrency password. Netflix's synopsis says cryptocurrency, not Bitcoin by name, so we list it as a mainstream film about the lost-keys problem and watch for how it treats the subject.
