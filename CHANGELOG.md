@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-04 — Film pages: hero no longer squeezes or cuts off the title
+
+- On film pages with a poster, the title, type line, chips and synopsis could be squeezed into a thin column or cut off at the top of the hero, on phones and tablets and on a few desktop pages. The hero now grows to fit its text, the poster sits above the text on phones, and long titles and platform chips wrap instead of running out of the box.
+- Film pages with a backdrop but no poster use the full width for their text.
+- Film hero text now has a dark translucent backdrop for readability over bright artwork; the type line on plain film pages is darker too.
+
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 
 - The Reel overview page opens with the same soft blurred photo across the top of the screen as the Reel entries, and its title is bold.
