@@ -36,6 +36,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/cinema/` | `site/cinema.md` | implemented, Cinema hub |
 | `/cinema/films/` | `site/cinema-films.md` | implemented, film hub |
 | `/cinema/companies/` | `site/cinema-companies.md` | implemented, company hub |
+| `/cinema/people/` | `site/cinema-people.md` | implemented, filmmaker hub |
 | `/credits/` | `site/credits.md` | implemented |
 | `/festivals/roadshows/` | `site/festivals-roadshows.md` | implemented |
 | `/join/` | `site/join.md` | implemented |
@@ -53,6 +54,7 @@ The 16 compatibility outputs and `/sitemap/` are listed separately so the indexa
 
 - 64 film details under `/cinema/films/<slug>/`, from `site/_films/`.
 - 7 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
+- 1 filmmaker detail under `/cinema/people/<slug>/`, from `site/_people/`.
 - 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
 - 1 standalone `/presskit/` branding book with 14 copied public download assets from the verified local `logos-page` source.

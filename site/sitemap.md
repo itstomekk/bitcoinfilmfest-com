@@ -67,6 +67,17 @@ screen: paper
         {% endfor %}
       </ol>
     </section>
+    <section class="sitemap-group" aria-labelledby="sitemap-people-heading">
+      <h2 id="sitemap-people-heading">Filmmakers</h2>
+      <ol>
+        {% assign sitemap_people = site.people | sort: 'title' %}
+        {% for person in sitemap_people %}
+          {% if person.sitemap != false and person.robots != 'noindex, nofollow' and person.robots != 'noindex, follow' %}
+            <li><a href="{{ person.url | relative_url }}"><span>{{ person.title | escape }}</span><code>{{ person.url | escape }}</code></a><span class="route-state route-state--implemented"><i class="route-dot route-dot--live" aria-hidden="true"></i>Filmmaker</span></li>
+          {% endif %}
+        {% endfor %}
+      </ol>
+    </section>
     <section class="sitemap-group" aria-labelledby="sitemap-reel-heading">
       <h2 id="sitemap-reel-heading">Reel</h2>
       <ol>
