@@ -147,12 +147,12 @@ layout: default
     {% endif %}
 
     <section class="cinema-trailer">
-      <p class="section-label">Trailer</p>
+      <p class="section-label">{{ page.trailer_label | default: 'Trailer' }}</p>
       {% if youtube_id != '' %}
         <div class="cinema-trailer-embed">
           <iframe
             src="https://www.youtube-nocookie.com/embed/{{ youtube_id | escape }}"
-            title="{{ page.title | escape }} trailer"
+            title="{{ page.title | escape }} {{ page.trailer_label | default: 'trailer' | downcase }}"
             loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allow="fullscreen; picture-in-picture"
@@ -169,7 +169,7 @@ layout: default
             allowfullscreen></iframe>
         </div>
       {% endif %}
-      <p class="cinema-trailer-fallback">If the embedded trailer does not load, <a href="{{ trailer_url | escape }}" target="_blank" rel="noopener noreferrer">{% if vimeo_id != '' %}Watch on Vimeo →{% elsif youtube_id != '' %}Watch on YouTube →{% else %}Watch the trailer →{% endif %}</a></p>
+      <p class="cinema-trailer-fallback">If the embedded {{ page.trailer_label | default: 'trailer' | downcase }} does not load, <a href="{{ trailer_url | escape }}" target="_blank" rel="noopener noreferrer">{% if vimeo_id != '' %}Watch on Vimeo →{% elsif youtube_id != '' %}Watch on YouTube →{% else %}Watch the {{ page.trailer_label | default: 'trailer' | downcase }} →{% endif %}</a></p>
     </section>
   {% endif %}
 

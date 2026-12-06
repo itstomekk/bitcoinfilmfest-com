@@ -7,6 +7,12 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Self Custody: added the eight-episode series now in development with Adrian Grenier and Matthew Carnahan (Deadline, 3 December 2026).
 - Dirty Coin: now free on Tubi and on Documentary+; added both watch links, the Festival de las Flores 2025 award, and the source. Dropped the expired Kinema listing from where to watch.
 
+## 2026-12-05 — Small front-end fixes
+
+- Kept the festival menu links and dates within the screen on phones.
+- Delayed loading below-the-fold BFF’24 artwork to make the page lighter on first visit.
+- The Immutable History page now embeds the full film from YouTube, labelled "Full film", instead of a Vimeo trailer that visitors could not open.
+
 ## 2026-12-05 — Press FAQ for BFF’27
 
 - Updated the English and Polish press FAQ for the next festival, keeping its existing addresses.
