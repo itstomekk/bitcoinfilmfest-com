@@ -6,6 +6,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - Kept the festival menu links and dates within the screen on phones.
 - Delayed loading below-the-fold BFF’24 artwork to make the page lighter on first visit.
+- The Immutable History page now embeds the full film from YouTube, labelled "Full film", instead of a Vimeo trailer that visitors could not open.
 
 ## 2026-12-05 — Press FAQ for BFF’27
 
