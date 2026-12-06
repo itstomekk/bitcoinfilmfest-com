@@ -29,7 +29,7 @@ layout: default
       <div class="cinema-hero-inner">
         {% if page.poster %}
           <figure class="cinema-hero-poster">
-            <img src="{{ page.poster | relative_url }}" alt="{{ page.poster_alt | default: page.title | escape }}" loading="eager">
+            <img src="{{ page.poster | relative_url }}" {% include responsive-attrs.html path=page.poster sizes="200px" %} alt="{{ page.poster_alt | default: page.title | escape }}" loading="eager">
             {% if page.poster_credit %}<figcaption>{{ page.poster_credit }}</figcaption>{% endif %}
             {% if page.poster_source_url %}<figcaption><a href="{{ page.poster_source_url | escape }}" target="_blank" rel="noopener noreferrer">Poster source</a></figcaption>{% elsif page.poster_source %}<figcaption>{{ page.poster_source }}</figcaption>{% endif %}
           </figure>
@@ -75,7 +75,7 @@ layout: default
       <div class="cinema-stills-grid">
         {% for still in page.stills %}
           <figure class="cinema-still">
-            <img src="{{ still.path | relative_url }}" alt="{% if still.alt %}{{ still.alt | escape }}{% else %}{{ page.title | escape }} still{% endif %}" loading="lazy">
+            <img src="{{ still.path | relative_url }}" {% include responsive-attrs.html path=still.path sizes="(max-width: 700px) 92vw, 400px" %} alt="{% if still.alt %}{{ still.alt | escape }}{% else %}{{ page.title | escape }} still{% endif %}" loading="lazy">
             {% if still.credit %}<figcaption>{{ still.credit }}</figcaption>{% endif %}
           </figure>
         {% endfor %}

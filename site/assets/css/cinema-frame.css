@@ -5307,6 +5307,7 @@ body:has(.edition-page--bff26) .topnav .nav-link {
 .bff24-hero, .bff23-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(280px,.82fr); gap: clamp(var(--space-xl),6vw,var(--space-4xl)); align-items: center; width: min(100%,1240px); margin-inline: auto; padding: clamp(var(--space-2xl),7vw,var(--space-4xl)) clamp(var(--space-md),5vw,var(--space-2xl)); color: var(--color-ink); }
 .bff24-hero { background: linear-gradient(115deg,color-mix(in oklch,var(--color-paper) 90%,transparent),color-mix(in oklch,var(--color-paper) 67%,transparent)),url('../../24/24-assets/bff24-banner.png') center/cover; }
 .bff23-hero { background: linear-gradient(115deg,color-mix(in oklch,var(--color-paper) 90%,transparent),color-mix(in oklch,var(--color-paper) 67%,transparent)),url('../../23/23-assets/bff23-community.png') center/cover; }
+@media (max-width: 1280px) { .bff23-hero { background-image: linear-gradient(115deg,color-mix(in oklch,var(--color-paper) 90%,transparent),color-mix(in oklch,var(--color-paper) 67%,transparent)),image-set(url('../../23/23-assets/bff23-community-1280w.jpg') 1x,url('../../23/23-assets/bff23-community.png') 2x); } }
 .bff24-hero h1,.bff23-hero h1 { color: var(--color-ink); }
 .bff24-hero-copy, .bff23-hero-copy { max-width: 44rem; }
 .bff24-kicker,.bff24-section-label,.bff23-kicker,.bff23-section-label { margin-block-end: var(--space-md); color: var(--archive-blue); font-family: var(--font-display); font-size: var(--text-xs); letter-spacing:.16em; text-transform:uppercase; }
@@ -5884,4 +5885,10 @@ button.bff27-btn:disabled { cursor:not-allowed; }
     white-space: normal;
     overflow-wrap: anywhere;
   }
+}
+
+/* Responsive thumbnails carry a smaller intrinsic size, so pin them to the row width they filled before. */
+.cinema-row-thumb[srcset] {
+  width: 100%;
+  height: auto;
 }

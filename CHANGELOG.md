@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-06 — Lighter archive and cinema artwork
+
+- The BFF’23 and BFF’25 photo albums, the BFF’25 page photos, the Cinema hub film rows and the film-page posters and stills now ship smaller copies next to each original and let the browser pick the size it needs. Originals, URLs and layout are unchanged.
+- Added `scripts/make_responsive_images.py`, which makes the copies and writes `site/_data/responsive_images.yml`. Run it again after adding large artwork.
+
 ## 2026-12-05 — Film pages: Self Custody series, Dirty Coin streaming
 
 - Self Custody: added the eight-episode series now in development with Adrian Grenier and Matthew Carnahan (Deadline, 3 December 2026).
