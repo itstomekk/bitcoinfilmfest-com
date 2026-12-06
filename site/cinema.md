@@ -15,7 +15,7 @@ screen: paper
       <p>Films, studios and the people building a culture around Bitcoin.</p>
     </div>
     <figure class="cinema-hero-art">
-      <img src="{{ '/assets/images/brand/bff-rabbit.png' | relative_url }}" alt="Bitcoin FilmFest rabbit mascot in the cinema" width="5073" height="7051">
+      <img src="{{ '/assets/images/brand/bff-rabbit.png' | relative_url }}" srcset="{{ '/assets/images/brand/bff-rabbit-640w.webp' | relative_url }} 640w, {{ '/assets/images/brand/bff-rabbit-1280w.webp' | relative_url }} 1280w, {{ '/assets/images/brand/bff-rabbit.png' | relative_url }} 5073w" sizes="270px" alt="Bitcoin FilmFest rabbit mascot in the cinema" width="5073" height="7051">
       <figcaption>From the Bitcoin FilmFest archive</figcaption>
     </figure>
   </header>
