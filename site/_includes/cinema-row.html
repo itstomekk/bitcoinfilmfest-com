@@ -20,7 +20,10 @@
         {% if row.type %}<span>{{ row.type }}</span>{% endif %}
         {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' }}</span>{% endif %}
       {% else %}
-        {% if kind == "company" %}
+        {% if kind == "person" %}
+          {% if row.type %}<span>{{ row.type }}</span>{% endif %}
+          {% if row.roles and row.roles.size > 0 %}<span>{{ row.roles | join: ", " }}</span>{% endif %}
+        {% elsif kind == "company" %}
           {% if row.type %}<span>{{ row.type }}</span>{% endif %}
           {% if row.established %}<span>est. {{ row.established }}</span>{% endif %}
           {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' }}</span>{% endif %}

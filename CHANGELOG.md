@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-06 — Filmmaker profiles (new page type)
+
+- Added a Filmmakers section under Cinema (`/cinema/people/`) with one profile per person: role, links, films in the database and sources. First profile: Kyle Huber, director of the Bigger Than Bitcoin series and Build on Bitcoin: The Bulgarian Journey.
+- Filmmaker pages carry Person structured data, appear on the site map and are linked from the Cinema hub. Profiles use public sources only; no photo is used until the person confirms one.
+
 ## 2026-12-05 — Film pages: Self Custody series, Dirty Coin streaming
 
 - Self Custody: added the eight-episode series now in development with Adrian Grenier and Matthew Carnahan (Deadline, 3 December 2026).

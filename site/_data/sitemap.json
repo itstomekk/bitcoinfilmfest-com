@@ -37,6 +37,7 @@
         {"route": "/cinema/", "title": "Cinema", "source": "site/cinema.md", "status": "implemented"},
         {"route": "/cinema/films/", "title": "Films", "source": "site/cinema-films.md", "status": "implemented"},
         {"route": "/cinema/companies/", "title": "Companies", "source": "site/cinema-companies.md", "status": "implemented"},
+        {"route": "/cinema/people/", "title": "Filmmakers", "source": "site/cinema-people.md", "status": "implemented"},
         {"route": "/credits/", "title": "Credits", "source": "site/credits.md", "status": "implemented"},
         {"route": "/festivals/roadshows/", "title": "Minis and roadshows", "source": "site/festivals-roadshows.md", "status": "implemented"},
         {"route": "/join/", "title": "Contribute", "source": "site/join.md", "status": "implemented"},
@@ -64,7 +65,8 @@
       "status": "current",
       "pages": [
         {"route": "/cinema/films/<slug>/", "title": "64 film profiles", "source": "site/_films/", "status": "implemented", "count": 64},
-        {"route": "/cinema/companies/<slug>/", "title": "7 company profiles", "source": "site/_companies/", "status": "implemented", "count": 7}
+        {"route": "/cinema/companies/<slug>/", "title": "7 company profiles", "source": "site/_companies/", "status": "implemented", "count": 7},
+        {"route": "/cinema/people/<slug>/", "title": "1 filmmaker profile", "source": "site/_people/", "status": "implemented", "count": 1}
       ]
     },
     {
