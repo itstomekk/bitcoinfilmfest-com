@@ -13,7 +13,7 @@
       {% assign thumb = row.poster %}
       {% if kind == "film" and thumb == nil and row.stills and row.stills.size > 0 %}{% assign thumb = row.stills[0].path %}{% endif %}
       {% if kind == "film" and thumb %}
-        <img class="cinema-row-thumb" src="{{ thumb | relative_url }}" alt="" loading="lazy">
+        <img class="cinema-row-thumb" src="{{ thumb | relative_url }}" {% include responsive-attrs.html path=thumb sizes="(max-width: 700px) 92vw, 640px" %} alt="" loading="lazy">
       {% elsif kind == "person" and row.photo %}
         <img class="cinema-row-thumb cinema-row-thumb--person" src="{{ row.photo | relative_url }}" alt="" loading="lazy">
       {% endif %}
