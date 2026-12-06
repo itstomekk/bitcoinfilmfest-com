@@ -22,6 +22,7 @@ BFF'27 runs June 24–27, 2027 at Kinoteka, Warsaw.
 - [Cinema](https://bitcoinfilmfest.com/cinema/): the Bitcoin Cinema ecosystem hub.
 - [Films database](https://bitcoinfilmfest.com/cinema/films/): films and documentaries with a Bitcoin connection, with director, cast, synopsis, and the specific Bitcoin angle for each title.
 - [Companies database](https://bitcoinfilmfest.com/cinema/companies/): studios and production companies active in Bitcoin-related film and media.
+- [Filmmakers](https://bitcoinfilmfest.com/cinema/people/): directors and creators behind Bitcoin films, with their work and sources.
 - [Reel](https://bitcoinfilmfest.com/reel/): interviews, guest posts, and festival coverage archive.
 - [Golden Rabbits](https://bitcoinfilmfest.com/awards/): festival award winners, 2023–2026.
 - [Press & Media](https://bitcoinfilmfest.com/press-and-media/): press materials and contact.
