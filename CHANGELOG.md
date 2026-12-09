@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-08 — Reel: 16 new Chronicle entries, 11 withdrawn ones removed
+
+- Added 16 Chronicle records to the Reel, including the BTC Prague booth (2023), Bitcoin FilmFest Mini in Berlin, Goa and Chiang Mai, and recent film releases.
+- Freedom Fest UK is now listed as a Bitcoin FilmFest Mini.
+- Removed 11 records the owner had already withdrawn from the Reel.
+
 ## 2026-12-05 — Film pages: Self Custody series, Dirty Coin streaming
 
 - Self Custody: added the eight-episode series now in development with Adrian Grenier and Matthew Carnahan (Deadline, 3 December 2026).
