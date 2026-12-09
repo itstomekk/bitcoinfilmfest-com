@@ -2167,6 +2167,15 @@ body.is-navigating {
   background: var(--color-paper-2);
 }
 
+.cinema-row-thumb {
+  flex: 0 0 auto;
+  width: 3.25rem;
+  height: 4.75rem;
+  object-fit: cover;
+  align-self: center;
+  border: 1px solid var(--color-ink);
+}
+
 .cinema-row-title {
   font-family: var(--font-display);
   font-size: var(--text-md);
