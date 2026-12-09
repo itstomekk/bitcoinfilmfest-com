@@ -9,7 +9,11 @@ roles:
 website: "https://kylehuber.com/"
 x: "https://x.com/thekylehuber"
 podcast: "We Are Satoshi"
-last_modified_at: 2026-12-06
+photo: "/assets/images/cinema/people/kyle-huber.jpg"
+photo_alt: "Portrait of Kyle Huber, head and shoulders."
+photo_credit: "Photo: Adopting Bitcoin 2025 speaker page"
+photo_source_url: "https://pretalx.com/ab25/speaker/KUQL9D/"
+last_modified_at: 2026-12-09
 bitcoin_angle: >
   Kyle Huber tells Bitcoin stories on film and in audio. His documentaries look at
   how people use Bitcoin and learn about it where it matters to daily life, from

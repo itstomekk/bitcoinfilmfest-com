@@ -40,6 +40,10 @@ tags:
   - Maritime
   - In-Production
   - Oswald-Horowitz
+poster: "/assets/images/cinema/films/the-legend-of-landi-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Legend of Landi: Requiem for a Floating City: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## Overview

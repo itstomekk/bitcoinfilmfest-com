@@ -41,4 +41,8 @@ sources:
     url: "https://bitcoinfilmfest.com/bff25"
   - label: "BFF25 Event Recap — Best Short award"
     url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
+poster: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Satoshi, the Creation of Bitcoin: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

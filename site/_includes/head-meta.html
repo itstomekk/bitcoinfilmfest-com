@@ -105,7 +105,8 @@
       "@type": "Person",
       "name": {{ page.title | jsonify }},
       "url": {{ page.url | absolute_url | jsonify }},
-      "description": {{ seo_description | jsonify }},
+      "description": {{ seo_description | jsonify }},{% if page.photo %}
+      "image": {{ page.photo | absolute_url | jsonify }},{% endif %}
       "sameAs": [{% if page.website %}{{ page.website | jsonify }}{% endif %}{% if page.website and page.x %}, {% endif %}{% if page.x %}{{ page.x | jsonify }}{% endif %}]
     }{% endif %}{% if page.schema_type == 'Festival' %},
     {

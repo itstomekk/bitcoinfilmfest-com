@@ -5894,3 +5894,88 @@ button.bff27-btn:disabled { cursor:not-allowed; }
     overflow-wrap: anywhere;
   }
 }
+
+/* Filmmaker profiles: portrait beside the title, larger film thumbnails */
+.cinema-profile-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-lg) var(--space-xl);
+}
+
+.cinema-profile-head .page-masthead {
+  flex: 1 1 10rem;
+  min-width: 0;
+}
+
+.cinema-profile-portrait {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.cinema-profile-portrait img {
+  display: block;
+  width: 6.5rem;
+  height: 6.5rem;
+  object-fit: cover;
+  border: 1px solid var(--color-ink);
+}
+
+.cinema-profile-portrait figcaption {
+  max-width: 6.5rem;
+  margin-block-start: var(--space-2xs);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+
+.cinema-profile-portrait figcaption a {
+  color: inherit;
+}
+
+.cinema-row-thumb--person {
+  width: 4.75rem;
+  height: 4.75rem;
+}
+
+.cinema-index--filmography .cinema-row-link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0 var(--space-lg);
+}
+
+.cinema-index--filmography .cinema-row-thumb {
+  margin: 0;
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.cinema-index--filmography .cinema-row-title {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
+.cinema-index--filmography .cinema-row-meta {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  margin-block-start: var(--space-xs);
+}
+
+.cinema-index--filmography .cinema-row-thumb {
+  width: 5.5rem;
+  height: 8.25rem;
+}
+
+@media (min-width: 40rem) {
+  .cinema-profile-portrait img {
+    width: 11rem;
+    height: 11rem;
+  }
+
+  .cinema-profile-portrait figcaption {
+    max-width: 11rem;
+  }
+}

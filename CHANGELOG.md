@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-09 — Title cards for films without artwork, filmmaker portraits
+
+- 33 film pages that had no poster or still now carry a Bitcoin FilmFest title card (portrait 800 x 1200, one colour per film), so every film row and every filmmaker profile shows an image. The cards are labelled "Title card by Bitcoin FilmFest (not official artwork)" and are replaced as soon as the rights holder sends a poster.
+- Film rows fall back to the first still when a film has stills but no poster.
+- Filmmaker profiles show a portrait next to the name, larger film thumbnails, and a photo in the Filmmakers list. First portrait: Kyle Huber (conference speaker photo, credited with a link to its source).
+
 ## 2026-12-08 — Filmmaker profiles (new page type)
 
 - Added a Filmmakers section under Cinema (`/cinema/people/`) with one profile per person: role, links, films in the database and sources. First profile: Kyle Huber, director of the Bigger Than Bitcoin series and Build on Bitcoin: The Bulgarian Journey.

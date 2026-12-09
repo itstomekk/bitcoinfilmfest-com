@@ -4,10 +4,18 @@ layout: default
 <article class="cinema-profile">
   <a class="cinema-back" href="{{ '/cinema/people/' | relative_url }}">← All filmmakers</a>
 
-  <header class="page-masthead">
-    <p class="page-context">{{ page.type }}{% if page.roles and page.roles.size > 0 %} · {{ page.roles | join: ", " }}{% endif %}</p>
-    <h1>{{ page.title }}</h1>
-  </header>
+  <div class="cinema-profile-head">
+    {% if page.photo %}
+      <figure class="cinema-profile-portrait">
+        <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title | escape }}" width="400" height="400" loading="eager">
+        {% if page.photo_credit %}<figcaption>{% if page.photo_source_url %}<a href="{{ page.photo_source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ page.photo_credit }}</a>{% else %}{{ page.photo_credit }}{% endif %}</figcaption>{% endif %}
+      </figure>
+    {% endif %}
+    <header class="page-masthead">
+      <p class="page-context">{{ page.type }}{% if page.roles and page.roles.size > 0 %} · {{ page.roles | join: ", " }}{% endif %}</p>
+      <h1>{{ page.title }}</h1>
+    </header>
+  </div>
 
   <dl class="cinema-profile-meta">
     {% if page.website %}<dt>Website</dt><dd><a href="{{ page.website }}" target="_blank" rel="noopener noreferrer">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></dd>{% endif %}
@@ -25,7 +33,7 @@ layout: default
   {% if page.filmography and page.filmography.size > 0 %}
     <section>
       <p class="section-label">Films in the database</p>
-      <ul class="cinema-index">
+      <ul class="cinema-index cinema-index--filmography">
         {% for item in page.filmography %}
           {% assign film = site.films | where: "slug", item.film | first %}
           {% if film %}

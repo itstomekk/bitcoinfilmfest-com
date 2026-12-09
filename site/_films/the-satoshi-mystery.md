@@ -53,4 +53,8 @@ sources:
   - label: "IMDb — series record"
     url: "https://www.imdb.com/title/tt23777706/"
 bff_screening: "BFF'23 — first prize (most votes), Warsaw, March 2023"
+poster: "/assets/images/cinema/films/the-satoshi-mystery-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Satoshi Mystery: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

@@ -49,4 +49,8 @@ sources:
     url: "https://www.hollywoodreporter.com/movies/movie-news/new-money-comedy-film-bitcoin-rain-rannu-tallinn-poff-2025-1236430508/"
   - label: "IMDb — film credits"
     url: "https://www.imdb.com/title/tt37923632/"
+poster: "/assets/images/cinema/films/new-money-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for New Money: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

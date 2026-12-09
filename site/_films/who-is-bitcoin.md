@@ -49,4 +49,8 @@ sources:
     url: "mailto:hello@herecomesbitcoin.org"
   - label: "Discord community"
     url: "https://discord.gg/herecomesbitcoin"
+poster: "/assets/images/cinema/films/who-is-bitcoin-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Who Is Bitcoin?: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

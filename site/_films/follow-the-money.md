@@ -9,7 +9,7 @@ cast:
   - "Peter McCormack (presenter)"
 studio: "What Bitcoin Did"
 company: null
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-09
 country: "UK / El Salvador / USA / Argentina / Lebanon"
 platform: "YouTube (free)"
 trailer: null
@@ -49,6 +49,9 @@ sources:
     url: "https://noderunners.network/en/media/documentaries/what-bitcoin-did/follow-the-money-5-lebanon-life-after-the-state/162589"
   - label: "Bitcoin FilmFest on X: the Follow the Money series (May 19, 2024)"
     url: "https://x.com/bitcoinfilmfest/status/1792243319092982119"
+poster: "/assets/images/cinema/films/follow-the-money-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Follow the Money: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---
 
 ## About the series
