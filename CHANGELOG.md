@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-08 — Film page removed: The Satoshi Affair
+
+- Removed `/cinema/films/the-satoshi-affair/` at the owner's request. The film is based on Andrew O'Hagan's article about Craig Wright, who falsely claimed to be Satoshi Nakamoto; the page described it as a Satoshi film without saying so. The route now returns 404.
+- The 2024 Reel entry about the film stays, as plain text without the dead link.
+
 ## 2026-12-08 — Add Network Effect film page
 
 - New film page `/cinema/films/network-effect/`: Jenna Reid's documentary about Bitcoin Ekasi, South Africa (BFF'25 Pitching Rabbits winner, in post-production). Facts from the Geyser campaign and The Crypto Radio coverage.
