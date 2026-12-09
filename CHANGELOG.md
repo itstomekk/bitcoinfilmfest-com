@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-08 — Add Network Effect film page
+
+- New film page `/cinema/films/network-effect/`: Jenna Reid's documentary about Bitcoin Ekasi, South Africa (BFF'25 Pitching Rabbits winner, in post-production). Facts from the Geyser campaign and The Crypto Radio coverage.
+
 ## 2026-12-08 — Reel: 16 new Chronicle entries, 11 withdrawn ones removed
 
 - Added 16 Chronicle records to the Reel, including the BTC Prague booth (2023), Bitcoin FilmFest Mini in Berlin, Goa and Chiang Mai, and recent film releases.
