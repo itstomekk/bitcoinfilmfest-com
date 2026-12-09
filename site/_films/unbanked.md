@@ -45,4 +45,8 @@ sources:
     url: "https://www.unbankedmovie.com/trailer"
   - label: "Yahoo Entertainment - Coverage"
     url: "https://www.yahoo.com/entertainment/movies/articles/bitcoin-documentary-featuring-michael-saylor-212026552.html"
+poster: "/assets/images/cinema/films/unbanked-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Unbanked: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

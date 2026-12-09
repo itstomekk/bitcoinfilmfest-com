@@ -10,8 +10,12 @@
 {% assign kind = include.kind %}
 <li class="cinema-row">
   <a class="cinema-row-link" href="{{ row.url | relative_url }}">
-      {% if kind == "film" and row.poster %}
-        <img class="cinema-row-thumb" src="{{ row.poster | relative_url }}" alt="" loading="lazy">
+      {% assign thumb = row.poster %}
+      {% if kind == "film" and thumb == nil and row.stills and row.stills.size > 0 %}{% assign thumb = row.stills[0].path %}{% endif %}
+      {% if kind == "film" and thumb %}
+        <img class="cinema-row-thumb" src="{{ thumb | relative_url }}" alt="" loading="lazy">
+      {% elsif kind == "person" and row.photo %}
+        <img class="cinema-row-thumb cinema-row-thumb--person" src="{{ row.photo | relative_url }}" alt="" loading="lazy">
       {% endif %}
       <span class="cinema-row-title">{{ row.title }}</span>
     <span class="cinema-row-meta">

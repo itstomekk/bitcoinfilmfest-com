@@ -51,4 +51,8 @@ sources:
     url: "https://www.publichousepictures.com/"
   - label: "IMDb — film record and production companies"
     url: "https://www.imdb.com/title/tt36270672/"
+poster: "/assets/images/cinema/films/what-the-fck-is-my-password-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for What the F*ck Is My Password?!: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

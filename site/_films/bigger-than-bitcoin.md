@@ -8,7 +8,7 @@ director: "Kyle Huber"
 cast: []
 studio: "My First Bitcoin"
 company: null
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-09
 country: "Kenya / Indonesia / USA"
 platform: "YouTube (free)"
 trailer: "https://www.youtube.com/watch?v=8_9diRs5nBc"
@@ -44,6 +44,9 @@ sources:
     url: "https://kylehuber.com/2026/11/03/the-bitcoin-revolution-indonesia-tried-to-stop/"
   - label: "My First Bitcoin on X: Episode 2, Indonesia, is out now"
     url: "https://x.com/MyFirstBitcoin_/status/2117432117067981115"
+poster: "/assets/images/cinema/films/bigger-than-bitcoin-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Bigger Than Bitcoin: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---
 
 ## About the series

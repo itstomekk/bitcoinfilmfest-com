@@ -6,7 +6,7 @@ type: Documentary Series
 status: released
 director: "BitChamler crew"
 studio: "BitChamler"
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-09
 company: null
 country: "Serbia"
 runtime: null
@@ -39,6 +39,9 @@ sources:
     url: "https://stacker.news/items/1408454"
   - label: "BitChamler on the DvadesetJedan community page"
     url: "https://dvadesetjedan.com/iz-zajednice/bitchamler/"
+poster: "/assets/images/cinema/films/bitchamler-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for BitChamler: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---
 
 ## About the series

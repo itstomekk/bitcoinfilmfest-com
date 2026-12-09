@@ -53,6 +53,10 @@ sources:
     url: "https://sfu.sk/en/films/parallel-space/"
   - label: "Parallel Space teaser (Vimeo, uploaded 30 April 2026)"
     url: "https://vimeo.com/1188247965"
+poster: "/assets/images/cinema/films/parallel-space-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Parallel Space: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## About the film

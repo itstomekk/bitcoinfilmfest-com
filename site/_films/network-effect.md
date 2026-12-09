@@ -7,7 +7,7 @@ status: in-production
 director: "Jenna Reid"
 producer: "Jenna Reid"
 studio: null
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 company: null
 country: "South Africa"
 runtime: null
@@ -38,4 +38,7 @@ sources:
     url: "https://thecryptoradio.com/Bitcoin-s-untold-stories-earn-top-film-fest-prize"
   - label: "The Crypto Radio: Bitcoin FilmFest 2025, stories no one else is telling"
     url: "https://thecryptoradio.com/Bitcoin-FilmFest-2025-Stories-no-one-else-is-telling"
+poster: "/assets/images/cinema/films/network-effect-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Network Effect: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---

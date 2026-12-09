@@ -6,7 +6,7 @@ type: Documentary
 status: in-production
 director: "Pedro"
 studio: "Anatomy of Bitcoin (open source)"
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-09
 company: null
 country: null
 runtime: null
@@ -42,6 +42,9 @@ sources:
     url: "https://github.com/bitcoinanatomy/bitcoinanatomy"
   - label: "High Hash Rate podcast: The Anatomy of Bitcoin with Pedro (30 Jan 2024)"
     url: "https://rss.com/podcasts/high-hash-rate/1323276/"
+poster: "/assets/images/cinema/films/anatomy-of-bitcoin-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Anatomy of Bitcoin: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---
 
 ## About the project

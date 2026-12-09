@@ -92,6 +92,10 @@ contact:
   name: Jimmy Morrison
   email: Jimmy@LetUsDisagree.com
   website: https://letusdisagree.com/
+poster: "/assets/images/cinema/films/the-fall-of-2008-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Fall of 2008: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## About
