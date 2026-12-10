@@ -10,20 +10,27 @@
 {% assign kind = include.kind %}
 <li class="cinema-row">
   <a class="cinema-row-link" href="{{ row.url | relative_url }}">
-      {% if kind == "film" and row.poster %}
-        <img class="cinema-row-thumb" src="{{ row.poster | relative_url }}" alt="" loading="lazy">
+      {% assign thumb = row.poster %}
+      {% if kind == "film" and thumb == nil and row.stills and row.stills.size > 0 %}{% assign thumb = row.stills[0].path %}{% endif %}
+      {% if kind == "film" and thumb %}
+        <img class="cinema-row-thumb" src="{{ thumb | relative_url }}" alt="" loading="lazy">
+      {% elsif kind == "person" and row.photo %}
+        <img class="cinema-row-thumb cinema-row-thumb--person" src="{{ row.photo | relative_url }}" alt="" loading="lazy">
       {% endif %}
       <span class="cinema-row-title">{{ row.title }}</span>
     <span class="cinema-row-meta">
       {% if kind == "film" %}
         {% if row.year %}<span>{{ row.year }}</span>{% endif %}
         {% if row.type %}<span>{{ row.type }}</span>{% endif %}
-        {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' }}</span>{% endif %}
+        {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' | replace: '_', ' ' }}</span>{% endif %}
       {% else %}
-        {% if kind == "company" %}
+        {% if kind == "person" %}
+          {% if row.type %}<span>{{ row.type }}</span>{% endif %}
+          {% if row.roles and row.roles.size > 0 %}<span>{{ row.roles | join: ", " }}</span>{% endif %}
+        {% elsif kind == "company" %}
           {% if row.type %}<span>{{ row.type }}</span>{% endif %}
           {% if row.established %}<span>est. {{ row.established }}</span>{% endif %}
-          {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' }}</span>{% endif %}
+          {% if row.status %}<span class="cinema-status cinema-status--{{ row.status }}">{{ row.status | replace: '-', ' ' | replace: '_', ' ' }}</span>{% endif %}
         {% else %}
           {% case row.category %}
             {% when "interviews" %}{% assign category_label = "Interview" %}

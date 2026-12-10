@@ -44,6 +44,7 @@ screen: paper
   <nav class="cinema-section-nav" aria-label="Cinema sections">
     <a href="#films">Browse films ↓</a>
     <a href="#companies">Browse companies ↓</a>
+    <a href="{{ '/cinema/people/' | relative_url }}">Filmmakers →</a>
   </nav>
 
   {% assign featured_films = site.films | where: "featured", true | sort: "essential_rank" %}

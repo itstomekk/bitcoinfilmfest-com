@@ -58,6 +58,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/One_Attempt_Remaining"
   - label: "Periódico Dominicano, 23 April 2026: filming at Playa El Pueblito, Puerto Plata"
     url: "https://elperiodico.com.do/2026/04/23/john-cena-y-jennifer-garner-filman-en-puerto-plata/"
+poster: "/assets/images/cinema/films/one-attempt-remaining-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for One Attempt Remaining: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## Status
