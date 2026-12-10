@@ -39,6 +39,8 @@ official_links:
     url: "https://www.angel.com/watch/tuttle-twins/episode/de46fca9-d387-47f5-b13f-ff336885518c/season-2/episode-3/bitcoin-and-the-beast"
   - label: "Angel Studios press release: A Bitcoin Bash & Corrupted Cash (17 October 2024)"
     url: "https://www.angel.com/press/release/angel-studios-hit-show-tuttle-twins-releases-worlds-first-kids-show-about"
+  - label: "IMDb — Tuttle Twins (2021)"
+    url: "https://www.imdb.com/title/tt14330440/"
 sources:
   - label: "Angel: Tuttle Twins, series page (2021, five seasons listed)"
     url: "https://www.angel.com/watch/tuttle-twins"

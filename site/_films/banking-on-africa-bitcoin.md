@@ -14,6 +14,7 @@ synopsis: >
   One of the first documentaries focused specifically on Bitcoin adoption in Africa, this 48-minute film follows Bitcoin pioneers building financial inclusion across the continent. Centers on Alakanani Itireleng's educational mission at Botswana's SatoshiCentre and grassroots Bitcoin communities throughout the region. Explores how Bitcoin enables leapfrogging traditional banking infrastructure and financial sovereignty in emerging markets. Produced with sponsorship from Luno, a leading cryptocurrency exchange.
 bitcoin_angle: >
   Bitcoin adoption across Africa as a tool for financial inclusion and sovereignty. The film highlights how Bitcoin enables individuals and communities to bypass expensive traditional banking systems and build circular economies. Itireleng's SatoshiCentre represents grassroots education and adoption — Bitcoin as infrastructure for the unbanked, not speculation.
+trailer: "https://www.youtube.com/watch?v=J9NtkrttqKs"
 platform: "Amazon Prime Video"
 imdb: "tt12363788"
 imdb_rating: 5.6

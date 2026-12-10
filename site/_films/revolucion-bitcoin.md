@@ -36,7 +36,7 @@ bitcoin_angle: >
   a possible store of value, an educational subject and a tool discussed by
   users, lawyers, entrepreneurs and advocates across the region.
 platform: "Official site and direct distribution; availability varies"
-trailer: "https://www.youtube.com/watch?v=qb4M1lfDJSA"
+trailer: "https://www.youtube.com/watch?v=kg-zrDxRoH8"
 awards:
   - "Bitcoin FilmFest 2025 — Audience Choice / Golden Rabbit"
 screenings:

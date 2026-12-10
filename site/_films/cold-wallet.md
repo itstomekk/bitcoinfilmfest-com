@@ -54,7 +54,7 @@ bitcoin_angle: >
   drive the story. Its central question is what happens when online wealth turns
   into an irreversible loss and victims decide to take justice into their own hands.
 platform: "Digital (Apple TV, Google Play, Xbox, Fandango and Prime Video); DVD/Blu-ray"
-trailer: "https://www.youtube.com/watch?v=3AXuNaT6-Jk"
+trailer: "https://www.youtube.com/watch?v=Rv668hG9UnY"
 awards:
   - "Andrews/Bernard Award — Decentralized Pictures and Steven Soderbergh (2023)"
 screenings:
@@ -64,6 +64,8 @@ official_links:
     url: "https://wellgousa.com/films/cold-wallet"
   - label: "Apple TV"
     url: "https://tv.apple.com/us/movie/cold-wallet/umc.cmc.4gv2p8q4hmkhcaxaifj9aniar"
+  - label: "IMDb — Cold Wallet (2024)"
+    url: "https://www.imdb.com/title/tt27307826/"
 sources:
   - label: "Well Go USA — official distributor, runtime and watch options"
     url: "https://wellgousa.com/films/cold-wallet"

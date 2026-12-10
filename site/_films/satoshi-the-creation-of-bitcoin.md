@@ -18,7 +18,7 @@ bitcoin_angle: >
   explaining the protocol in documentary interviews, Machado translates the
   Satoshi origin story into a short visual treatment.
 platform: "Vimeo"
-trailer: null
+trailer: "https://www.youtube.com/watch?v=OdD9mwFG_S8"
 awards:
   - "Bitcoin FilmFest 2025 — Best Short Film / Golden Rabbit"
 screenings:

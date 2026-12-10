@@ -43,7 +43,7 @@ platform:
   - streaming: "iTunes, Amazon Prime Video, Vimeo, YouTube"
   - purchase: "Digital rental/purchase"
 
-trailer: "https://www.youtube.com/watch?v=I7vwVhzz2No"
+trailer: "https://www.youtube.com/watch?v=0S4dSXTnfms"
 
 watch:
   - title: "Vimeo On Demand"
@@ -53,6 +53,9 @@ watch:
   - title: "iTunes"
     url: "https://itunes.apple.com/us/movie/the-rise-and-rise-of-bitcoin/id823019474"
 
+official_links:
+  - label: "IMDb — The Rise and Rise of Bitcoin (2014)"
+    url: "https://www.imdb.com/title/tt2821314/"
 sources:
   - Rotten Tomatoes
   - IMDb

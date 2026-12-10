@@ -35,7 +35,7 @@ platform:
   - streaming: "iTunes, Amazon Prime Video, Google Play"
   - purchase: "Digital rental/purchase"
 
-trailer: "https://www.youtube.com/watch?v=4gDYmX8m-ME"
+trailer: "https://www.youtube.com/watch?v=tmxqlSevtkQ"
 
 watch:
   - title: "Amazon Prime Video"
@@ -45,6 +45,9 @@ watch:
   - title: "YouTube"
     url: "https://www.youtube.com/watch?v=banking-on-bitcoin"
 
+official_links:
+  - label: "IMDb — Banking on Bitcoin (2014)"
+    url: "https://www.imdb.com/title/tt5033790/"
 sources:
   - IMDb
   - Rotten Tomatoes

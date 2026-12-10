@@ -35,12 +35,15 @@ cast:
 platform:
   - streaming: "Digital purchase/rental ($17.88–$17.99)"
 
-trailer: "https://www.findingsatoshi.com/"
+trailer: "https://www.youtube.com/watch?v=gVxAwomug08"
 
 watch:
   - title: "Finding Satoshi Official"
     url: "https://www.findingsatoshi.com/"
 
+official_links:
+  - label: "IMDb — Finding Satoshi (2026)"
+    url: "https://www.imdb.com/title/tt40548010/"
 sources:
   - "Finding Satoshi official site (documentary purchase/trailer)"
   - "Bloomberg: New Documentary Traces the Origins of Bitcoin (April 2026)"

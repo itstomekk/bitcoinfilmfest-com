@@ -54,6 +54,7 @@ links:
   - title: "Director Interview (May 2025)"
     url: "https://www.youtube.com/watch?v=XhL3Sl5KJu8"
 
+trailer: "https://www.youtube.com/watch?v=9_1Y0SxqeKA"
 sources:
   - title: "Filmweb — Polish Cinema Database"
     url: "https://www.filmweb.pl/film/Carl+Menger.+Notatki+na+marginesie-2023-10032724"

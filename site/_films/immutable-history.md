@@ -28,7 +28,7 @@ bitcoin_angle: >
   single server or institution. According to Simple Proof, Screven County was
   the first county in the United States to secure election results this way.
 platform: "Vimeo (free); YouTube (free); Simple Proof"
-trailer: "https://www.youtube.com/watch?v=Sc4q7YBw8_s"
+trailer: "https://vimeo.com/1061850723"
 trailer_label: "Full film"
 bff_screening: "Bitcoin FilmFest 2025, Warsaw (May 2025)"
 screenings:

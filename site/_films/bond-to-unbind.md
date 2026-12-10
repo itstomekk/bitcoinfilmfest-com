@@ -18,7 +18,7 @@ bitcoin_angle: >
   to make Bitcoin legal tender alongside the US Dollar, challenging traditional monetary systems and exploring themes of
   financial sovereignty, independence from dollar hegemony, and the radical potential of decentralized currency.
 platform: "YouTube (free)"
-trailer: null
+trailer: "https://www.youtube.com/watch?v=EevmI3oQhfc"
 screenings:
   - "Bitcoin FilmFest 2023, Kinoteka, Warsaw (Sunday, March 26, 2023), followed by a discussion panel with director Tomer Kantor"
 official_links:

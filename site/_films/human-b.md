@@ -38,6 +38,8 @@ official_links:
     url: "https://www.aaronmucke.com/work/humanb"
   - label: "Free film with English subtitles"
     url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+  - label: "IMDb — Human B (2021)"
+    url: "https://www.imdb.com/title/tt19373464/"
 sources:
   - label: "Cinemuck — official film record and credits"
     url: "https://www.aaronmucke.com/work/humanb"
