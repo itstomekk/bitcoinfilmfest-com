@@ -2,6 +2,13 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-09 — Film pages: working trailers and IMDb links
+
+- 19 film pages now play the film's own official trailer. Before, they pointed to another film's trailer (Cold Wallet, Bitcoin: The End of Money), a removed video (Banking on Bitcoin, Cryptopia, Life on Bitcoin, Searching for Satoshi, The Rise and Rise of Bitcoin), a link that could not be played (Everyone Is Lying to You for Money, Finding Satoshi, Gods of Their Own Religion), or no trailer at all (Banking on Africa, Bond to Unbind, Menger, The Fall of 2008, Satoshi: The Creation of Bitcoin).
+- Where the existing trailer worked but came from a reviewer or a news site, it was swapped for the official upload (The Gimp and the Hitman, The New Radical, Immutable History, Revolución Bitcoin).
+- 15 pages gained an IMDb link, each checked against the IMDb title page for the same title and year.
+- Not changed in this entry: posters, stills, and factual corrections (they follow in separate entries).
+
 ## 2026-12-09 — Title cards for films without artwork, filmmaker portraits
 
 - 33 film pages that had no poster or still now carry a Bitcoin FilmFest title card (portrait 800 x 1200, one colour per film), so every film row and every filmmaker profile shows an image. The cards are labelled "Title card by Bitcoin FilmFest (not official artwork)" and are replaced as soon as the rights holder sends a poster.

@@ -31,6 +31,9 @@ poster: "/assets/images/cinema/films/this-machine-greens-title-card.jpg"
 poster_alt: "Bitcoin FilmFest title card for This Machine Greens: the film title on a dark background with a large outlined bitcoin sign."
 poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 last_modified_at: 2026-12-09
+official_links:
+  - label: "IMDb — This Machine Greens (2021)"
+    url: "https://www.imdb.com/title/tt15413222/"
 ---
 
 ## Synopsis

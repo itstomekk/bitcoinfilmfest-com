@@ -44,6 +44,8 @@ official_links:
     url: "https://encode.vhx.tv/products"
   - label: "Apple TV"
     url: "https://tv.apple.com/us/movie/death-athletic-a-dissident-architecture/umc.cmc.4yyyjn2kzan3acypq70ayqxnc"
+  - label: "IMDb — Death Athletic: A Dissident Architecture (2023)"
+    url: "https://www.imdb.com/title/tt27924829/"
 sources:
   - label: "Encode Productions — official film page and awards"
     url: "https://www.encodeproductions.com/deathathletic"
