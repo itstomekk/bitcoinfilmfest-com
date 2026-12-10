@@ -7,6 +7,10 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Corrected SEEKING SATOSHI production credits, linked the broadcaster and a clearly labelled Channel 4 clip, and removed artwork whose reuse permission is unconfirmed.
 - Corrected SILK ROAD (2021) runtime to 112 minutes.
 
+## 2026-12-09 — Free at Sea film page rename
+
+- Rename the film page to Free at Sea, add a new title card, and keep the former page address as a redirect.
+
 ## 2026-12-09 — Film pages: working trailers and IMDb links
 
 - 19 film pages now play the film's own official trailer. Before, they pointed to another film's trailer (Cold Wallet, Bitcoin: The End of Money), a removed video (Banking on Bitcoin, Cryptopia, Life on Bitcoin, Searching for Satoshi, The Rise and Rise of Bitcoin), a link that could not be played (Everyone Is Lying to You for Money, Finding Satoshi, Gods of Their Own Religion), or no trailer at all (Banking on Africa, Bond to Unbind, Menger, The Fall of 2008, Satoshi: The Creation of Bitcoin).

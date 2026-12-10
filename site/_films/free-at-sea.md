@@ -1,6 +1,6 @@
 ---
-title: "The Legend of Landi: Requiem for a Floating City"
-description: "Documentary following Italian entrepreneur Samuele Landi's audacious attempt to build a sovereign floating city in international waters—and the tragedy that ended his seasteading dream."
+title: "Free at Sea"
+description: "Free at Sea follows Italian entrepreneur Samuele Landi's audacious attempt to build a sovereign floating city in international waters—and the tragedy that ended his seasteading dream."
 year: 2027
 type: Documentary
 status: in-production
@@ -17,10 +17,10 @@ platform: "In production; no release date announced"
 trailer: null
 watch: null
 official_links:
-  - label: "Official site (now titled Free at Sea)"
+  - label: "Official site"
     url: "https://freeatseafilm.com/"
 sources:
-  - label: "Official site, now titled Free at Sea (thelegendoflandi.com redirects here)"
+  - label: "Official site (thelegendoflandi.com redirects here)"
     url: "https://freeatseafilm.com/"
   - label: "New York Times — 'How a Businessman Fleeing Fraud Charges Built a Life Offshore' (Jan 2025)"
     url: "https://www.nytimes.com/2025/01/07/business/samuele-landi-offshore-seastead.html"
@@ -40,15 +40,15 @@ tags:
   - Maritime
   - In-Production
   - Oswald-Horowitz
-poster: "/assets/images/cinema/films/the-legend-of-landi-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for The Legend of Landi: Requiem for a Floating City: the film title on a dark background with a large outlined bitcoin sign."
+poster: "/assets/images/cinema/films/free-at-sea-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Free at Sea: the film title on a dark background with a large outlined bitcoin sign."
 poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 ## Overview
 
-**The Legend of Landi: Requiem for a Floating City** is an upcoming documentary by filmmaker Oswald Horowitz. It is in production and no release date is announced on the official site. That site now presents the film as *Free at Sea*; the title used here is the one the Free Cities Podcast used in April 2026. The film chronicles the extraordinary and tragic story of Samuele Landi, a 58-year-old Italian entrepreneur who became the first person to live continuously in international waters for over 13 months while pursuing an audacious dream: building a sovereign floating city-state beyond the reach of any nation's laws.
+FREE AT SEA is an upcoming documentary by filmmaker Oswald Horowitz. It is in production and no release date is announced on the official site. The film was previously announced as THE LEGEND OF LANDI: REQUIEM FOR A FLOATING CITY. The film chronicles the extraordinary and tragic story of Samuele Landi, a 58-year-old Italian entrepreneur who became the first person to live continuously in international waters for over 13 months while pursuing an audacious dream: building a sovereign floating city-state beyond the reach of any nation's laws.
 
 ## The Story
 
@@ -80,7 +80,7 @@ Italian news outlets and the seasteading community struggled to comprehend the l
 
 ### Liberty vs. Reality
 
-*The Legend of Landi* examines the collision between libertarian ideals and material constraints. Landi's venture embodied the ultimate "exit" strategy: if you reject state authority, simply leave the state. Yet the ocean—indifferent to ideology—imposed consequences no government could have matched. The documentary explores whether true freedom from institutions is possible, or whether human survival itself depends on collective frameworks.
+FREE AT SEA examines the collision between libertarian ideals and material constraints. Landi's venture embodied the ultimate "exit" strategy: if you reject state authority, simply leave the state. Yet the ocean—indifferent to ideology—imposed consequences no government could have matched. The documentary explores whether true freedom from institutions is possible, or whether human survival itself depends on collective frameworks.
 
 ### Seasteading and the Future
 
@@ -106,7 +106,7 @@ The Free Cities Podcast episode description says Landi's life turned out to be n
 
 ## Connection to Bitcoin & Cryptocurrency Culture
 
-While *The Legend of Landi* is not explicitly a Bitcoin film, it resonates deeply with Bitcoin's ideological core: distrust of state monetary and regulatory authority, belief in decentralized governance, and the conviction that individuals should be free to opt out of state systems entirely. Samuele Landi embodied the ultimate expression of this ethos—not just financial sovereignty, but physical and jurisdictional exit.
+While FREE AT SEA is not explicitly a Bitcoin film, it resonates deeply with Bitcoin's ideological core: distrust of state monetary and regulatory authority, belief in decentralized governance, and the conviction that individuals should be free to opt out of state systems entirely. Samuele Landi embodied the ultimate expression of this ethos—not just financial sovereignty, but physical and jurisdictional exit.
 
 The film will likely appeal to audiences interested in cryptocurrency, libertarian philosophy, seasteading, and alternative governance models. It complements other films in the Bitcoin FilmFest library that explore themes of freedom, decentralization, and the human cost of pursuing radical autonomy.
 
@@ -116,4 +116,4 @@ In the seasteading community, Samuele Landi is remembered as a heroic figure—t
 
 ---
 
-*Last updated: November 15, 2026*
+*Last updated: December 10, 2026*
