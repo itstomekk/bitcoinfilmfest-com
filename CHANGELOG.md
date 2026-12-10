@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-10 — Seeking Satoshi and Silk Road film pages
+
+- Corrected SEEKING SATOSHI production credits, linked the broadcaster and a clearly labelled Channel 4 clip, and removed artwork whose reuse permission is unconfirmed.
+- Corrected SILK ROAD (2021) runtime to 112 minutes.
 
 ## 2026-12-09 — Free at Sea film page rename
 
