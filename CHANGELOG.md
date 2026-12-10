@@ -3,6 +3,10 @@
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
 
+## 2026-12-10 — Hummingbird trailer links
+
+- Link the official trailer, sizzle reel and teaser hosted by the film’s own website.
+
 ## 2026-12-09 — Free at Sea film page rename
 
 - Rename the film page to Free at Sea, add a new title card, and keep the former page address as a redirect.
