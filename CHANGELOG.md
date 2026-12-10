@@ -8,6 +8,11 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Film rows fall back to the first still when a film has stills but no poster.
 - Filmmaker profiles show a portrait next to the name, larger film thumbnails, and a photo in the Filmmakers list. First portrait: Kyle Huber (conference speaker photo, credited with a link to its source).
 
+## 2026-12-08 — Film page removed: The Satoshi Affair
+
+- Removed `/cinema/films/the-satoshi-affair/` at the owner's request. The film is based on Andrew O'Hagan's article about Craig Wright, who falsely claimed to be Satoshi Nakamoto; the page described it as a Satoshi film without saying so. The route now returns 404.
+- The 2024 Reel entry about the film stays, as plain text without the dead link.
+
 ## 2026-12-08 — Filmmaker profiles (new page type)
 
 - Added a Filmmakers section under Cinema (`/cinema/people/`) with one profile per person: role, links, films in the database and sources. First profile: Kyle Huber, director of the Bigger Than Bitcoin series and Build on Bitcoin: The Bulgarian Journey.
