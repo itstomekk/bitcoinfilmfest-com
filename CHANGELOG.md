@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+
+## 2026-12-09 — Free at Sea film page rename
+
+- Rename the film page to Free at Sea, add a new title card, and keep the former page address as a redirect.
+
 ## 2026-12-09 — Film pages: working trailers and IMDb links
 
 - 19 film pages now play the film's own official trailer. Before, they pointed to another film's trailer (Cold Wallet, Bitcoin: The End of Money), a removed video (Banking on Bitcoin, Cryptopia, Life on Bitcoin, Searching for Satoshi, The Rise and Rise of Bitcoin), a link that could not be played (Everyone Is Lying to You for Money, Finding Satoshi, Gods of Their Own Religion), or no trailer at all (Banking on Africa, Bond to Unbind, Menger, The Fall of 2008, Satoshi: The Creation of Bitcoin).
