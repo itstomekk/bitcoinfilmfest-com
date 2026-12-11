@@ -2,6 +2,13 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-11 — Guest testimonials: rotator on home and /27/, full set on /26/
+
+- All BFF'26 guest quotes now live in one data file, `site/_data/testimonials.yml` (41 quotes, up from 30; 11 added). A new quote is added there once.
+- New rotating quote block (`_includes/testimonials.html`, `assets/js/testimonials.js`): one quote at a time fading to the next, random order, no buttons or links, paused on hover and under reduced motion, and every quote stays visible as a list when JavaScript is off. Shown on the home page (12 quotes) and in the ticket section of `/27/` (14 quotes).
+- `/26/#says` is now generated from the same file and laid out in two columns.
+- Home page: the edition list now also shows BFF’25, BFF’24 and BFF’23 (archive links) under BFF’26, next to the existing BFF’27 and BFF’26 rows.
+
 ## 2026-12-10 — Seeking Satoshi and Silk Road film pages
 
 - Corrected SEEKING SATOSHI production credits, linked the broadcaster and a clearly labelled Channel 4 clip, and removed artwork whose reuse permission is unconfirmed.

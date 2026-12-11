@@ -29,6 +29,21 @@ screen: blue
         <span class="showtime-detail">Festival archive · 4–7 June 2026</span>
         <span class="showtime-action">Rewind</span>
       </a>
+      <a class="showtime" href="{{ '/25/' | relative_url }}">
+        <span class="showtime-title">BFF’25</span>
+        <span class="showtime-detail">Festival archive · 22–25 May 2025</span>
+        <span class="showtime-action">Rewind</span>
+      </a>
+      <a class="showtime" href="{{ '/24/' | relative_url }}">
+        <span class="showtime-title">BFF’24</span>
+        <span class="showtime-detail">Festival archive · 19–21 April 2024</span>
+        <span class="showtime-action">Rewind</span>
+      </a>
+      <a class="showtime" href="{{ '/23/' | relative_url }}">
+        <span class="showtime-title">BFF’23</span>
+        <span class="showtime-detail">Festival archive · 24–26 March 2023</span>
+        <span class="showtime-action">Rewind</span>
+      </a>
       <a class="showtime" href="{{ '/join/' | relative_url }}">
         <span class="showtime-title">Contribute</span>
         <span class="showtime-detail">Film · volunteer · collaborate</span>
@@ -36,6 +51,10 @@ screen: blue
       </a>
     </nav>
   </div>
+</section>
+
+<section class="home-testimonials" aria-label="What guests said">
+{% include testimonials.html feature="home" label="What people said · BFF’26" %}
 </section>
 
 <section class="home-curtain-call">
