@@ -5995,9 +5995,9 @@ button.bff27-btn:disabled { cursor:not-allowed; }
   .testimonial-rotator.is-rotating .testimonial-rotator__quote,
   .testimonial-rotator.is-rotating .testimonial-rotator__quote.is-active { transition: none; }
 }
-.home-testimonials { padding-block: var(--space-2xl) var(--space-lg); border-block-start: var(--rule-thin) solid color-mix(in oklch, var(--color-on-screen) 48%, transparent); }
+.home-testimonials { max-width: 62rem; margin-block: var(--space-2xl) var(--space-xl); padding: clamp(var(--space-lg), 4vw, var(--space-2xl)); background: var(--color-paper); color: var(--color-ink); }
 .home-testimonials .testimonial-rotator { margin-block: 0; }
-.home-testimonials .testimonial-rotator__quote cite { opacity: 1; }
+.home-testimonials .testimonial-rotator__quote cite { opacity: 0.8; }
 .bff27-band .testimonial-rotator { margin-block: 0; }
 .bff27-band--paper .testimonial-rotator__quote p { color: var(--color-ink); }
 /* /26/#says: the full set, two columns on wide screens. */
