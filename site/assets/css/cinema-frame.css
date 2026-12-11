@@ -5979,3 +5979,27 @@ button.bff27-btn:disabled { cursor:not-allowed; }
     max-width: 11rem;
   }
 }
+/* Testimonials: rotator (home, /27/) and the full list on /26/#says.
+   Data: _data/testimonials.yml, markup: _includes/testimonials.html, script: assets/js/testimonials.js.
+   Colours inherit from the band, so the rotator works on the blue screen, dark and paper bands. */
+.testimonial-rotator { max-width: 62rem; margin-block: var(--space-xl); color: inherit; }
+.testimonial-rotator__label { margin-block-end: var(--space-md); color: inherit; opacity: 0.75; font-family: var(--font-display); font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.testimonial-rotator__stage { position: relative; }
+.testimonial-rotator__quote { margin: 0 0 var(--space-lg); padding: 0.1rem 0 0.1rem var(--space-md); border-inline-start: 3px solid var(--color-accent); color: inherit; }
+.testimonial-rotator__quote p { max-width: 46ch; margin: 0 0 var(--space-sm); font-size: clamp(var(--text-md), 2.4vw, var(--text-xl)); line-height: 1.25; overflow-wrap: break-word; }
+.testimonial-rotator__quote cite { display: block; font-size: var(--text-sm); font-style: normal; letter-spacing: 0.04em; opacity: 0.75; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote { position: absolute; inset-block-start: 0; inset-inline: 0; margin: 0; opacity: 0; visibility: hidden; transition: opacity 350ms ease, visibility 0s linear 350ms; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote.is-active { opacity: 1; visibility: visible; transition: opacity 350ms ease; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote.is-leaving { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-rotator.is-rotating .testimonial-rotator__quote,
+  .testimonial-rotator.is-rotating .testimonial-rotator__quote.is-active { transition: none; }
+}
+.home-testimonials { padding-block: var(--space-2xl) var(--space-lg); border-block-start: var(--rule-thin) solid color-mix(in oklch, var(--color-on-screen) 48%, transparent); }
+.home-testimonials .testimonial-rotator { margin-block: 0; }
+.home-testimonials .testimonial-rotator__quote cite { opacity: 1; }
+.bff27-band .testimonial-rotator { margin-block: 0; }
+.bff27-band--paper .testimonial-rotator__quote p { color: var(--color-ink); }
+/* /26/#says: the full set, two columns on wide screens. */
+.edition-page--bff26 .testimonial-list { display: block; column-gap: var(--space-xl); columns: 2 24rem; }
+.edition-page--bff26 .testimonial-list .recap-quote { max-width: none; margin-block: 0 var(--space-md); break-inside: avoid; }

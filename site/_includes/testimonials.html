@@ -1,0 +1,22 @@
+{%- comment -%}
+  Testimonials from site/_data/testimonials.yml.
+  mode="list": every quote (or those with `feature` contains include.feature), as plain blockquotes.
+  default: rotator that shows one quote at a time. Without JS every quote stays visible.
+  Params: feature ("home" | "27"), label, theme ("dark" | "paper").
+{%- endcomment -%}
+{%- assign all_quotes = site.data.testimonials -%}
+{%- if include.feature -%}{%- assign quotes = all_quotes | where_exp: "t", "t.feature contains include.feature" -%}{%- else -%}{%- assign quotes = all_quotes -%}{%- endif -%}
+{%- if include.mode == "list" -%}
+{%- for t in quotes -%}
+<blockquote class="recap-quote"><p>“{{ t.quote | escape }}”</p><cite>{{ t.name | escape }}{% if t.handle %} · {{ t.handle | escape }}{% endif %} · {{ t.platform | escape }}</cite></blockquote>
+{% endfor -%}
+{%- else -%}
+<section class="testimonial-rotator testimonial-rotator--{{ include.theme | default: 'dark' }}" data-testimonial-rotator aria-label="{{ include.label | default: 'What people said about Bitcoin FilmFest 2026' | escape }}">
+<p class="testimonial-rotator__label">{{ include.label | default: 'What people said · BFF’26' | escape }}</p>
+<div class="testimonial-rotator__stage">
+{%- for t in quotes -%}
+<blockquote class="testimonial-rotator__quote" data-testimonial><p>“{{ t.quote | escape }}”</p><cite>{{ t.name | escape }}{% if t.handle %} · {{ t.handle | escape }}{% endif %} · {{ t.platform | escape }}</cite></blockquote>
+{%- endfor -%}
+</div>
+</section>
+{%- endif -%}
