@@ -44,6 +44,11 @@ screen: blue
         <span class="showtime-detail">Festival archive · 24–26 March 2023</span>
         <span class="showtime-action">Rewind</span>
       </a>
+      <a class="showtime" href="{{ '/festivals/roadshows/' | relative_url }}">
+        <span class="showtime-title">BFF Minis</span>
+        <span class="showtime-detail">Travelling cinema · roadshows</span>
+        <span class="showtime-action">Explore</span>
+      </a>
       <a class="showtime" href="{{ '/join/' | relative_url }}">
         <span class="showtime-title">Contribute</span>
         <span class="showtime-detail">Film · volunteer · collaborate</span>
@@ -54,7 +59,7 @@ screen: blue
 </section>
 
 <section class="home-testimonials" aria-label="What guests said">
-{% include testimonials.html feature="home" label="What people said · BFF’26" %}
+{% include testimonials.html feature="home" label="What guests said about BFF’26" hide_label=true %}
 </section>
 
 <section class="home-curtain-call">

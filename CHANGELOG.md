@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-11 — Home page: testimonials on paper, BFF Minis link
+
+- The home page quote rotator no longer carries a heading and now sits on a paper-coloured card instead of directly on the blue screen, which also gives the quote text stronger contrast.
+- The edition list on the home page has a new row, BFF Minis, linking to Minis & roadshows (`/festivals/roadshows/`).
+
 ## 2026-12-11 — Guest testimonials: rotator on home and /27/, full set on /26/
 
 - All BFF'26 guest quotes now live in one data file, `site/_data/testimonials.yml` (41 quotes, up from 30; 11 added). A new quote is added there once.

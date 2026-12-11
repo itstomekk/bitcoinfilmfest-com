@@ -12,7 +12,7 @@
 {% endfor -%}
 {%- else -%}
 <section class="testimonial-rotator testimonial-rotator--{{ include.theme | default: 'dark' }}" data-testimonial-rotator aria-label="{{ include.label | default: 'What people said about Bitcoin FilmFest 2026' | escape }}">
-<p class="testimonial-rotator__label">{{ include.label | default: 'What people said · BFF’26' | escape }}</p>
+{%- unless include.hide_label -%}<p class="testimonial-rotator__label">{{ include.label | default: 'What people said · BFF’26' | escape }}</p>{%- endunless -%}
 <div class="testimonial-rotator__stage">
 {%- for t in quotes -%}
 <blockquote class="testimonial-rotator__quote" data-testimonial><p>“{{ t.quote | escape }}”</p><cite>{{ t.name | escape }}{% if t.handle %} · {{ t.handle | escape }}{% endif %} · {{ t.platform | escape }}</cite></blockquote>
