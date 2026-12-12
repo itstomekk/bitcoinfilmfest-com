@@ -1,0 +1,49 @@
+---
+title: "Maiku Tsukai"
+description: "Independent filmmaker, also known as Bitcoin Shooter: director of the documentary No More Inflation, Best Movie (Golden Rabbit) at Bitcoin FilmFest 2025, and of the short Comeback Country."
+type: "Filmmaker"
+roles:
+  - "Director"
+  - "Producer"
+website: "https://nomoreinflation.com/"
+x: "https://x.com/BitcoinShooter"
+last_modified_at: 2026-12-11
+bitcoin_angle: >
+  Tsukai makes his Bitcoin films largely on his own. The site for No More
+  Inflation says: "I am a one man crew. I spent two years planning, filming and
+  editing No More Inflation. I even developed this website." His earlier short
+  Comeback Country was inspired by his visits to El Salvador.
+filmography:
+  - film: no-more-inflation
+    role: "Director. 65-minute documentary on why prices keep rising. Best Movie (Golden Rabbit), BFF'25."
+  - film: comeback-country
+    role: "Director, credited as Bitcoin Shooter. 11-minute documentary short about El Salvador."
+sources:
+  - label: "No More Inflation, official site (credits and his first-person note)"
+    url: "https://nomoreinflation.com/"
+  - label: "Bitcoin Shooter on YouTube"
+    url: "https://www.youtube.com/@bitcoinshooter/about"
+  - label: "Bitcoin Shooter on X"
+    url: "https://x.com/BitcoinShooter"
+  - label: "Adopting Bitcoin 2022: speaker page"
+    url: "https://pretalx.com/adopting-bitcoin-2022/speaker/NY8SRP/"
+  - label: "Stacker News: I spent 2 years making No More Inflation, AMA (Dec 2024)"
+    url: "https://www.stacker.news/items/798405"
+  - label: "Bitcoin Infinity Show: Bitcoin Shooter (February 2025)"
+    url: "https://www.bitcoininfinityshow.com/bitcoin-shooter-02-2025/"
+  - label: "Bitcoin FilmFest BFF'25 page"
+    url: "https://bitcoinfilmfest.com/25/"
+  - label: "BFF25 event recap (Bitcoin News)"
+    url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
+---
+
+## About
+
+Maiku Tsukai is credited as the director of No More Inflation on the film's own site, where he signs his note “Maiku”. He works under the name Bitcoin Shooter, which is also the name of his YouTube channel and his X handle, and is the credit on Comeback Country. The Bitcoin FilmFest 2025 recap prints both names together.
+
+His speaker page for Adopting Bitcoin 2022 describes him as a Bitcoiner, storyteller and filmmaker, and says he interviewed, filmed, edited, funded and distributed Comeback Country himself. In a Stacker News post in December 2024 he said he spent two years on No More Inflation and, before it, many years making short films for businesses.
+
+## Recent work
+
+- **No More Inflation** (2024): on the Bitcoin Infinity Show he says it was published on 21 November, and that a rough cut of about 30 minutes was shown in Madeira at Bitcoin Atlantis in March 2024.
+- **Comeback Country** (2022): a short documentary about El Salvador, screened with a Q&A at Adopting Bitcoin 2022.
