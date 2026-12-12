@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-11 — Filmmaker profiles, batch 2
+
+- Five new filmmaker profile pages under `/cinema/people/`: Drew Garcia (HodL), Manuel Sanabria (Hotel Bitcoin), Maiku Tsukai (No More Inflation, Comeback Country), Juan Pablo Mejía (Revolución Bitcoin) and Arthur Machado (Satoshi, the Creation of Bitcoin).
+- Each profile links to its film pages and lists public sources. Three have a credited portrait from a public page (Garcia, Mejía, Machado); Sanabria and Tsukai have none because no suitable public photo was found.
+
 ## 2026-12-11 — Home page: testimonials on paper, BFF Minis link
 
 - The home page quote rotator no longer carries a heading and now sits on a paper-coloured card instead of directly on the blue screen, which also gives the quote text stronger contrast.
