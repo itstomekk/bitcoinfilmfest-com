@@ -12,7 +12,8 @@ class TicketTermsTests(unittest.TestCase):
         for phrase in ('permalink: /27/ticket-terms/', 'one person', 'four days',
                        'attendee list', 'cancellation or rescheduling', 'sats',
                        'mandatory consumer rights', 'event information', 'Telegram',
-                       'hello@bitcoinfilmfest.com'):
+                       'hello@bitcoinfilmfest.com', 'Lightning invoice description',
+                       'anyone you share the invoice with'):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, text)
         self.assertNotIn('sent by e-mail', text)

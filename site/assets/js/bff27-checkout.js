@@ -11,6 +11,11 @@
   if (!buttons.length) return;
   var api = buttons[0].getAttribute('data-api').replace(/\/$/, '');
   var type = null;
+  // The API still returns the ticket type's stored name (D1 row 'early-bird':
+  // "BFF'27 Early Bird pass"). The visible name is set here; the id is untouched
+  // because orders, codes and the Worker all key on it.
+  var DISPLAY_NAMES = { 'early-bird': 'Pre-Release Pass' };
+  function typeName(t) { return DISPLAY_NAMES[t.id] || t.name; }
   var dialog = null;
   var pollTimer = null;
   // ?code=PLEBS21 in the page link pre-fills the discount code. The server sets every price.
@@ -108,7 +113,7 @@
       dialog = el('dialog', { 'class': 'bff27-checkout', 'aria-labelledby': 'bff27-checkout-title' }, [
         el('button', { type: 'button', 'class': 'bff27-checkout-close', 'aria-label': 'Close', text: '×' }),
         el('p', { 'class': 'bff27-section-label', text: 'BFF’27 · tickets' }),
-        el('h2', { id: 'bff27-checkout-title', text: type.name }),
+        el('h2', { id: 'bff27-checkout-title', text: typeName(type) }),
         el('div', { 'class': 'bff27-checkout-body' })
       ]);
       dialog.querySelector('.bff27-checkout-close').addEventListener('click', close);

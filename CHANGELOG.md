@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-13 — BFF’27 early-bird pass renamed Pre-Release Pass
+
+- `/27/`, the BFF’26 page and the BFF’26 press pages (English and Polish) now call the first ticket tier the Pre-Release Pass instead of the early-bird pass. Price (55,555 sats), the 100-ticket cap and the 31 December 2026 end date are unchanged.
+- The checkout dialog title now reads Pre-Release Pass whatever name the ticket API returns; the ticket type's internal id (`early-bird`) is unchanged.
+- Ticket privacy terms explain that invoice descriptions may include the buyer's e-mail address.
+
 ## 2026-12-11 — Home page: testimonials on paper, BFF Minis link
 
 - The home page quote rotator no longer carries a heading and now sits on a paper-coloured card instead of directly on the blue screen, which also gives the quote text stronger contrast.
