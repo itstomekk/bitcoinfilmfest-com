@@ -1964,7 +1964,7 @@ body.is-navigating {
 .chronicle-entry {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(6.5rem, auto) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-xs) var(--space-lg);
   padding-block: var(--space-lg);
   padding-inline-start: var(--space-lg);
@@ -1987,13 +1987,37 @@ body.is-navigating {
   content: "";
 }
 
+/* Date column: the date, with the source link under it. On phones the
+   entry stacks and the date and link share one line above the headline. */
+.chronicle-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-3xs) var(--space-sm);
+}
+
 .chronicle-date {
   color: var(--color-screen);
   font-family: var(--font-display);
-  font-size: var(--text-xs);
+  font-size: var(--text-base);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
+  line-height: 1.2;
   white-space: nowrap;
+}
+
+.chronicle-more {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  text-decoration-color: color-mix(in oklch, var(--color-muted) 40%, transparent);
+  text-underline-offset: 0.2em;
+  white-space: nowrap;
+}
+
+.chronicle-more:hover {
+  color: var(--color-screen);
+  text-decoration-color: currentColor;
 }
 
 .chronicle-source {
@@ -2074,8 +2098,13 @@ body.is-navigating {
 
 @media (min-width: 40rem) {
   .chronicle-entry {
-    grid-template-columns: 8rem minmax(0, 1fr);
+    grid-template-columns: 9.5rem minmax(0, 1fr);
     gap: var(--space-lg);
+  }
+
+  .chronicle-meta {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 

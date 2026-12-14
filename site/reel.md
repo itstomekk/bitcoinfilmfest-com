@@ -37,12 +37,13 @@ backdrop: "/assets/images/reel/backdrops/reel-index.jpg"
       <ol class="chronicle">
         {% for entry in chronicle_entries %}
           <li class="chronicle-entry">
-            <div>
+            {% assign read_more = entry.source_url | default: entry.link %}
+            <div class="chronicle-meta">
               <time class="chronicle-date" datetime="{{ entry.date | date_to_xmlschema }}">{% if entry.display_date %}{{ entry.display_date }}{% else %}{{ entry.date | date: "%b %-d, %Y" }}{% endif %}</time>
+              {% if read_more %}<a class="chronicle-more" href="{{ read_more }}" target="_blank" rel="noopener noreferrer">Read more →</a>{% endif %}
             </div>
             <div class="chronicle-body">
               {{ entry.content }}
-              {% assign read_more = entry.source_url | default: entry.link %}{% if read_more %}<p><a href="{{ read_more }}" target="_blank" rel="noopener noreferrer">Read more →</a></p>{% endif %}
             </div>
           </li>
         {% endfor %}

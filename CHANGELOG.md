@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-13 — Reel: five new Chronicle entries, bigger dates
+
+- Five new Chronicle entries on `/reel/`: the Forbes interview with Adrian Grenier on SELF CUSTODY, Tristan Thompson starring in Jason Zada's SATOSHI (The National), PLANET BITCOIN: EPISODE II, the Leipzig court's 40,000 BTC offer in the Movie2k trial (adjacent), and Bitfinex's 14 YEARS SAILING TOGETHER by Nosa Igbinedion.
+- Chronicle dates are larger (1rem, was 0.75rem), and each entry's "Read more →" link now sits under its date in the left column instead of under the headline. The date column is 9.5rem wide on screens 40rem and up; on phones each entry stacks, with the date and "Read more →" on one line above the headline.
+
 ## 2026-12-13 — BFF’27 early-bird pass renamed Pre-Release Pass
 
 - `/27/`, the BFF’26 page and the BFF’26 press pages (English and Polish) now call the first ticket tier the Pre-Release Pass instead of the early-bird pass. Price (55,555 sats), the 100-ticket cap and the 31 December 2026 end date are unchanged.
