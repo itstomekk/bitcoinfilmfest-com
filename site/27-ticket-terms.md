@@ -16,7 +16,7 @@ screen: blue
       <h2>Refunds</h2>
       <p>Tickets are non-refundable except in the event of cancellation or rescheduling. Refunds are made in sats. This policy is subject to your mandatory consumer rights.</p>
       <h2>Privacy</h2>
-      <p>We collect your e-mail address to contact you about your ticket and event information. Order information, including your e-mail address, is shared with the festival team through Telegram. If you provide an npub, it is used to send a Nostr DM.</p>
+      <p>We collect your e-mail address to contact you about your ticket and event information. Your e-mail address may be included in the Lightning invoice description and is visible to our payment provider, the paying wallet and anyone you share the invoice with. Order information, including your e-mail address, is shared with the festival team through Telegram. If you provide an npub, it is used to send a Nostr DM.</p>
       <p>For ticket, refund or privacy questions, contact <a href="mailto:hello@bitcoinfilmfest.com">hello@bitcoinfilmfest.com</a>.</p>
       <p><a href="{{ '/27/#tickets' | relative_url }}">Back to BFF’27 tickets</a></p>
     </div>

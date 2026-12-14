@@ -35,7 +35,7 @@ bitcoin_angle: >
   built on belief rather than truth. Essential viewing for understanding crypto's
   social and financial fallout.
 platform: "Limited theatrical release (April 17, 2026)"
-trailer: "https://www.imdb.com/title/tt36733913/videoplayer/vi3747108377"
+trailer: "https://www.youtube.com/watch?v=hEXxAOFqv4U"
 cast:
   - "Ben McKenzie"
   - "Morena Baccarin"

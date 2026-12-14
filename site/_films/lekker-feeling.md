@@ -62,6 +62,8 @@ official_links:
     url: "https://www.youtube.com/watch?v=P8vlzaDSNY0"
   - label: "Bitcoin Ekasi"
     url: "https://bitcoinekasi.com/"
+  - label: "IMDb — Lekker Feeling: A Bitcoin Ekasi Story (2023)"
+    url: "https://www.imdb.com/title/tt36237509/"
 sources:
   - label: "Official film site: synopsis, Bitcoin Ekasi and The Surfer Kids, fundraising goal"
     url: "https://lekkerfeelingfilm.com/"

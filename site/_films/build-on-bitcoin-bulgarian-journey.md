@@ -37,4 +37,8 @@ sources:
     url: "https://castro.fm/episode/j4keqy"
   - label: "Kyle Huber on X — post-production teaser post (September 10, 2025)"
     url: "https://x.com/thekylehuber/status/1965849631570669653"
+poster: "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Build on Bitcoin: The Bulgarian Journey: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

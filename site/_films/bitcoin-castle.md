@@ -74,4 +74,7 @@ sources:
   - label: "Einundzwanzig podcast, episode 28: Schloss Bitcoin (April 2020)"
     url: "https://www.podcast.de/episode/625055784/28-schloss-bitcoin"
 bff_screening: "BFF'26 Official Selection, Best Movie and Audience Choice (June 2026, Warsaw)"
+poster: "/assets/images/cinema/films/bitcoin-castle-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Bitcoin Castle: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---

@@ -31,7 +31,7 @@ bitcoin_angle: >
   Bitcoin's ethos of decentralization and resistance to state overreach.
   Shot as an act of defiance without budget, script, or official permission.
 platform: "naeemmahmood.co.uk (£2.99 stream or £12.99 full experience)"
-trailer: "https://www.naeemmahmood.co.uk/gods-of-their-own-religion"
+trailer: "https://www.youtube.com/watch?v=yxI7lkkqw6U"
 sources:
   - label: "Naeem Mahmood — Official Director Site"
     url: "https://www.naeemmahmood.co.uk/gods-of-their-own-religion"

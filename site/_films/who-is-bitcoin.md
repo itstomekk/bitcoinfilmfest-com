@@ -44,9 +44,13 @@ sources:
   - label: "Spiral Substack — puppet creation process (Plushie Confidential)"
     url: "https://spiralbtc.substack.com/p/plushie-confidential-2-rooting-for"
   - label: "BFF24 event page (European Halving Party)"
-    url: "https://bitcoinfilmfest.com/europeanhalvingparty/"
+    url: "https://bitcoinfilmfest.com/24/"
   - label: "Collaboration contact"
     url: "mailto:hello@herecomesbitcoin.org"
   - label: "Discord community"
     url: "https://discord.gg/herecomesbitcoin"
+poster: "/assets/images/cinema/films/who-is-bitcoin-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Who Is Bitcoin?: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

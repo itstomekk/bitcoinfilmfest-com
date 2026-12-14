@@ -26,7 +26,7 @@ bitcoin_angle: >
   all-in Bitcoin holdings are what every character is scheming to get their
   hands on.
 platform: "General release and festival screenings"
-trailer: "https://www.youtube.com/watch?v=YH6zkQTu1DA"
+trailer: "https://www.youtube.com/watch?v=KUBhqUEtlEI"
 stills:
   - path: "/assets/images/cinema/films/the-gimp-and-the-hitman-official-trailer-still.jpg"
     credit: "Baby D Productions — official trailer"

@@ -38,6 +38,8 @@ official_links:
     url: "https://unbankablemovie.com/"
   - label: "Apple TV — film listing"
     url: "https://tv.apple.com/ca/movie/unbankable/umc.cmc.2b51h3w0b2lbdrvt0af8vklx2"
+  - label: "IMDb — Unbankable (2024)"
+    url: "https://www.imdb.com/title/tt33204392/"
 sources:
   - label: "Unbankable — official synopsis"
     url: "https://unbankablemovie.com/synopsis"

@@ -25,6 +25,7 @@ crew:
     role: Producer
 synopsis: "Director Jimmy Morrison exposes the Federal Reserve and US government's bailouts and stimulus measures that resulted in the slowest economic recovery since the Great Depression, featuring leading libertarian economists and investment experts who predicted the 2008 financial crisis."
 bitcoin_angle: "Part of trilogy examining financial crises that preceded and catalyzed Bitcoin's creation; explores the systemic failures exposed in 2008."
+trailer: "https://www.youtube.com/watch?v=hurt2M2oIL4"
 awards:
   - title: Independent Filmmaking Award
     ceremony: Anthem Film Festival
@@ -92,6 +93,10 @@ contact:
   name: Jimmy Morrison
   email: Jimmy@LetUsDisagree.com
   website: https://letusdisagree.com/
+poster: "/assets/images/cinema/films/the-fall-of-2008-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Fall of 2008: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## About

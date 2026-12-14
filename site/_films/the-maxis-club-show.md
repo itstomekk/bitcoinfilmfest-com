@@ -63,6 +63,10 @@ tags:
   - comedy
   - series
   - memes
+poster: "/assets/images/cinema/films/the-maxis-club-show-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Maxis Club Show: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## Overview

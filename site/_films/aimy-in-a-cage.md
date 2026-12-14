@@ -45,6 +45,8 @@ official_links:
     url: "https://www.amazon.com/Aimy-Cage-Blu-ray-Allisyn-Snyder/dp/B0DFFZDQ5Z"
   - label: "Daphne Qin Wu — cinematographer resume"
     url: "https://www.daphnewu.com/resume"
+  - label: "IMDb — Aimy in a Cage (2015)"
+    url: "https://www.imdb.com/title/tt3550078/"
 sources:
   - label: "Hooroo Jackson — official film page"
     url: "https://hooroojackson.com/portfolio-item/aimy-in-a-cage/"

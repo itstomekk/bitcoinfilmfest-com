@@ -31,7 +31,7 @@ bitcoin_angle: >
   a wider cypherpunk argument about privacy, autonomy and resistance to
   surveillance.
 platform: "Amazon Prime Video; Tubi; Plex (availability varies by region)"
-trailer: "https://www.youtube.com/watch?v=F-Us3DeNZLM"
+trailer: "https://www.youtube.com/watch?v=fPhuHg-BwSE"
 screenings:
   - "Sundance Film Festival 2017 — U.S. Documentary Competition; world premiere"
 official_links:

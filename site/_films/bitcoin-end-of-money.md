@@ -20,7 +20,7 @@ bitcoin_angle: >
   systems. The film positions cryptocurrency as both technological innovation and potential
   solution to inflation and financial control by central authorities.
 platform: "Apple TV, Amazon Prime Video, YouTube (streaming)"
-trailer: "https://www.youtube.com/watch?v=dUIWK0sMJDA"
+trailer: "https://www.youtube.com/watch?v=lUF6klWuB38"
 stills:
   - path: "/assets/images/cinema/films/bitcoin-end-of-money-title-plate.jpg"
     alt: "A large gold Bitcoin symbol fills the center of a dark circular field covered in dense white and pale-green binary digits, with black space surrounding the circle."

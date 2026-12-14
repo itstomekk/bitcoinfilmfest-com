@@ -9,7 +9,7 @@ type: Documentary
 status: released
 director: "Javier Borrayo"
 studio: "Simple Proof"
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-09
 company: null
 country: "United States"
 filming_locations:
@@ -29,6 +29,7 @@ bitcoin_angle: >
   the first county in the United States to secure election results this way.
 platform: "Vimeo (free); YouTube (free); Simple Proof"
 trailer: "https://vimeo.com/1061850723"
+trailer_label: "Full film"
 bff_screening: "Bitcoin FilmFest 2025, Warsaw (May 2025)"
 screenings:
   - "Bitcoin FilmFest 2025, Warsaw (May 2025)"
@@ -48,6 +49,9 @@ sources:
     url: "https://www.simpleproof.com"
   - label: "Vimeo: Immutable History, Chapter 1"
     url: "https://vimeo.com/1061850979"
+poster: "/assets/images/cinema/films/immutable-history-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Immutable History: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
 ---
 
 ## About the film

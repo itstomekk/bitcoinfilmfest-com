@@ -7,7 +7,6 @@ category: articles
 archived: true
 author: "Şelale Malkoçoğlu (AZA_21m)"
 description: "A look at nine unique Bitcoin-themed video ads across three short compilations, with an excerpt from AZA_21m on why Bitcoin advertising works differently."
-source_url: "https://bitcoinfilmfest.com/unique-bitcoin-video-ads/"
 legacy_url: "/unique-bitcoin-video-ads/"
 backdrop: "/assets/images/reel/backdrops/unique-bitcoin-video-ads.jpg"
 ---

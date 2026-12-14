@@ -64,6 +64,10 @@ collections:
     output: true
     permalink: /cinema/companies/:name/
     sort_by: title
+  people:
+    output: true
+    permalink: /cinema/people/:name/
+    sort_by: title
 
 defaults:
   - scope:
@@ -95,6 +99,14 @@ defaults:
     values:
       layout: "company"
       nav_label: "Companies"
+      screen: "paper"
+      image: "/assets/images/social/bff-social-2027.jpg"
+  - scope:
+      path: ""
+      type: "people"
+    values:
+      layout: "person"
+      nav_label: "People"
       screen: "paper"
       image: "/assets/images/social/bff-social-2027.jpg"
 

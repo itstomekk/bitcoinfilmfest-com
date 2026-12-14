@@ -44,6 +44,8 @@ official_links:
     url: "https://wellgousa.com/films/bitcoin-heist"
   - label: "San Diego Asian Film Festival — trailer"
     url: "https://www.youtube.com/watch?v=vG5UibFsWwI"
+  - label: "IMDb — Bitcoin Heist (2016)"
+    url: "https://www.imdb.com/title/tt4911780/"
 sources:
   - label: "Well Go USA — official distributor and watch options"
     url: "https://wellgousa.com/films/bitcoin-heist"

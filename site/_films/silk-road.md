@@ -16,7 +16,7 @@ cast:
 studio: "Lionsgate"
 producer: "Stephen Gans; Duncan Montgomery; David Hyman; Jack Selby; Alex Orlovsky"
 country: "USA"
-runtime: 116
+runtime: 112
 synopsis: >
   Ross Ulbricht builds the Silk Road, an online marketplace that grows into a
   billion-dollar dark-web empire, while a DEA agent works to bring him down.

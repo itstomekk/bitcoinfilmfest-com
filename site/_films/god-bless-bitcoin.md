@@ -50,6 +50,8 @@ official_links:
     url: "https://www.godblessbitcoin.com/watch/"
   - label: "New Roots Films catalogue"
     url: "https://www.newrootsfilms.com/godblessbitcoin"
+  - label: "IMDb — God Bless Bitcoin (2024)"
+    url: "https://www.imdb.com/title/tt32881100/"
 sources:
   - label: "God Bless Bitcoin — official film and team page"
     url: "https://www.godblessbitcoin.com/about"

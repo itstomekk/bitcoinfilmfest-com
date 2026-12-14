@@ -3,6 +3,7 @@ layout: film
 title: "Menger. Notes on the Margin"
 slug: menger-notes-on-the-margin
 year: 2023
+type: Documentary
 runtime: "100 min"
 director: "Tomasz Agencki"
 production_company: "Mises Institute (Poland)"
@@ -53,10 +54,8 @@ links:
   - title: "Director Interview (May 2025)"
     url: "https://www.youtube.com/watch?v=XhL3Sl5KJu8"
 
+trailer: "https://www.youtube.com/watch?v=9_1Y0SxqeKA"
 sources:
-  - title: "Bitcoin FilmFest Private Knowledge Base"
-    url: "bitcoin-cinema-kb.md"
-  
   - title: "Filmweb — Polish Cinema Database"
     url: "https://www.filmweb.pl/film/Carl+Menger.+Notatki+na+marginesie-2023-10032724"
   

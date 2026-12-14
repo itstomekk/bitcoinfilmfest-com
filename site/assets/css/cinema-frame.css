@@ -1964,7 +1964,7 @@ body.is-navigating {
 .chronicle-entry {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(6.5rem, auto) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-xs) var(--space-lg);
   padding-block: var(--space-lg);
   padding-inline-start: var(--space-lg);
@@ -1987,13 +1987,37 @@ body.is-navigating {
   content: "";
 }
 
+/* Date column: the date, with the source link under it. On phones the
+   entry stacks and the date and link share one line above the headline. */
+.chronicle-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-3xs) var(--space-sm);
+}
+
 .chronicle-date {
   color: var(--color-screen);
   font-family: var(--font-display);
-  font-size: var(--text-xs);
+  font-size: var(--text-base);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
+  line-height: 1.2;
   white-space: nowrap;
+}
+
+.chronicle-more {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  text-decoration-color: color-mix(in oklch, var(--color-muted) 40%, transparent);
+  text-underline-offset: 0.2em;
+  white-space: nowrap;
+}
+
+.chronicle-more:hover {
+  color: var(--color-screen);
+  text-decoration-color: currentColor;
 }
 
 .chronicle-source {
@@ -2074,8 +2098,13 @@ body.is-navigating {
 
 @media (min-width: 40rem) {
   .chronicle-entry {
-    grid-template-columns: 8rem minmax(0, 1fr);
+    grid-template-columns: 9.5rem minmax(0, 1fr);
     gap: var(--space-lg);
+  }
+
+  .chronicle-meta {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
@@ -2165,6 +2194,15 @@ body.is-navigating {
 .cinema-row-link:hover {
   padding-inline-start: var(--space-sm);
   background: var(--color-paper-2);
+}
+
+.cinema-row-thumb {
+  flex: 0 0 auto;
+  width: 3.25rem;
+  height: 4.75rem;
+  object-fit: cover;
+  align-self: center;
+  border: 1px solid var(--color-ink);
 }
 
 .cinema-row-title {
@@ -2629,10 +2667,17 @@ body.is-navigating {
   "All films" back link sits above it, so the pull-up landed on top of the link,
   hid its descenders behind the photo, and swallowed every click aimed at it.
   Scoped to .cinema-profile so the /cinema/ hero keeps tucking under the nav.
+
+  The same scope drops the `max-height: 70vh` that the shared block below sets for
+  /cinema/. On a profile the hero holds the poster, title, chips and synopsis, and the
+  content is bottom-aligned, so any content taller than the cap overflowed upward and
+  `overflow: hidden` cut off the title. Here the hero grows with its content; `min-height`
+  still gives short ones their presence.
 */
 .cinema-profile .cinema-hero {
   margin-block-start: 0;
   padding-block-start: 0;
+  max-height: none;
 }
 
 @media (min-width: 36rem) {
@@ -2678,18 +2723,36 @@ body.is-navigating {
   margin-inline: auto;
   padding: var(--space-xl) var(--frame-side) var(--space-3xl);
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: var(--space-xl);
   align-items: end;
+}
+
+/* Records with a backdrop but no poster have no figure: the text takes the whole row. */
+.cinema-hero-meta:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Phone: poster above, text below, one column. */
+@media (max-width: 40rem) {
+  .cinema-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-lg);
+    padding-block-end: var(--space-xl);
+  }
 }
 
 .cinema-hero-poster {
   flex: 0 0 auto;
   margin: 0;
+  /* Fixed to the image width. Left to `auto`, the photo credit in the figcaption set the
+     column to its max-content width and starved the title column. */
+  width: clamp(120px, 18vw, 200px);
 }
 
 .cinema-hero-poster img {
-  width: clamp(120px, 18vw, 200px);
+  display: block;
+  width: 100%;
   height: auto;
   aspect-ratio: 2/3;
   object-fit: cover;
@@ -2705,10 +2768,33 @@ body.is-navigating {
   letter-spacing: 0.03em;
   text-transform: uppercase;
   text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .cinema-hero-meta {
   min-width: 0;
+}
+
+/* The profile hero can grow taller than its artwork gradient. Keep the scrim
+   with the text instead, leaving the rest of the film backdrop visible. */
+.cinema-profile .cinema-hero-meta {
+  position: relative;
+  z-index: 0;
+}
+
+.cinema-profile .cinema-hero-meta::before {
+  content: "";
+  position: absolute;
+  inset: calc(var(--space-sm) * -1);
+  z-index: -1;
+  background: color-mix(in oklch, var(--color-room) 90%, transparent);
+  box-shadow: 0 0 var(--space-lg) var(--space-sm) color-mix(in oklch, var(--color-room) 90%, transparent);
+  pointer-events: none;
+}
+
+/* The shared blue context label is too light against the paper masthead. */
+.cinema-profile .page-masthead .page-context {
+  color: var(--color-ink-2);
 }
 
 .cinema-hero-type {
@@ -2723,11 +2809,12 @@ body.is-navigating {
 .cinema-hero-title {
   margin: 0 0 var(--space-md);
   font-family: var(--font-display);
-  font-size: var(--text-3xl);
+  font-size: clamp(1.75rem, 5vw, var(--text-3xl));
   font-weight: 400;
   line-height: 1.1;
   color: var(--color-on-dark);
   max-width: 50ch;
+  overflow-wrap: anywhere;
 }
 
 .cinema-hero-chips {
@@ -2756,9 +2843,17 @@ body.is-navigating {
 .chip--country { border-color: var(--color-screen); }
 .chip--platform { border-color: var(--color-muted); }
 
+/* In the hero a long platform or country list must wrap inside the chip, not run past it. */
+.cinema-hero-chips .chip {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .cinema-hero-synopsis {
   margin: 0;
   max-width: 60ch;
+  overflow-wrap: anywhere;
   color: var(--color-on-dark);
   font-size: var(--text-base);
   line-height: 1.6;
@@ -5814,3 +5909,126 @@ button.bff27-btn:disabled { cursor:not-allowed; }
   line-height: 1.4;
   text-transform: uppercase;
 }
+
+/* Keep the festival dropdown inside the mobile menu, including long locations. */
+@media (max-width: 51.999rem) {
+  .nav-menu > *,
+  .nav-dropdown a {
+    min-width: 0;
+  }
+
+  .nav-dropdown a {
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Filmmaker profiles: portrait beside the title, larger film thumbnails */
+.cinema-profile-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-lg) var(--space-xl);
+}
+
+.cinema-profile-head .page-masthead {
+  flex: 1 1 10rem;
+  min-width: 0;
+}
+
+.cinema-profile-portrait {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.cinema-profile-portrait img {
+  display: block;
+  width: 6.5rem;
+  height: 6.5rem;
+  object-fit: cover;
+  border: 1px solid var(--color-ink);
+}
+
+.cinema-profile-portrait figcaption {
+  max-width: 6.5rem;
+  margin-block-start: var(--space-2xs);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+
+.cinema-profile-portrait figcaption a {
+  color: inherit;
+}
+
+.cinema-row-thumb--person {
+  width: 4.75rem;
+  height: 4.75rem;
+}
+
+.cinema-index--filmography .cinema-row-link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0 var(--space-lg);
+}
+
+.cinema-index--filmography .cinema-row-thumb {
+  margin: 0;
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.cinema-index--filmography .cinema-row-title {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
+.cinema-index--filmography .cinema-row-meta {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  margin-block-start: var(--space-xs);
+}
+
+.cinema-index--filmography .cinema-row-thumb {
+  width: 5.5rem;
+  height: 8.25rem;
+}
+
+@media (min-width: 40rem) {
+  .cinema-profile-portrait img {
+    width: 11rem;
+    height: 11rem;
+  }
+
+  .cinema-profile-portrait figcaption {
+    max-width: 11rem;
+  }
+}
+/* Testimonials: rotator (home, /27/) and the full list on /26/#says.
+   Data: _data/testimonials.yml, markup: _includes/testimonials.html, script: assets/js/testimonials.js.
+   Colours inherit from the band, so the rotator works on the blue screen, dark and paper bands. */
+.testimonial-rotator { max-width: 62rem; margin-block: var(--space-xl); color: inherit; }
+.testimonial-rotator__label { margin-block-end: var(--space-md); color: inherit; opacity: 0.75; font-family: var(--font-display); font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.testimonial-rotator__stage { position: relative; }
+.testimonial-rotator__quote { margin: 0 0 var(--space-lg); padding: 0.1rem 0 0.1rem var(--space-md); border-inline-start: 3px solid var(--color-accent); color: inherit; }
+.testimonial-rotator__quote p { max-width: 46ch; margin: 0 0 var(--space-sm); font-size: clamp(var(--text-md), 2.4vw, var(--text-xl)); line-height: 1.25; overflow-wrap: break-word; }
+.testimonial-rotator__quote cite { display: block; font-size: var(--text-sm); font-style: normal; letter-spacing: 0.04em; opacity: 0.75; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote { position: absolute; inset-block-start: 0; inset-inline: 0; margin: 0; opacity: 0; visibility: hidden; transition: opacity 350ms ease, visibility 0s linear 350ms; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote.is-active { opacity: 1; visibility: visible; transition: opacity 350ms ease; }
+.testimonial-rotator.is-rotating .testimonial-rotator__quote.is-leaving { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-rotator.is-rotating .testimonial-rotator__quote,
+  .testimonial-rotator.is-rotating .testimonial-rotator__quote.is-active { transition: none; }
+}
+.home-testimonials { max-width: 62rem; margin-block: var(--space-2xl) var(--space-xl); padding: clamp(var(--space-lg), 4vw, var(--space-2xl)); background: var(--color-paper); color: var(--color-ink); }
+.home-testimonials .testimonial-rotator { margin-block: 0; }
+.home-testimonials .testimonial-rotator__quote cite { opacity: 0.8; }
+.bff27-band .testimonial-rotator { margin-block: 0; }
+.bff27-band--paper .testimonial-rotator__quote p { color: var(--color-ink); }
+/* /26/#says: the full set, two columns on wide screens. */
+.edition-page--bff26 .testimonial-list { display: block; column-gap: var(--space-xl); columns: 2 24rem; }
+.edition-page--bff26 .testimonial-list .recap-quote { max-width: none; margin-block: 0 var(--space-md); break-inside: avoid; }

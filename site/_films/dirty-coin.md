@@ -47,11 +47,18 @@ bitcoin_angle: >
   contrasting environmental criticism with arguments about flexible demand,
   stranded energy and local development. Its focus on real operations and
   communities makes the mining debate concrete rather than abstract.
-platform: "IndeeHub (watch online); Kinema (worldwide virtual and in-person screening bookings; listed through October 7, 2026)"
+platform:
+  - "Tubi (free)"
+  - "Documentary+"
+  - "IndeeHub"
 trailer: "https://www.youtube.com/watch?v=6zD9SBUjIEE"
 official_links:
   - label: "Official film site"
     url: "https://www.dirtycointhemovie.com/"
+  - label: "Watch free — Tubi"
+    url: "https://tubitv.com/movies/100061234/dirty-coin-the-bitcoin-mining-documentary"
+  - label: "Watch — Documentary+"
+    url: "https://docplus.com/show-details/dirty-coin"
   - label: "Watch online — IndeeHub"
     url: "https://indeehub.studio/film/dirtycoin"
   - label: "Screening bookings — Kinema"
@@ -60,6 +67,7 @@ official_links:
     url: "https://bitcoinfilmfest.com/24/"
 awards:
   - "Bitcoin FilmFest BFF'24 — Best Movie"
+  - "Festival de las Flores, Mexico City 2025 — Best Documentary"
   - "Liverpool Indie Awards 2025 — Best Feature Documentary"
   - "Puerto Rico Film Festival — Best National Documentary"
   - "New York Independent Cinema Awards — Nominee"
@@ -70,6 +78,8 @@ screenings:
   - "Melbourne Lift-Off Film Festival — Official Selection"
   - "Anthem Libertarian Film Festival — Official Selection"
 sources:
+  - label: "Bitcoin News — Dirty Coin streaming on Tubi and Documentary+ (4 Dec 2026)"
+    url: "https://bitcoinnews.com/p/bitcoin-documentary-dirty-coin-tubi-documentaryplus"
   - label: "Dirty Coin official site — runtime, credits, synopsis and watch link"
     url: "https://www.dirtycointhemovie.com/"
   - label: "Kinema — credits, availability, awards and festival history"

@@ -27,9 +27,12 @@ class ParallelSpacePageTest(unittest.TestCase):
 
     def test_no_unverified_claims(self):
         text = SOURCE.read_text(encoding='utf-8')
-        for banned in ['30M', '30 million', 'stateless', 'Pitching Rabbits', 'world premiere', 'poster:']:
+        for banned in ['30M', '30 million', 'stateless', 'Pitching Rabbits', 'world premiere']:
             with self.subTest(banned=banned):
                 self.assertNotIn(banned, text)
+        # No rights-holder artwork until confirmed; a Bitcoin FilmFest title card is allowed.
+        for m in re.finditer(r'^poster: "([^"]*)"', text, re.M):
+            self.assertIn('-title-card.jpg', m.group(1))
 
     def test_no_em_dash_and_no_released_status(self):
         # The layout's own status label ("Development — Not yet released") is shared by every

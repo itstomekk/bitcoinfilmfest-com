@@ -21,9 +21,6 @@ studio: "Let Us Disagree Films"
 company: "Let Us Disagree Films"
 country: "USA"
 runtime: 71
-poster: null
-poster_credit: null
-poster_source_url: null
 stills: []
 synopsis: >
   The final film in Morrison's "Bubble Films" trilogy examines consequences of a decade of bank bailouts and zero-interest policy. A filmmaker drives 35,000 miles interviewing economists who predicted the housing crash and strategists discussing the next financial crisis.
@@ -53,4 +50,8 @@ tags:
   - bubble
   - trilogy
   - in-production
+poster: "/assets/images/cinema/films/the-bigger-bubble-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for The Bigger Bubble: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

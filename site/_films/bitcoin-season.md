@@ -50,6 +50,8 @@ official_links:
     url: "https://www.youtube.com/watch?v=vaHDsOt2Ovk"
   - label: "Official trailer on YouTube"
     url: "https://www.youtube.com/watch?v=dUIWK0sMJDA"
+  - label: "IMDb — Bitcoin Season (2026)"
+    url: "https://www.imdb.com/title/tt44872814/"
 sources:
   - label: "Bitcoin Season — official site"
     url: "https://www.bitcoinseason.film/"

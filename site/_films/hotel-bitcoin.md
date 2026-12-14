@@ -75,7 +75,7 @@ sources:
   - label: "Variety — Filmax global rights and market premiere"
     url: "https://variety.com/2024/film/global/filmax-spanish-comedy-hotel-bitcoin-1236152462/"
   - label: "Bitcoin FilmFest — BFF25 official selection"
-    url: "https://bitcoinfilmfest.com/part-one-official-selection-feature-films-at-bff25"
+    url: "https://bitcoinfilmfest.com/25/#bff25-features"
   - label: "Netflix — availability and featured cast"
     url: "https://www.netflix.com/title/81680262"
 ---

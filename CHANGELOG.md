@@ -2,10 +2,126 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-12-02 — Route inventory brought up to date
+## 2026-12-14 — Route inventory brought up to date
 
-- The route inventory (`SITEMAP-PLAN.md` and `site/_data/sitemap.json`) still carried the September counts. It now matches the current build: 212 generated pages, 173 of them public (78 films, 7 companies, 30 Reel entries, 34 press-room pages, 20 core pages) and 36 old-address redirects.
+- The route inventory (`SITEMAP-PLAN.md` and `site/_data/sitemap.json`) still carried the September counts. It now matches the current build: 224 generated pages, 184 of them public (78 films, 7 companies, 10 filmmaker profiles, 30 Reel entries, 34 press-room pages, 20 core pages) and 37 old-address redirects. Six public pages that were missing from the written list are now in it.
 - The public `/sitemap/` page and `sitemap.xml` are generated from the pages themselves and were already correct; no page was added or removed.
+
+## 2026-12-14 — Filmmaker profiles, batch 2
+
+- Nine new filmmaker profile pages under `/cinema/people/`: Drew Garcia (HodL), Manuel Sanabria (Hotel Bitcoin), Bitcoin Shooter, the working name of Maiku Tsukai (No More Inflation, Comeback Country), Juan Pablo Mejía (Revolución Bitcoin), Halana Mediavilla (Dirty Coin), Javier Borrayo (Immutable Democracy, Immutable History), Parker Worthington (My Trust in You Is Broken, Finding Home), Rob Johnson (Bitcoiners) and Jessica Solce (Death Athletic, Forging a Country).
+- Each profile links to its film pages and lists the public sources its facts come from. Eight have a credited portrait from a public page (Garcia, Sanabria, Mejía, Mediavilla, Borrayo, Solce, Worthington, and a podcast video still of Johnson); Bitcoin Shooter has none because only silhouettes of him are public.
+
+## 2026-12-13 — Reel: five new Chronicle entries, bigger dates
+
+- Five new Chronicle entries on `/reel/`: the Forbes interview with Adrian Grenier on SELF CUSTODY, Tristan Thompson starring in Jason Zada's SATOSHI (The National), PLANET BITCOIN: EPISODE II, the Leipzig court's 40,000 BTC offer in the Movie2k trial (adjacent), and Bitfinex's 14 YEARS SAILING TOGETHER by Nosa Igbinedion.
+- Chronicle dates are larger (1rem, was 0.75rem), and each entry's "Read more →" link now sits under its date in the left column instead of under the headline. The date column is 9.5rem wide on screens 40rem and up; on phones each entry stacks, with the date and "Read more →" on one line above the headline.
+
+## 2026-12-13 — BFF’27 early-bird pass renamed Pre-Release Pass
+
+- `/27/`, the BFF’26 page and the BFF’26 press pages (English and Polish) now call the first ticket tier the Pre-Release Pass instead of the early-bird pass. Price (55,555 sats), the 100-ticket cap and the 31 December 2026 end date are unchanged.
+- The checkout dialog title now reads Pre-Release Pass whatever name the ticket API returns; the ticket type's internal id (`early-bird`) is unchanged.
+- Ticket privacy terms explain that invoice descriptions may include the buyer's e-mail address.
+
+## 2026-12-11 — Home page: testimonials on paper, BFF Minis link
+
+- The home page quote rotator no longer carries a heading and now sits on a paper-coloured card instead of directly on the blue screen, which also gives the quote text stronger contrast.
+- The edition list on the home page has a new row, BFF Minis, linking to Minis & roadshows (`/festivals/roadshows/`).
+
+## 2026-12-11 — Guest testimonials: rotator on home and /27/, full set on /26/
+
+- All BFF'26 guest quotes now live in one data file, `site/_data/testimonials.yml` (41 quotes, up from 30; 11 added). A new quote is added there once.
+- New rotating quote block (`_includes/testimonials.html`, `assets/js/testimonials.js`): one quote at a time fading to the next, random order, no buttons or links, paused on hover and under reduced motion, and every quote stays visible as a list when JavaScript is off. Shown on the home page (12 quotes) and in the ticket section of `/27/` (14 quotes).
+- `/26/#says` is now generated from the same file and laid out in two columns.
+- Home page: the edition list now also shows BFF’25, BFF’24 and BFF’23 (archive links) under BFF’26, next to the existing BFF’27 and BFF’26 rows.
+
+## 2026-12-10 — Seeking Satoshi and Silk Road film pages
+
+- Corrected SEEKING SATOSHI production credits, linked the broadcaster and a clearly labelled Channel 4 clip, and removed artwork whose reuse permission is unconfirmed.
+- Corrected SILK ROAD (2021) runtime to 112 minutes.
+
+## 2026-12-09 — Free at Sea film page rename
+
+- Rename the film page to Free at Sea, add a new title card, and keep the former page address as a redirect.
+
+## 2026-12-09 — Film pages: working trailers and IMDb links
+
+- 19 film pages now play the film's own official trailer. Before, they pointed to another film's trailer (Cold Wallet, Bitcoin: The End of Money), a removed video (Banking on Bitcoin, Cryptopia, Life on Bitcoin, Searching for Satoshi, The Rise and Rise of Bitcoin), a link that could not be played (Everyone Is Lying to You for Money, Finding Satoshi, Gods of Their Own Religion), or no trailer at all (Banking on Africa, Bond to Unbind, Menger, The Fall of 2008, Satoshi: The Creation of Bitcoin).
+- Where the existing trailer worked but came from a reviewer or a news site, it was swapped for the official upload (The Gimp and the Hitman, The New Radical, Immutable History, Revolución Bitcoin).
+- 15 pages gained an IMDb link, each checked against the IMDb title page for the same title and year.
+- Not changed in this entry: posters, stills, and factual corrections (they follow in separate entries).
+
+## 2026-12-09 — Title cards for films without artwork, filmmaker portraits
+
+- 33 film pages that had no poster or still now carry a Bitcoin FilmFest title card (portrait 800 x 1200, one colour per film), so every film row and every filmmaker profile shows an image. The cards are labelled "Title card by Bitcoin FilmFest (not official artwork)" and are replaced as soon as the rights holder sends a poster.
+- Film rows fall back to the first still when a film has stills but no poster.
+- Filmmaker profiles show a portrait next to the name, larger film thumbnails, and a photo in the Filmmakers list. First portrait: Kyle Huber (conference speaker photo, credited with a link to its source).
+
+## 2026-12-08 — Film page removed: The Satoshi Affair
+
+- Removed `/cinema/films/the-satoshi-affair/` at the owner's request. The film is based on Andrew O'Hagan's article about Craig Wright, who falsely claimed to be Satoshi Nakamoto; the page described it as a Satoshi film without saying so. The route now returns 404.
+- The 2024 Reel entry about the film stays, as plain text without the dead link.
+
+## 2026-12-08 — Filmmaker profiles (new page type)
+
+- Added a Filmmakers section under Cinema (`/cinema/people/`) with one profile per person: role, links, films in the database and sources. First profile: Kyle Huber, director of the Bigger Than Bitcoin series and Build on Bitcoin: The Bulgarian Journey.
+- Filmmaker pages carry Person structured data, appear on the site map and are linked from the Cinema hub. Profiles use public sources only; no photo is used until the person confirms one.
+- Film rows: poster thumbnails are now a fixed small size (they rendered at full poster size) and statuses such as `in_production` print as "in production".
+
+## 2026-12-08 — Add Network Effect film page
+
+- New film page `/cinema/films/network-effect/`: Jenna Reid's documentary about Bitcoin Ekasi, South Africa (BFF'25 Pitching Rabbits winner, in post-production). Facts from the Geyser campaign and The Crypto Radio coverage.
+
+## 2026-12-08 — Reel: 16 new Chronicle entries, 11 withdrawn ones removed
+
+- Added 16 Chronicle records to the Reel, including the BTC Prague booth (2023), Bitcoin FilmFest Mini in Berlin, Goa and Chiang Mai, and recent film releases.
+- Freedom Fest UK is now listed as a Bitcoin FilmFest Mini.
+- Removed 11 records the owner had already withdrawn from the Reel.
+
+## 2026-12-05 — Film pages: Self Custody series, Dirty Coin streaming
+
+- Self Custody: added the eight-episode series now in development with Adrian Grenier and Matthew Carnahan (Deadline, 3 December 2026).
+- Dirty Coin: now free on Tubi and on Documentary+; added both watch links, the Festival de las Flores 2025 award, and the source. Dropped the expired Kinema listing from where to watch.
+
+## 2026-12-05 — Small front-end fixes
+
+- Kept the festival menu links and dates within the screen on phones.
+- Delayed loading below-the-fold BFF’24 artwork to make the page lighter on first visit.
+- The Immutable History page now embeds the full film from YouTube, labelled "Full film", instead of a Vimeo trailer that visitors could not open.
+
+## 2026-12-05 — Press FAQ for BFF’27
+
+- Updated the English and Polish press FAQ for the next festival, keeping its existing addresses.
+
+## 2026-12-05 — Reel: last news from the X archive
+
+- Added eight film news items found in the last pass over the Bitcoin FilmFest X archive: Bitcoin Is Beautiful (2023), Tuttle Twins "Bitcoin and the Beast" (2023), Futurama "How the West Was 1010001" (2023), Who Is Bitcoin? (2023), The Legendary Treasure of Satoshi Nakamoto (2024), Inside Peru's Hidden Bitcoin Revolution (2024), Tuttle Twins "A Bitcoin Bash & Corrupted Cash" (2024) and Inconfiscable (2025). Each is dated to its release or air date.
+
+## 2026-12-04 — Film page: One Attempt Remaining status
+
+- Added the film's real stage to the One Attempt Remaining page: shot from March 2026 in Los Angeles, Long Beach and Puerto Plata, now in post-production, no release date, trailer or official stills yet. Added three sources.
+
+## 2026-12-04 — Press room design
+
+- Gave the English and Polish 2026 press hub the main site's navigation and footer, and made press pages darker and easier to read.
+- Moved the other 2026 press pages (articles, FAQ and info-base, English and Polish) onto the same navigation, footer and readable dark layout.
+- Gave the press kit page (logos, laurels, posters, rabbit, colours and type) the main site's navigation and footer, with a darker, roomier layout and larger text; all downloads and links are unchanged.
+
+## 2026-12-04 — Film page details
+
+- Fixed film viewing details and missing film information, removed stray separators, and stopped placeholder trailer links from appearing.
+- Awards and screenings on film pages now read as plain sentences instead of raw data (The Fall of 2008).
+- Fixed broken links in film pages, Reel stories and the BFF’26 page, and removed a private source from a film page.
+
+## 2026-12-04 — Film pages: hero no longer squeezes or cuts off the title
+
+- On film pages with a poster, the title, type line, chips and synopsis could be squeezed into a thin column or cut off at the top of the hero, on phones and tablets and on a few desktop pages. The hero now grows to fit its text, the poster sits above the text on phones, and long titles and platform chips wrap instead of running out of the box.
+- Film pages with a backdrop but no poster use the full width for their text.
+- Film hero text now has a dark translucent backdrop for readability over bright artwork; the type line on plain film pages is darker too.
+
+## 2026-12-03 — Film page: Tuttle Twins corrected
+
+- Rewrote the Tuttle Twins page from sources. The old page named the wrong studio (Libertas Media), gave a wrong release date and a placeholder trailer link, and mentioned DVD sales. It now credits Angel Studios and the Harmon Brothers, Connor Boyack's books and the two Bitcoin episodes (Bitcoin and the Beast, 2023; A Bitcoin Bash & Corrupted Cash, 2024), with Angel and press-release sources.
 
 ## 2026-12-02 — Reel page backdrop, BFF’25 photo ledgers edge to edge
 

@@ -33,4 +33,8 @@ sources:
     url: "https://www.primevideo.com"
 bff_screening: null
 featured: false
+poster: "/assets/images/cinema/films/bitcoin-digital-gold-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Bitcoin: Digital Gold: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

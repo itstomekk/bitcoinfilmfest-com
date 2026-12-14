@@ -1,0 +1,194 @@
+# Real public posts and messages from BFF'26 guests (X, Nostr, Telegram).
+# Every person OK'd being quoted (owner confirmed 2026-12-07). Quotes are verbatim.
+# Add a quote here once; it shows on /26/#says, and on the home and /27/ rotators if `feature` lists them.
+# feature: [home] -> homepage rotator, [27] -> /27/ rotator. Leave [] for the /26/ list only.
+
+- quote: "Thank you so much @bitcoinfilmfest!!! It’s an unspeakable honor for me to have received two of your amazingly beautiful Golden Rabbit Awards for Best Film AND the Audience Award!!!"
+  name: "Bruno Schiebel"
+  handle: "@moskito24"
+  platform: "X"
+  feature: []
+- quote: "It’s really quite impossible to put into words how INCREDIBLY dope the @bitcoinfilmfest in Warsaw was. SUCH incredible vibes, SUCH good people, SUCH amazing work."
+  name: "Anik Malcolm"
+  handle: "@anikmalcolm"
+  platform: "X"
+  feature: ["home"]
+- quote: "It was our first time at MoneroKon & Bitcoin FilmFest, and it was an absolute pleasure. The audience was amazing."
+  name: "wesatoshis"
+  handle: "@we_satoshis"
+  platform: "X"
+  feature: ["home"]
+- quote: "Warsaw continues to exceed expectations. Great to catch up with friends who share a passion for Bitcoin’s role in culture and art at @bitcoinfilmfest. #BFF26 gets better every year."
+  name: "Jimmy Kostro"
+  handle: "@JimmyKostro"
+  platform: "X"
+  feature: ["home", "27"]
+- quote: "The Warsaw @bitcoinfilmfest is such a fun, inspiring, unique lens and appreciation in and around bitcoin. Thank you @itsTomekK and team."
+  name: "Jimmy Kostro"
+  handle: "@JimmyKostro"
+  platform: "X"
+  feature: []
+- quote: "#BitcoinFilmFest was incredible. Great documentaries, Bitcoin and a lot of fun! Also Warsaw is STUNNING. Can’t wait to visit again."
+  name: "Jacky RB"
+  handle: "@imjackynivero"
+  platform: "X"
+  feature: ["home", "27"]
+- quote: "This is my third time taking part, and every year it gets better and better. See you next year @bitcoinfilmfest."
+  name: "5KSANA"
+  handle: "@5Ksana"
+  platform: "X"
+  feature: ["home", "27"]
+- quote: "From films to goods and wallets, I’m taking away so much from @bitcoinfilmfest. How did you pull all of this off by yourself… Respect."
+  name: "Mine⚡ey"
+  handle: "@mineey_2100"
+  platform: "X"
+  feature: ["home", "27"]
+- quote: "Ordain exists to put money in the hands of people making things. In Warsaw I watched that happen for the first of what I hope will be many times."
+  name: "John McManus"
+  handle: "@johnpmcmanus"
+  platform: "X"
+  feature: []
+- quote: "The event was cool and awesome! We’re at the Bitcoin Film Fest 2026 in Warsaw, representing Bitcoin Thailand."
+  name: "Napat Chat"
+  handle: "@PattyNapat1"
+  platform: "X"
+  feature: ["home", "27"]
+- quote: "Had a great time at @Bitcoin FilmFest again! Looking forward to more Bitcoin culture events!"
+  name: "Agi Choote Art"
+  platform: "Nostr"
+  feature: []
+- quote: "This is probably the best culture event in Bitcoin right now and I’m feeling so honoured to be a part of it."
+  name: "Roger 9000"
+  handle: "@roger9000"
+  platform: "Nostr"
+  feature: ["home", "27"]
+- quote: "@Bitcoin FilmFest brings light to Bitcoiners like no other bitcoin event. Thank you @Tomek⚡K and @AJ and everyone in Warsaw!!! See you in 2027."
+  name: "Roger 9000"
+  handle: "@roger9000"
+  platform: "Nostr"
+  feature: ["27"]
+- quote: "Thank you @Tomek⚡K & @Bitcoin FilmFest for organizing the absolutely best event! See y’all next year!"
+  name: "Aida"
+  handle: "@aida@anarcho.capital"
+  platform: "Nostr"
+  feature: ["home", "27"]
+- quote: "@Tomek⚡K runs a cracking event! @Bitcoin FilmFest #BFF26."
+  name: "AJ"
+  handle: "@aj@nostrdev.com"
+  platform: "Nostr"
+  feature: ["home"]
+- quote: "Is this the first ever bitcoin p2p app Ad shown in a movie theater? Kudos for making my idea a reality. Thanks to @Bitcoin FilmFest & @Tomek⚡K for screening it!"
+  name: "BitBlik"
+  handle: "@bitblik.app"
+  platform: "Nostr"
+  feature: []
+- quote: "So happy Hummingbird got to play at @Bitcoin FilmFest, thank you guys. Much more with this project to come."
+  name: "DirectorHodl"
+  handle: "@directorhodl@primal.net"
+  platform: "Nostr"
+  feature: []
+- quote: "Thank you all for the most exhilarating four days in a long long time. You are beautiful brilliant artists and thinkers, and I am heading home bursting with ideas and creative energy."
+  name: "John McManus"
+  platform: "Telegram"
+  feature: []
+- quote: "It was only on the last day I realized I am a volunteer. Thank u for all the smiles and hugs… Until next year. Namaste."
+  name: "Paco"
+  platform: "Telegram"
+  feature: []
+- quote: "Guys. Sorry to get all soppy on you all but that was THEEEE most amazing little festival and I’m SO happy I went and met you all. Actually a little sad on the train to Prague haha!"
+  name: "Anik Malcolm"
+  platform: "Telegram"
+  feature: []
+- quote: "Thank you Tomek, and everyone organizing and contributing in each one’s unique way. It was a very inspiring and fun experience!"
+  name: "Gavin Robertson"
+  platform: "Telegram"
+  feature: ["27"]
+- quote: "Thanks for everyone and Tomek, the festival is amazing, I enjoy it, I enjoy people, Warsaw meals."
+  name: "Yo G"
+  platform: "Telegram"
+  feature: []
+- quote: "Thanks everybody for another great bitcoin therapy session! Thanks to Tomek, the team and everyone I had spoken to. See you next time."
+  name: "JesterHodl.com"
+  platform: "Telegram"
+  feature: ["27"]
+- quote: "It was an amazing event guys thank you so much for the vibes you brought."
+  name: "21Piffa"
+  platform: "Telegram"
+  feature: []
+- quote: "It was great to bitcoin with you all. See you soon again."
+  name: "Kraftsman"
+  platform: "Telegram"
+  feature: []
+- quote: "Piękna robota! Thank you all beautiful people!"
+  name: "Gadaj"
+  platform: "Telegram"
+  feature: []
+- quote: "Thank you to the Bitcoin FilmFest for providing the gallery space and the opportunity to exhibit my work in Warsaw. My paintings found a home in Warsaw."
+  name: "Lady Block Jane"
+  handle: "@Lady_Block_Jane"
+  platform: "X / Nostr"
+  feature: []
+- quote: "Big thanks to @bitcoinfilmfest for screening our intro video on the big screen — grateful for the chance to share the mission of funding sovereign artists with sound money."
+  name: "Bitcoin For The Arts"
+  handle: "@Bitcoin4ta"
+  platform: "X / Nostr"
+  feature: []
+- quote: "Bitcoin lets us get back to what we are truly called to do in this short, precious life. Thank you to @bitcoinfilmfest for sharing my trailer and a video message in Warsaw today."
+  name: "Kyle Huber"
+  handle: "@thekylehuber"
+  platform: "X / Nostr"
+  feature: []
+- quote: "Gold in your liquor! Thank you @bitcoinfilmfest for such a beautiful welcome :)"
+  name: "Paco de la India"
+  handle: "@RunwithBitcoin"
+  platform: "X"
+  feature: []
+- quote: "Bitcoin Film Fest in Warsaw, Poland, is one of the most important gatherings for Bitcoin culture, art, and independent storytelling, and I’m truly grateful to have been recognized there among such an amazing community."
+  name: "MaxisClub"
+  handle: "@MaxisClub"
+  platform: "X"
+  feature: ["home"]
+- quote: "Thank you @bitcoinfilmfest for again a great edition."
+  name: "BitPopArt"
+  handle: "@bitcoinpopart"
+  platform: "X / Nostr"
+  feature: []
+- quote: "Really enjoyed @MoneroKon and @bitcoinfilmfest 2026. Hope to be there again next year."
+  name: "kycnot.me"
+  handle: "@kycnot"
+  platform: "X"
+  feature: ["27"]
+- quote: "Was so much fun working alongside @itsTomekK and such an awesome team for @bitcoinfilmfest. Let’s bring Bitcoin Film Fest to @thebitmela, India!"
+  name: "Saurabh"
+  handle: "@SetuSaurabh"
+  platform: "X"
+  feature: []
+- quote: "Thanks so much for the incredible response to my film, it’s been a very moving experience, and MASSIVE big up to @itsTomekK and the whole @bitcoinfilmfest crew 🔥🧡🔥"
+  name: "Anik Malcolm"
+  handle: "@anikmalcolm"
+  platform: "X"
+  feature: []
+- quote: "Kudos to everyone who made this event happen."
+  name: "Bitcoin Runners"
+  platform: "Nostr"
+  feature: []
+- quote: "Great festival! 🎦📽️⚡"
+  name: "Sean"
+  platform: "Nostr"
+  feature: []
+- quote: "Lots of love and success to you people, hats off."
+  name: "Dusky"
+  platform: "Nostr"
+  feature: []
+- quote: "Thanks for another great event and for the time spent in great company 🙏"
+  name: "Alex W"
+  platform: "Telegram"
+  feature: ["home", "27"]
+- quote: "So happy I was able to join for BFF. Next time I should plan more days to experience the full program."
+  name: "Marilyn"
+  platform: "Telegram"
+  feature: ["27"]
+- quote: "Amazing event as always. Thanks for the prize!!"
+  name: "AJ"
+  platform: "Telegram"
+  feature: ["27"]

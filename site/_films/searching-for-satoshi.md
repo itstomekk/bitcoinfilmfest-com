@@ -25,7 +25,7 @@ bitcoin_angle: >
   the cryptographic foundations that preceded Nakamoto's creation, placing the search for identity
   within the broader context of privacy and digital currency innovation.
 platform: "CBC / The Passionate Eye"
-trailer: "https://www.youtube.com/watch?v=JnBGr4E0QKY"
+trailer: "https://www.youtube.com/watch?v=227Kw0Ave4o"
 sources:
   - label: "CBC Documentaries — The Passionate Eye (director interview)"
     url: "https://www.cbc.ca/documentaries/the-passionate-eye/why-i-wanted-to-solve-the-mystery-of-bitcoin-s-creator-1.7017737"

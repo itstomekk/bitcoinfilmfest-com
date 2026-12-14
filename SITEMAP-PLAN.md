@@ -2,14 +2,15 @@
 
 This is the builder-safe route inventory for the current Jekyll source. It replaces the older 64/66-route migration estimate, which mixed legacy source URLs with pages that now belong inside the Cinema and Reel hubs.
 
-## Current build counts (verified 2026-12-02)
+## Current build counts (verified 2026-12-14)
 
-- Generated HTML routes: 212
-- Public/indexable routes: 173
+- Generated HTML routes: 224
+- Public/indexable routes: 184
 - Shared/core pages: 20 (including this generated sitemap)
-- Compatibility redirect outputs: 36
+- Compatibility redirect outputs: 37
 - Film profiles: 78
 - Company profiles: 7
+- Filmmaker profiles: 10 (`/cinema/people/`)
 - Newsletter detail pages: 0
 - Reel detail pages: 30
 - Press room pages: 34 (`/26/press/`, EN/PL hub, info-base and article pages)
@@ -17,11 +18,11 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 36 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 133 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-02; the generated `sitemap.xml` lists the 173 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-14; the generated `sitemap.xml` lists the 184 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
-### Shared core and compatibility output (20 + 36 redirects)
+### Shared core and compatibility output (20 + 37 redirects)
 
 | Route | Source | State |
 |---|---|---|
@@ -36,6 +37,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/cinema/` | `site/cinema.md` | implemented, Cinema hub |
 | `/cinema/films/` | `site/cinema-films.md` | implemented, film hub |
 | `/cinema/companies/` | `site/cinema-companies.md` | implemented, company hub |
+| `/cinema/people/` | `site/cinema-people.md` | implemented, filmmaker hub |
 | `/credits/` | `site/credits.md` | implemented |
 | `/gallery/` | `site/gallery.md` | implemented |
 | `/27/ticket-terms/` | `site/27-ticket-terms.md` | implemented |
@@ -53,12 +55,13 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/bff23/`, `/bff24/`, `/bff25/`, `/bff26/`, `/bff2024/` | `site/*-legacy.md` | compatibility redirects to canonical edition pages |
 | 10 migrated Reel legacy routes | `site/legacy-redirects/` | noindex compatibility redirects |
 
-The 36 compatibility outputs and `/sitemap/` are listed separately so the indexable-page count remains auditable. The 133 `_chronicle/` source notes have `output: false`; they create no routes.
+The 37 compatibility outputs and `/sitemap/` are listed separately so the indexable-page count remains auditable. The 151 `_chronicle/` source notes have `output: false`; they create no routes.
 
 ### Collection routes
 
 - 78 film details under `/cinema/films/<slug>/`, from `site/_films/`.
 - 7 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
+- 10 filmmaker details under `/cinema/people/<slug>/`, from `site/_people/`.
 - 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
 - 1 standalone `/presskit/` branding book with 14 copied public download assets from the verified local `logos-page` source.

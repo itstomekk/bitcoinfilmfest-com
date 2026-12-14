@@ -38,6 +38,8 @@ official_links:
     url: "https://www.aaronmucke.com/work/humanb"
   - label: "Free film with English subtitles"
     url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+  - label: "IMDb — Human B (2021)"
+    url: "https://www.imdb.com/title/tt19373464/"
 sources:
   - label: "Cinemuck — official film record and credits"
     url: "https://www.aaronmucke.com/work/humanb"
@@ -45,4 +47,8 @@ sources:
     url: "https://cointelegraph.com/features/film-review-human-b-shows-a-personal-journey-with-bitcoin"
   - label: "Geyser Fund — public BFF23 audience vote record"
     url: "https://x.com/geyserfund/status/1640073697292865536"
+poster: "/assets/images/cinema/films/human-b-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Human B: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---

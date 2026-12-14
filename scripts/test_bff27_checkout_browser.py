@@ -39,7 +39,7 @@ class CheckoutTests(unittest.TestCase):
             path = url[len(API):]
             if path == '/api/types':
                 if self.mode == 'down': return r.abort()
-                return r.fulfill(json={'types': [{'id':'early-bird','name':'Early bird','priceSats':55555,'onSale':self.mode != 'soldout','remaining':0 if self.mode == 'soldout' else 100}]})
+                return r.fulfill(json={'types': [{'id':'early-bird','name':"BFF'27 Early Bird pass",'priceSats':55555,'onSale':self.mode != 'soldout','remaining':0 if self.mode == 'soldout' else 100}]})
             if path == '/api/codes/check':
                 if self.mode == 'codecheck': return r.fulfill(status=404, json={'error':'not found'})
                 return r.fulfill(json={'ok':True,'code':'TEST','unitSats':21000,'listSats':55555})
@@ -62,6 +62,22 @@ class CheckoutTests(unittest.TestCase):
         p.locator('dialog a[href="ticket-terms/"]').click()
         p.wait_for_url('**/27/ticket-terms/')
         self.assertIn('Telegram', p.locator('article').inner_text())
+
+    def test_pass_is_named_pre_release_pass_while_api_id_is_early_bird(self):
+        # The API still returns the stored D1 name; the page must show the new one.
+        p = self.page
+        p.goto(self.base)
+        self.assertIn('Pre-Release Pass', p.locator('#tickets').inner_text())
+        self.assertNotIn('early', p.locator('#tickets').inner_text().lower())
+        seen = []
+        p.on('request', lambda r: seen.append(r.post_data) if r.url.endswith('/api/orders') else None)
+        p.locator('#tickets [data-bff27-buy]').click()
+        self.assertEqual(p.locator('#bff27-checkout-title').inner_text(), 'Pre-Release Pass')
+        self.assertNotIn('early', p.locator('dialog').inner_text().lower())
+        p.locator('#bff27-contact').fill('buyer@example.com')
+        p.locator('dialog button[type=submit]').click()
+        p.locator('dialog a[href="'+URL+'"]').wait_for()
+        self.assertEqual(json.loads(seen[0])['type'], 'early-bird')   # internal id preserved
 
     def test_ticket_is_recoverable_after_closing_and_reloading(self):
         p = self.page

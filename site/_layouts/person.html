@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<article class="cinema-profile">
+  <a class="cinema-back" href="{{ '/cinema/people/' | relative_url }}">← All filmmakers</a>
+
+  <div class="cinema-profile-head">
+    {% if page.photo %}
+      <figure class="cinema-profile-portrait">
+        <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title | escape }}" width="400" height="400" loading="eager">
+        {% if page.photo_credit %}<figcaption>{% if page.photo_source_url %}<a href="{{ page.photo_source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ page.photo_credit }}</a>{% else %}{{ page.photo_credit }}{% endif %}</figcaption>{% endif %}
+      </figure>
+    {% endif %}
+    <header class="page-masthead">
+      <p class="page-context">{{ page.type }}{% if page.roles and page.roles.size > 0 %} · {{ page.roles | join: ", " }}{% endif %}</p>
+      <h1>{{ page.title }}</h1>
+    </header>
+  </div>
+
+  <dl class="cinema-profile-meta">
+    {% if page.website %}<dt>Website</dt><dd><a href="{{ page.website }}" target="_blank" rel="noopener noreferrer">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></dd>{% endif %}
+    {% if page.x %}<dt>X</dt><dd><a href="{{ page.x }}" target="_blank" rel="noopener noreferrer">{{ page.x | remove: "https://x.com/" | prepend: "@" }}</a></dd>{% endif %}
+    {% if page.podcast %}<dt>Podcast</dt><dd>{{ page.podcast }}</dd>{% endif %}
+  </dl>
+
+  {% if page.bitcoin_angle %}
+    <section>
+      <p class="section-label">The Bitcoin angle</p>
+      <p>{{ page.bitcoin_angle }}</p>
+    </section>
+  {% endif %}
+
+  {% if page.filmography and page.filmography.size > 0 %}
+    <section>
+      <p class="section-label">Films in the database</p>
+      <ul class="cinema-index cinema-index--filmography">
+        {% for item in page.filmography %}
+          {% assign film = site.films | where: "slug", item.film | first %}
+          {% if film %}
+            {% include cinema-row.html entry=film kind="film" %}
+            {% if item.role %}<p class="cinema-row-description">{{ item.role }}</p>{% endif %}
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.sources and page.sources.size > 0 %}
+    <p class="section-label">Sources</p>
+    <p class="cinema-sources">
+      {% for source in page.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.label }}</a>{% endfor %}
+    </p>
+  {% endif %}
+
+  <p class="cinema-row-description">Prepared by Bitcoin FilmFest from public sources. To correct or add something, write to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+</article>

@@ -19,7 +19,7 @@ bitcoin_angle: >
   transparency, and independence from institutional control—evolved into diverse cryptocurrency and blockchain projects. Bitcoin context anchors the documentary's broader exploration
   of Web3's disruptive potential and institutional adoption.
 platform: "Amazon Prime Video; Al Jazeera; Gaia; YouTube (trailer); Multiple VOD platforms"
-trailer: "https://www.youtube.com/watch?v=eEZy2I9wMaE"
+trailer: "https://www.youtube.com/watch?v=M6GgU08rxyg"
 sources:
   - label: "Cryptopia official site"
     url: "https://cryptopiafilm.com/"

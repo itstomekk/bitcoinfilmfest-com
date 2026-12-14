@@ -100,6 +100,14 @@
       "productionCompany": {"@type": "Organization", "name": {{ page.studio | jsonify }}}{% endif %}{% if page.country %},
       "countryOfOrigin": {"@type": "Country", "name": {{ page.country | jsonify }}}{% endif %}{% if page.imdb %},
       "sameAs": {{ page.imdb | prepend: 'https://www.imdb.com/title/' | append: '/' | jsonify }}{% endif %}
+    }{% endif %}{% if page.collection == 'people' %},
+    {
+      "@type": "Person",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "description": {{ seo_description | jsonify }},{% if page.photo %}
+      "image": {{ page.photo | absolute_url | jsonify }},{% endif %}
+      "sameAs": [{% if page.website %}{{ page.website | jsonify }}{% endif %}{% if page.website and page.x %}, {% endif %}{% if page.x %}{{ page.x | jsonify }}{% endif %}]
     }{% endif %}{% if page.schema_type == 'Festival' %},
     {
       "@type": "Festival",

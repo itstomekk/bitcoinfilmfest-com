@@ -24,7 +24,7 @@ bitcoin_angle: >
   accounts of merchant infrastructure, user adoption, and the challenges of
   living on the network—a foundational record of Bitcoin's early ecosystem.
 platform: "VidAngel; YouTube; iTunes; Amazon Prime Video; Apple TV"
-trailer: "https://www.youtube.com/watch?v=VmHqPP7c9Fw"
+trailer: "https://www.youtube.com/watch?v=vmGDcDmu6ak"
 poster: "/assets/images/cinema/films/life-on-bitcoin-poster.jpg"
 poster_alt: "Promotional artwork reading Life on Bitcoin above a seated man and a red-haired woman in a green field, with snow-capped mountains behind them and a large gold Bitcoin coin in the foreground."
 poster_credit: "Courtesy of SNS FiReFilms / Life on Bitcoin"

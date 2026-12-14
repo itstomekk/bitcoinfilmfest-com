@@ -1,6 +1,8 @@
 ---
 layout: film
 title: "Dare to Dream: A Story From El Salvador"
+year: 2023
+type: Documentary
 release_year: 2023
 release_date: 2023-09-05
 duration: 96
@@ -34,6 +36,8 @@ official_links:
     url: "https://tubitv.com/movies/100020615/dare-to-dream-a-story-from-el-salvador"
   - label: "Bitcoin Beach, the project the film is about"
     url: "https://www.bitcoinbeach.com/"
+  - label: "IMDb — Dare to Dream: A Story From El Salvador (2023)"
+    url: "https://www.imdb.com/title/tt29101933/"
 synopsis: "Two young Salvadoran dreamers dedicate themselves to bringing hope and change to their violence-stricken country. An anonymous Bitcoin donor's support catalyzes their mission, leading to historic global change through Bitcoin Beach and El Salvador's revolutionary adoption of Bitcoin as legal tender."
 category: Documentary
 tags:

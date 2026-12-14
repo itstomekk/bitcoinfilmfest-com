@@ -39,6 +39,8 @@ sources:
     url: "https://letterboxd.com/film/self-custody/"
   - label: "Deadline — Release Dates & Feature Adaptation"
     url: "https://www.deadline.com/2026/03/adrian-grenier-film-self-custody-release-dates-feature-1236741789/"
+  - label: "Deadline — Adrian Grenier to star in Self Custody series (3 Dec 2026)"
+    url: "https://deadline.com/2026/12/adrian-grenier-cast-bitcoin-thriller-series-self-custody-1237239449/"
 tags:
   - Bitcoin
   - Self-Custody
@@ -48,7 +50,11 @@ tags:
   - Cryptocurrency
   - Indie
   - SXSW
-  - Feature-Adaptation-in-Development
+  - Series-in-Development
+poster: "/assets/images/cinema/films/self-custody-title-card.jpg"
+poster_alt: "Bitcoin FilmFest title card for Self Custody: the film title on a dark background with a large outlined bitcoin sign."
+poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+last_modified_at: 2026-12-09
 ---
 
 ## Overview
@@ -98,11 +104,13 @@ Patten noted in interviews: "There are thousands of stories like this around Bit
 
 ## Future
 
-A feature-length adaptation of *Self Custody* is reportedly in development, with interest from multiple Hollywood studios in expanding the narrative into either a feature film or limited series. The 31-minute short has proven compelling enough to warrant deeper exploration.
+On 3 December 2026 Deadline reported that *Self Custody* is being developed into an eight-episode thriller series, with the short as its proof of concept. Adrian Grenier is attached to star and executive produce. *House of Lies* creator Matthew Carnahan is showrunner, director and executive producer, Garrett Patten is credited as creator, and Gary B. Goldman (*Entourage*) also executive produces.
+
+The series takes the premise global: bankers and politicians fighting over the rules of a new financial order as governments start to turn to Bitcoin, and families betting their savings on it. It is in development. No network, distributor or production dates have been announced.
 
 ---
 
-**Last Verified:** September 23, 2026
+**Last Verified:** December 5, 2026
 
 **File Created:** 2026-09-23
 
