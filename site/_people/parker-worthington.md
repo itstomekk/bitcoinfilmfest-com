@@ -6,6 +6,10 @@ roles:
   - "Director"
   - "Videographer"
 x: "https://x.com/WebWorthy"
+photo: "/assets/images/cinema/people/parker-worthington.jpg"
+photo_alt: "Portrait of Parker Worthington, a bearded man in thin round glasses and a dark green T-shirt."
+photo_credit: "Photo: Bitcoin Atlantis 2024 speaker page"
+photo_source_url: "https://bitcoinatlantis.com/en/speakers"
 last_modified_at: 2026-12-14
 bitcoin_angle: >
   Parker Worthington's Bitcoin film is My Trust in You Is Broken, a 42-minute

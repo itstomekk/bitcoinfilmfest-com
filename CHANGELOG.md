@@ -5,7 +5,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-12-14 — Filmmaker profiles, batch 2
 
 - Nine new filmmaker profile pages under `/cinema/people/`: Drew Garcia (HodL), Manuel Sanabria (Hotel Bitcoin), Bitcoin Shooter, the working name of Maiku Tsukai (No More Inflation, Comeback Country), Juan Pablo Mejía (Revolución Bitcoin), Halana Mediavilla (Dirty Coin), Javier Borrayo (Immutable Democracy, Immutable History), Parker Worthington (My Trust in You Is Broken, Finding Home), Rob Johnson (Bitcoiners) and Jessica Solce (Death Athletic, Forging a Country).
-- Each profile links to its film pages and lists the public sources its facts come from. Six have a credited portrait from a public page (Garcia, Sanabria, Mejía, Mediavilla, Borrayo, Solce); Bitcoin Shooter, Worthington and Johnson have none because no clear public photo of their face was found.
+- Each profile links to its film pages and lists the public sources its facts come from. Eight have a credited portrait from a public page (Garcia, Sanabria, Mejía, Mediavilla, Borrayo, Solce, Worthington, and a podcast video still of Johnson); Bitcoin Shooter has none because only silhouettes of him are public.
 
 ## 2026-12-13 — Reel: five new Chronicle entries, bigger dates
 
