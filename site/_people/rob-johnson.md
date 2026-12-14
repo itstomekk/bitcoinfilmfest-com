@@ -11,6 +11,8 @@ photo: "/assets/images/cinema/people/rob-johnson.jpg"
 photo_alt: "Portrait of Rob Johnson, a man with short dark hair in a dark crew-neck top."
 photo_credit: "Photo: Once Bitten podcast #482 (video still)"
 photo_source_url: "https://www.youtube.com/watch?v=JXsV_y8HzeM"
+image: "/assets/images/social/people/rob-johnson.jpg"
+image_alt: "Bitcoin FilmFest share card for Rob Johnson: name, films (Bitcoiners) and a strip of scenes from their work"
 last_modified_at: 2026-12-14
 bitcoin_angle: >
   Rob Johnson's Bitcoin work is Bitcoiners, an independent documentary filmed

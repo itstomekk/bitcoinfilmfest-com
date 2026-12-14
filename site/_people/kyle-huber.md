@@ -13,6 +13,8 @@ photo: "/assets/images/cinema/people/kyle-huber.jpg"
 photo_alt: "Portrait of Kyle Huber, head and shoulders."
 photo_credit: "Photo: Adopting Bitcoin 2025 speaker page"
 photo_source_url: "https://pretalx.com/ab25/speaker/KUQL9D/"
+image: "/assets/images/social/people/kyle-huber.jpg"
+image_alt: "Bitcoin FilmFest share card for Kyle Huber: name, films (Bigger Than Bitcoin, Build on Bitcoin: The Bulgarian Journey and Finding Home) and a strip of scenes from their work"
 last_modified_at: 2026-12-09
 bitcoin_angle: >
   Kyle Huber tells Bitcoin stories on film and in audio. His documentaries look at

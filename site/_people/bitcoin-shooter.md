@@ -7,6 +7,8 @@ roles:
   - "Producer"
 website: "https://nomoreinflation.com/"
 x: "https://x.com/BitcoinShooter"
+image: "/assets/images/social/people/bitcoin-shooter.jpg"
+image_alt: "Bitcoin FilmFest share card for Bitcoin Shooter: name, films (No More Inflation and Comeback Country) and a strip of scenes from their work"
 last_modified_at: 2026-12-14
 bitcoin_angle: >
   Bitcoin Shooter makes his films largely on his own. The site for No More
