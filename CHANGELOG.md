@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Filmmaker profiles: own share cards
+
+- Each of the ten filmmaker profiles under `/cinema/people/` now has its own link-preview image (`assets/images/social/people/`), instead of the generic BFF'27 card: the person's name, their films, their portrait in the background and a film strip of scenes from their own trailers or film uploads, with the Bitcoin FilmFest logo.
+- Bitcoin Shooter has no public portrait, so his card uses a scene from No More Inflation in the background.
+
 ## 2026-12-14 — Route inventory brought up to date
 
 - The route inventory (`SITEMAP-PLAN.md` and `site/_data/sitemap.json`) still carried the September counts. It now matches the current build: 224 generated pages, 184 of them public (78 films, 7 companies, 10 filmmaker profiles, 30 Reel entries, 34 press-room pages, 20 core pages) and 37 old-address redirects. Six public pages that were missing from the written list are now in it.

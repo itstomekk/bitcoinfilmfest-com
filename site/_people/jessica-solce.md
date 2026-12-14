@@ -11,6 +11,8 @@ photo: "/assets/images/cinema/people/jessica-solce.jpg"
 photo_alt: "Portrait of Jessica Solce, a woman with long dark hair pulled back, wearing a white top with a lace neckline."
 photo_credit: "Photo: Hackers Congress Paralelní Polis 2023 speaker page"
 photo_source_url: "https://resistance.hcpp.cz/"
+image: "/assets/images/social/people/jessica-solce.jpg"
+image_alt: "Bitcoin FilmFest share card for Jessica Solce: name, films (Death Athletic and Forging a Country) and a strip of scenes from their work"
 last_modified_at: 2026-12-14
 bitcoin_angle: >
   Solce's Bitcoin connection runs through how her films were made and sold.
