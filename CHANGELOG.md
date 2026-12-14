@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Route inventory brought up to date
+
+- The route inventory (`SITEMAP-PLAN.md` and `site/_data/sitemap.json`) still carried the September counts. It now matches the current build: 224 generated pages, 184 of them public (78 films, 7 companies, 10 filmmaker profiles, 30 Reel entries, 34 press-room pages, 20 core pages) and 37 old-address redirects. Six public pages that were missing from the written list are now in it.
+- The public `/sitemap/` page and `sitemap.xml` are generated from the pages themselves and were already correct; no page was added or removed.
+
 ## 2026-12-14 — Filmmaker profiles, batch 2
 
 - Nine new filmmaker profile pages under `/cinema/people/`: Drew Garcia (HodL), Manuel Sanabria (Hotel Bitcoin), Bitcoin Shooter, the working name of Maiku Tsukai (No More Inflation, Comeback Country), Juan Pablo Mejía (Revolución Bitcoin), Halana Mediavilla (Dirty Coin), Javier Borrayo (Immutable Democracy, Immutable History), Parker Worthington (My Trust in You Is Broken, Finding Home), Rob Johnson (Bitcoiners) and Jessica Solce (Death Athletic, Forging a Country).

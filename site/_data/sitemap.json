@@ -1,25 +1,26 @@
 {
-  "generated": "2026-09-30",
+  "generated": "2026-12-14",
   "summary": {
-    "generated_routes": 176,
-    "public_indexable_routes": 157,
-    "shared_core_pages": 21,
-    "film_profiles": 64,
+    "generated_routes": 224,
+    "public_indexable_routes": 184,
+    "shared_core_pages": 20,
+    "film_profiles": 78,
     "company_profiles": 7,
+    "people_profiles": 10,
     "newsletter_pages": 0,
     "reel_pages": 30,
     "press_room_pages": 34,
     "presskit_pages": 1,
-    "compatibility_redirects": 16,
+    "compatibility_redirects": 37,
     "builder_only_routes": 2,
     "legacy_planned_rows": 48,
     "legacy_redirect_candidates": 0,
     "excluded_or_separate": 4
   },
   "count_notes": [
-    "Generated routes = 21 shared/core pages (including this site map) + 16 compatibility outputs + 64 film profiles + 7 company profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page.",
-    "Public/indexable routes = the 157 public routes above; excludes 16 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page.",
-    "The 108 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-09-30 production-config build."
+    "Generated routes = 20 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 7 company profiles + 10 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 224.",
+    "Public/indexable routes = 184; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 184 pages plus 2 PDFs (186 entries).",
+    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-14 production-config build."
   ],
   "categories": [
     {
@@ -39,6 +40,11 @@
         {"route": "/cinema/companies/", "title": "Companies", "source": "site/cinema-companies.md", "status": "implemented"},
         {"route": "/cinema/people/", "title": "Filmmakers", "source": "site/cinema-people.md", "status": "implemented"},
         {"route": "/credits/", "title": "Credits", "source": "site/credits.md", "status": "implemented"},
+        {"route": "/gallery/", "title": "Photo gallery", "source": "site/gallery.md", "status": "implemented"},
+        {"route": "/27/ticket-terms/", "title": "BFF’27 ticket terms and privacy", "source": "site/27-ticket-terms.md", "status": "implemented"},
+        {"route": "/bitcoin-whitepaper/", "title": "Bitcoin: A Peer-to-Peer Electronic Cash System", "source": "site/bitcoin-whitepaper/index.html", "status": "implemented"},
+        {"route": "/press-and-media/", "title": "Press & Media", "source": "site/press-and-media.md", "status": "implemented"},
+        {"route": "/press-and-media/podcasts/", "title": "BFF as a Guest — Podcasts & Interviews", "source": "site/press-and-media/podcasts.md", "status": "implemented"},
         {"route": "/festivals/roadshows/", "title": "Minis and roadshows", "source": "site/festivals-roadshows.md", "status": "implemented"},
         {"route": "/join/", "title": "Contribute", "source": "site/join.md", "status": "implemented"},
         {"route": "/reel/", "title": "Reel", "source": "site/reel.md", "status": "implemented"},
@@ -66,7 +72,7 @@
       "pages": [
         {"route": "/cinema/films/<slug>/", "title": "64 film profiles", "source": "site/_films/", "status": "implemented", "count": 64},
         {"route": "/cinema/companies/<slug>/", "title": "7 company profiles", "source": "site/_companies/", "status": "implemented", "count": 7},
-        {"route": "/cinema/people/<slug>/", "title": "1 filmmaker profile", "source": "site/_people/", "status": "implemented", "count": 1}
+        {"route": "/cinema/people/<slug>/", "title": "10 filmmaker profiles", "source": "site/_people/", "status": "implemented", "count": 10}
       ]
     },
     {
