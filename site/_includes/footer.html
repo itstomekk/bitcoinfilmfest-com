@@ -39,11 +39,23 @@ The form behavior lives in assets/js/subscribe.js. Keep this footer in the share
       <p class="footer-social" aria-label="Bitcoin FilmFest social channels">
         {% if site.social.x %}<a class="social-icon social-icon--x" href="{{ site.social.x }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest on X" title="X">{% include icons/social-x.svg %}<span class="sr-only">X</span></a>{% endif %}
         {% if site.social.instagram %}<a class="social-icon social-icon--instagram" href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest on Instagram" title="Instagram">{% include icons/social-instagram.svg %}<span class="sr-only">Instagram</span></a>{% endif %}
-        {% if site.social.telegram %}<a class="social-icon social-icon--telegram" href="{{ site.social.telegram }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest on Telegram" title="Telegram">{% include icons/social-telegram.svg %}<span class="sr-only">Telegram</span></a>{% endif %}
+        {% comment %}Telegram is invite-only: no public link. The icon opens a popover (native popover API, no JS) asking people to DM or e-mail for an invite.{% endcomment %}
+        <button type="button" class="social-icon social-icon--telegram" popovertarget="telegram-invite" aria-label="Bitcoin FilmFest on Telegram: invite only" title="Telegram">{% include icons/social-telegram.svg %}<span class="sr-only">Telegram</span></button>
         {% if site.social.github %}<a class="social-icon social-icon--github" href="{{ site.social.github }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest source on GitHub" title="GitHub">{% include icons/social-github.svg %}<span class="sr-only">GitHub</span></a>{% endif %}
         <a class="social-icon social-icon--nostr" href="https://primal.net/p/{{ site.nostr_npub }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest on Nostr" title="Nostr">{% include icons/social-nostr.svg %}<span class="sr-only">Nostr</span></a>
         {% if site.social.linkedin %}<a class="social-icon social-icon--linkedin" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin FilmFest on LinkedIn" title="LinkedIn">{% include icons/social-linkedin.svg %}<span class="sr-only">LinkedIn</span></a>{% endif %}
       </p>
+      <div id="telegram-invite" class="telegram-invite" popover role="dialog" aria-labelledby="telegram-invite-title">
+        <h2 id="telegram-invite-title">Our Telegram is invite-only</h2>
+        <p>We keep the chat for real conversation, so we don't post the link publicly. DM us or e-mail us and we'll send you an invite.</p>
+        <p class="telegram-invite-actions">
+          <a href="mailto:{{ site.contact_email }}?subject=Telegram%20invite">E-mail {{ site.contact_email }}</a>
+          <a href="https://primal.net/p/{{ site.nostr_npub }}" target="_blank" rel="noopener noreferrer">DM on Nostr</a>
+          {% if site.social.x %}<a href="{{ site.social.x }}" target="_blank" rel="noopener noreferrer">DM on X</a>{% endif %}
+          {% if site.social.instagram %}<a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer">DM on Instagram</a>{% endif %}
+        </p>
+        <button type="button" class="telegram-invite-close" popovertarget="telegram-invite" popovertargetaction="hide">Close</button>
+      </div>
       <p><a href="{{ '/bitcoin-whitepaper/' | relative_url }}">Bitcoin white paper</a> <span aria-hidden="true">·</span> <a href="{{ '/sitemap/' | relative_url }}">Site map</a></p>
       <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }} <span class="footer-version">v{{ site.version }}</span></p>
     </div>
