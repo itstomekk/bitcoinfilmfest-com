@@ -1,23 +1,23 @@
 ---
-title: "Maiku Tsukai"
-description: "Independent filmmaker, also known as Bitcoin Shooter: director of the documentary No More Inflation, Best Movie (Golden Rabbit) at Bitcoin FilmFest 2025, and of the short Comeback Country."
+title: "Bitcoin Shooter"
+description: "Independent Bitcoin filmmaker Maiku Tsukai, who works as Bitcoin Shooter: director of the documentary No More Inflation, Best Movie (Golden Rabbit) at Bitcoin FilmFest 2025, and of the short Comeback Country."
 type: "Filmmaker"
 roles:
   - "Director"
   - "Producer"
 website: "https://nomoreinflation.com/"
 x: "https://x.com/BitcoinShooter"
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 bitcoin_angle: >
-  Tsukai makes his Bitcoin films largely on his own. The site for No More
+  Bitcoin Shooter makes his films largely on his own. The site for No More
   Inflation says: "I am a one man crew. I spent two years planning, filming and
   editing No More Inflation. I even developed this website." His earlier short
   Comeback Country was inspired by his visits to El Salvador.
 filmography:
   - film: no-more-inflation
-    role: "Director. 65-minute documentary on why prices keep rising. Best Movie (Golden Rabbit), BFF'25."
+    role: "Director, credited as Maiku Tsukai. 65-minute documentary on why prices keep rising. Best Movie (Golden Rabbit), BFF'25."
   - film: comeback-country
-    role: "Director, credited as Bitcoin Shooter. 11-minute documentary short about El Salvador."
+    role: "Director. 11-minute documentary short about El Salvador."
 sources:
   - label: "No More Inflation, official site (credits and his first-person note)"
     url: "https://nomoreinflation.com/"
@@ -39,7 +39,7 @@ sources:
 
 ## About
 
-Maiku Tsukai is credited as the director of No More Inflation on the film's own site, where he signs his note “Maiku”. He works under the name Bitcoin Shooter, which is also the name of his YouTube channel and his X handle, and is the credit on Comeback Country. The Bitcoin FilmFest 2025 recap prints both names together.
+Bitcoin Shooter is the working name of filmmaker Maiku Tsukai. It is the name of his YouTube channel and his X handle, and the director credit on Comeback Country. The official site of No More Inflation credits him as Maiku Tsukai, and he signs his note there “Maiku”. The Bitcoin FilmFest 2025 recap prints both names together.
 
 His speaker page for Adopting Bitcoin 2022 describes him as a Bitcoiner, storyteller and filmmaker, and says he interviewed, filmed, edited, funded and distributed Comeback Country himself. In a Stacker News post in December 2024 he said he spent two years on No More Inflation and, before it, many years making short films for businesses.
 

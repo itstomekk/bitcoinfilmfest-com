@@ -6,7 +6,11 @@ roles:
   - "Director"
   - "Screenwriter"
   - "Producer"
-last_modified_at: 2026-12-11
+photo: "/assets/images/cinema/people/manuel-sanabria.jpg"
+photo_alt: "Portrait of Manuel Sanabria, director of Hotel Bitcoin."
+photo_credit: "Photo: Isla Audiovisual team page"
+photo_source_url: "https://www.islaaudiovisual.es/quienes-somos"
+last_modified_at: 2026-12-14
 bitcoin_angle: >
   Hotel Bitcoin, which Sanabria co-directed and co-wrote, is a comedy in which
   four friends find 4,000 bitcoin on a laptop and hole up in a hotel until
