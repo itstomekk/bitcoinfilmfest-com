@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Telegram is invite-only: no public link in the footer
+
+- The Telegram icon in the shared footer no longer links to the group. Clicking it opens a small popup: the chat is invite-only, DM us (Nostr, X, Instagram) or e-mail info@bitcoinfilmfest.com for an invite.
+- The Telegram address is removed from the site settings and from the organisation's `sameAs` list in the page metadata.
+
 ## 2026-12-14 — Filmmaker profiles: own share cards
 
 - Each of the ten filmmaker profiles under `/cinema/people/` now has its own link-preview image (`assets/images/social/people/`), instead of the generic BFF'27 card: the person's name, their films, their portrait in the background and a film strip of scenes from their own trailers or film uploads, with the Bitcoin FilmFest logo.

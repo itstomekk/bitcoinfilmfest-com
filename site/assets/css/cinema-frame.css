@@ -1615,6 +1615,62 @@ form[data-subscribe] button:active {
 
 .social-icon:active { transform: scale(0.94); }
 
+button.social-icon {
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Telegram invite popover (footer). Telegram is invite-only, so the icon opens this
+   instead of a public link. Native popover: the UA centres it in the viewport. */
+.telegram-invite {
+  width: min(26rem, calc(100vw - 2 * var(--space-md)));
+  padding: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-room-rule);
+  background: var(--color-room-raised);
+  color: var(--color-on-dark);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.telegram-invite::backdrop {
+  background: color-mix(in oklch, var(--color-room) 85%, transparent);
+}
+
+.telegram-invite h2 {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+}
+
+.telegram-invite p {
+  margin: 0 0 var(--space-md);
+}
+
+.telegram-invite-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+.telegram-invite-actions a {
+  color: var(--color-accent);
+}
+
+.telegram-invite-close {
+  padding: var(--space-2xs) var(--space-sm);
+  border: var(--rule-thin) solid var(--color-room-rule);
+  background: transparent;
+  color: var(--color-on-dark);
+  font: inherit;
+  cursor: pointer;
+}
+
+.telegram-invite-close:hover,
+.telegram-invite-close:focus-visible {
+  color: var(--color-accent);
+}
+
 .footer-meta {
   display: grid;
   gap: var(--space-md);
