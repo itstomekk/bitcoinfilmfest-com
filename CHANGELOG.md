@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Filmmaker profiles, batch 2
+
+- Nine new filmmaker profile pages under `/cinema/people/`: Drew Garcia (HodL), Manuel Sanabria (Hotel Bitcoin), Bitcoin Shooter, the working name of Maiku Tsukai (No More Inflation, Comeback Country), Juan Pablo Mejía (Revolución Bitcoin), Halana Mediavilla (Dirty Coin), Javier Borrayo (Immutable Democracy, Immutable History), Parker Worthington (My Trust in You Is Broken, Finding Home), Rob Johnson (Bitcoiners) and Jessica Solce (Death Athletic, Forging a Country).
+- Each profile links to its film pages and lists the public sources its facts come from. Eight have a credited portrait from a public page (Garcia, Sanabria, Mejía, Mediavilla, Borrayo, Solce, Worthington, and a podcast video still of Johnson); Bitcoin Shooter has none because only silhouettes of him are public.
+
 ## 2026-12-13 — Reel: five new Chronicle entries, bigger dates
 
 - Five new Chronicle entries on `/reel/`: the Forbes interview with Adrian Grenier on SELF CUSTODY, Tristan Thompson starring in Jason Zada's SATOSHI (The National), PLANET BITCOIN: EPISODE II, the Leipzig court's 40,000 BTC offer in the Movie2k trial (adjacent), and Bitfinex's 14 YEARS SAILING TOGETHER by Nosa Igbinedion.
