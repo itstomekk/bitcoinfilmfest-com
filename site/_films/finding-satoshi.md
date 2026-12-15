@@ -5,12 +5,13 @@ slug: finding-satoshi
 year: 2026
 type: Documentary
 status: released
-director: "Alex Winter (production); William D. Cohan & Tyler Maroney (investigation)"
+director: "Matthew Miele and Tucker Tooley"
+producer: "Tucker Tooley, Jordan Fried, Happy Walters"
 runtime: 101 min
 country: USA
 language: English
-studio: "Finding Satoshi Productions"
-release_date: 2026-04-18
+studio: "Tucker Tooley Entertainment, Fried Films"
+release_date: 2026-04-22
 featured: true
 essential_rank: 5
 poster: "/assets/images/cinema/films/finding-satoshi-poster.jpg"
@@ -46,6 +47,8 @@ official_links:
     url: "https://www.imdb.com/title/tt40548010/"
 sources:
   - "Finding Satoshi official site (documentary purchase/trailer)"
+  - "Tucker Tooley Entertainment: Finding Satoshi credits (https://tooleyentertainment.com/work/finding-satoshi/)"
+  - "TheWrap: Tucker Tooley self-distributes Finding Satoshi (March 26, 2026)"
   - "Bloomberg: New Documentary Traces the Origins of Bitcoin (April 2026)"
   - "William D. Cohan (New York Times bestselling author, lead investigator)"
   - "Quest Research & Investigations (Tyler Maroney, co-lead investigator)"
@@ -88,7 +91,7 @@ Featuring investigative journalist William D. Cohan and private investigator Tyl
 
 ## Production & Release
 
-**Released:** April 18, 2026  
+**Released:** April 22, 2026  
 **Runtime:** 101 minutes  
 **Platform:** Digital purchase/rental ($17.88–$17.99)  
 **Format:** Documentary investigation  
