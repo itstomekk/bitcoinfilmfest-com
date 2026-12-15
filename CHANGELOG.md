@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Telegram invite links removed from BFF’26 and press pages
+
+- The BFF’26 page FAQ no longer links to the BFF’26 or Community Telegram groups: ticket transfers go through a Nostr DM or a tag on X, and "How do I reach you?" lists e-mail, X, Nostr and LinkedIn.
+- The 2026 press pages (English and Polish), the press info-base and `/presskit/` drop their Telegram contact links. The Telegram group is invite-only and its links are no longer published.
+
 ## 2026-12-14 — Telegram is invite-only: no public link in the footer
 
 - The Telegram icon in the shared footer no longer links to the group. Clicking it opens a small popup: the chat is invite-only, DM us (Nostr, X, Instagram) or e-mail info@bitcoinfilmfest.com for an invite.
