@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-15 — BFF’27 ticket section: Pre-Release Pass price deadline next to the price
+
+- The Pre-Release Pass ticket on `/27/#tickets` now says "Pre-Release Pass price: until 31 December 2026" directly under the 55,555 sats price, in addition to the existing lines in the section intro and the pass note.
+
 ## 2026-12-14 — Home page rebuilt: tickets, join buttons, full-width testimonials; new Festivals page
 
 - The home page no longer lists festivals. The hero has one featured card, a big "BFF’27" with "Get your tickets" (Pre-Release Pass, goes to the ticket section of `/27/`), and three icon buttons: Filmmakers zone (the public "Artists' submissions" Google Form, set in `site/_config.yml` as `join_filmmakers_url`), Contribute, and Stay on set (scrolls to the newsletter form in the footer). Buttons have thicker borders and turn amber on hover.
