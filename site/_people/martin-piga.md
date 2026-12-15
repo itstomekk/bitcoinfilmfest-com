@@ -11,6 +11,8 @@ photo: "/assets/images/cinema/people/martin-piga.jpg"
 photo_alt: "Black and white portrait of Martin Piga, a man with a short beard and moustache, wearing a hooded sweatshirt under a dark jacket, in front of a flowering magnolia tree."
 photo_credit: "Photo: Martin Piga's profile on DOKweb (Institute of Documentary Film)"
 photo_source_url: "https://dokweb.net/database/persons/biography/b79678c3-c9fa-4a31-ad9e-d8ba4782b136/martin-piga"
+image: "/assets/images/social/people/martin-piga.jpg"
+image_alt: "Bitcoin FilmFest share card for Martin Piga: name, films (Parallel Space) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Martin Piga's Bitcoin film project is Parallel Space, a feature documentary

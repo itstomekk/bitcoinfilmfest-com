@@ -10,6 +10,8 @@ photo: "/assets/images/cinema/people/bruno-schiebel.jpg"
 photo_alt: "Black and white portrait of Bruno Schiebel, a man with short light hair and thin dark-framed glasses, wearing a dark zip jacket over a checked shirt."
 photo_credit: "Photo: Bruno Schiebel's XING profile"
 photo_source_url: "https://www.xing.com/profile/Bruno_Schiebel"
+image: "/assets/images/social/people/bruno-schiebel.jpg"
+image_alt: "Bitcoin FilmFest share card for Bruno Schiebel: name, films (Bitcoin Castle) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Bruno Schiebel's Bitcoin film is Bitcoin Castle (Schloss Bitcoin), a German

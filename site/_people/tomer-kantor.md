@@ -11,6 +11,8 @@ photo: "/assets/images/cinema/people/tomer-kantor.jpg"
 photo_alt: "Portrait of Tomer Kantor, a man with short dark brown hair and light stubble, in a grey crew-neck T-shirt."
 photo_credit: "Photo: Tomer Kantor's profile picture on X (@TomerKantor)"
 photo_source_url: "https://x.com/TomerKantor"
+image: "/assets/images/social/people/tomer-kantor.jpg"
+image_alt: "Bitcoin FilmFest share card for Tomer Kantor: name, films (Bond to Unbind) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Tomer Kantor has been documenting Bitcoin since the early 2010s. Cointelegraph

@@ -7,7 +7,7 @@ roles:
   - "Screenwriter"
   - "Producer"
 image: "/assets/images/social/people/carlos-pocho-villaverde.jpg"
-image_alt: "Bitcoin FilmFest share card for Carlos “Pocho” Villaverde: name, films (Hotel Bitcoin) and a strip of scenes from their work"
+image_alt: "Bitcoin FilmFest share card for Carlos 'Pocho' Villaverde: name, films (Hotel Bitcoin) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Hotel Bitcoin, which Villaverde co-directed and co-wrote, is a comedy in which

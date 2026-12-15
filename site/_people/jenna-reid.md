@@ -11,6 +11,8 @@ photo: "/assets/images/cinema/people/jenna-reid.jpg"
 photo_alt: "Black and white portrait of Jenna Reid, a smiling woman with long wavy hair and a dark cap, seated in a boat hatch."
 photo_credit: "Photo: Jenna Reid's website (jennareid.xyz); the same photo is her profile picture on X"
 photo_source_url: "https://jennareid.xyz/"
+image: "/assets/images/social/people/jenna-reid.jpg"
+image_alt: "Bitcoin FilmFest share card for Jenna Reid: name, films (Network Effect) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Jenna Reid's Bitcoin film is Network Effect (working title), a documentary

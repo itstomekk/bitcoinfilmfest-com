@@ -8,6 +8,8 @@ roles:
   - "Producer"
 website: "https://www.naeemmahmood.co.uk"
 x: "https://x.com/directornaeem"
+image: "/assets/images/social/people/naeem-mahmood.jpg"
+image_alt: "Bitcoin FilmFest share card for Naeem Mahmood: name, films (Gods of Their Own Religion) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Naeem Mahmood's film at Bitcoin FilmFest is Gods of Their Own Religion, a

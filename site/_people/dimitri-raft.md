@@ -12,6 +12,8 @@ photo: "/assets/images/cinema/people/dimitri-raft.jpg"
 photo_alt: "Portrait of Dimitri Raft, a bald man with a full grey-brown beard in a dark blazer and blue shirt."
 photo_credit: "Photo: Baby D Productions, About Us page"
 photo_source_url: "https://www.babydproductions.com/about-us"
+image: "/assets/images/social/people/dimitri-raft.jpg"
+image_alt: "Bitcoin FilmFest share card for Dimitri Raft: name, films (The Gimp and the Hitman) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Bitcoin is the prize in Dimitri Raft's film: a philosophy professor has put

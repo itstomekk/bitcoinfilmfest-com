@@ -10,6 +10,8 @@ photo: "/assets/images/cinema/people/aaron-mucke.jpg"
 photo_alt: "Black-and-white portrait of Aaron Mucke, a man with tousled dark hair and a short beard, in a dark T-shirt."
 photo_credit: "Photo: Caroline Schreer, from Aaron Mucke's own website"
 photo_source_url: "https://aaronmucke.com/about/"
+image: "/assets/images/social/people/aaron-mucke.jpg"
+image_alt: "Bitcoin FilmFest share card for Aaron Mucke: name, films (Human B) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Aaron Mucke's Bitcoin work is Human B, made with Eva Mühlenbäumer: a

@@ -12,6 +12,8 @@ photo: "/assets/images/cinema/people/luke-willms.jpg"
 photo_alt: "Portrait of Luke Willms, a man with wavy dark hair and a short beard in an olive-green shirt, against a dark background."
 photo_credit: "Photo: Luke Willms's profile picture on X (@lukewillms)"
 photo_source_url: "https://x.com/lukewillms"
+image: "/assets/images/social/people/luke-willms.jpg"
+image_alt: "Bitcoin FilmFest share card for Luke Willms: name, films (Unbankable) and a strip of scenes from their work"
 last_modified_at: 2026-12-15
 bitcoin_angle: >
   Bitcoin is one thread in Luke Willms's work, not its subject. Unbankable looks
