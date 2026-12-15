@@ -5903,6 +5903,7 @@ body:has(.edition-page--bff26) .topnav .nav-link {
 .bff27-pass-stub p { margin:0; }
 .bff27-pass-stub .bff27-btn { white-space:normal; }
 .bff27-pass-price { font-family:var(--font-display); font-size:var(--text-md); }
+.bff27-pass-until { margin:0; font-size:var(--text-xs); font-weight:700; }
 .bff27-pass-no { color:var(--color-muted); font-family:var(--font-display); font-size:var(--text-xs); letter-spacing:.12em; text-transform:uppercase; }
 .bff27-pay { padding:var(--space-lg); border:1px solid color-mix(in oklch,var(--color-ink) 35%,transparent); border-radius:var(--radius-panel); }
 .bff27-pay h3 { margin-block:0 var(--space-md); font-size:var(--text-md); letter-spacing:.04em; text-transform:uppercase; }
