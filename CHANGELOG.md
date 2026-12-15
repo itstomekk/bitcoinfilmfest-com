@@ -2,6 +2,17 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-14 — Home page rebuilt: tickets, join buttons, full-width testimonials; new Festivals page
+
+- The home page no longer lists festivals. The hero has one featured card, a big "BFF’27" with "Get your tickets" (Pre-Release Pass, goes to the ticket section of `/27/`), and three icon buttons: Filmmakers zone (the public "Artists' submissions" Google Form, set in `site/_config.yml` as `join_filmmakers_url`), Contribute, and Stay on set (scrolls to the newsletter form in the footer). Buttons have thicker borders and turn amber on hover.
+- The line above the title now reads "Worldwide since 2022 · block 763,500" (the first block mined on 17 November 2022, UTC). The title is set on two lines ("the heart of" / "bitcoin cinema") in a wider column.
+- Mr. Rabbit is about twice as large and uses the high-resolution brand art (`legacy-home/mr-rabbit-hd.webp`, from the press-kit rabbit) instead of a 193 px picture stretched to 370 px. The BFF logo on the left of the blue screen is visible again: the background art is sized to the first screen instead of the whole page.
+- Guest testimonials moved out of the blue screen into their own full-width cream screen (at least half the window tall) between "Stories no one else is telling" and the footer, with faint festival photos across the whole width (`assets/images/home/testimonials-strip.jpg`).
+- The cinema seats at the bottom of every page are 20 % larger. On the home page the current-page label in the top bar is a house icon instead of the word "home".
+- New `/festivals/` page with the full list: BFF’27 down to BFF’23, Minis and roadshows, Golden Rabbits. It is the first entry in the Festivals menu.
+- Fix: links to a fragment, such as `/27/#tickets` or an on-page link, did not scroll the page (the soft-navigation script re-fetched the page and jumped back to the top). They scroll to the target now.
+- Route inventory updated: 225 generated pages, 185 public.
+
 ## 2026-12-14 — Telegram invite links removed from BFF’26 and press pages
 
 - The BFF’26 page FAQ no longer links to the BFF’26 or Community Telegram groups: ticket transfers go through a Nostr DM or a tag on X, and "How do I reach you?" lists e-mail, X, Nostr and LinkedIn.

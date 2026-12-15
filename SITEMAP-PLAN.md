@@ -4,9 +4,9 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 
 ## Current build counts (verified 2026-12-14)
 
-- Generated HTML routes: 224
-- Public/indexable routes: 184
-- Shared/core pages: 20 (including this generated sitemap)
+- Generated HTML routes: 225
+- Public/indexable routes: 185
+- Shared/core pages: 21 (including this generated sitemap)
 - Compatibility redirect outputs: 37
 - Film profiles: 78
 - Company profiles: 7
@@ -18,11 +18,11 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-14; the generated `sitemap.xml` lists the 184 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-14; the generated `sitemap.xml` lists the 185 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
-### Shared core and compatibility output (20 + 37 redirects)
+### Shared core and compatibility output (21 + 37 redirects)
 
 | Route | Source | State |
 |---|---|---|
@@ -45,6 +45,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/press-and-media/` | `site/press-and-media.md` | implemented |
 | `/press-and-media/podcasts/` | `site/press-and-media/podcasts.md` | implemented |
 | `/sponsor/` | `site/sponsor.md` | implemented, stub linked from the BFF’26 Friends CTAs |
+| `/festivals/` | `site/festivals.md` | implemented, full list of editions, Minis and awards |
 | `/festivals/roadshows/` | `site/festivals-roadshows.md` | implemented |
 | `/join/` | `site/join.md` | implemented |
 | `/reel/` | `site/reel.md` | implemented, unified Reel archive |

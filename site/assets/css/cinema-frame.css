@@ -6088,3 +6088,96 @@ button.bff27-btn:disabled { cursor:not-allowed; }
 /* /26/#says: the full set, two columns on wide screens. */
 .edition-page--bff26 .testimonial-list { display: block; column-gap: var(--space-xl); columns: 2 24rem; }
 .edition-page--bff26 .testimonial-list .recap-quote { max-width: none; margin-block: 0 var(--space-md); break-inside: avoid; }
+
+/* Homepage rebuild (2026-12-14). Placed after the .home-hero / .showtime rules so it wins the cascade. */
+
+/* The projection art is sized to the first screen (hero + curtain call), not the whole page,
+   so the BFF aperture mark stays on the left. It fades into the flat screen blue below. */
+.screen-canvas:has(.home-hero) {
+  background-image: linear-gradient(to bottom, transparent 70%, var(--color-screen)), url("../images/legacy-home/bff-home-parallax.png");
+  background-size: 100% 105dvh, auto 105dvh;
+  background-position: 0 0, 45% 0;
+  background-repeat: no-repeat;
+}
+
+/* Action buttons: fat borders, amber on hover/focus. */
+.home-actions { display: flex; flex-wrap: wrap; gap: var(--space-md); width: min(100%, 34rem); margin-block-end: var(--space-lg); }
+.home-btn { display: flex; flex: 1 1 auto; flex-direction: column; justify-content: center; min-height: 3.5rem; padding: var(--space-xs) var(--space-lg); border: 3px solid var(--color-on-screen); border-radius: var(--radius-control); background: color-mix(in oklch, var(--color-room) 30%, transparent); color: var(--color-on-screen); font-family: var(--font-display); font-size: var(--text-sm); letter-spacing: 0.08em; text-align: center; text-decoration: none; text-transform: uppercase; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.home-btn:hover, .home-btn:focus-visible { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); }
+.home-btn:focus-visible { outline: 3px solid var(--color-on-screen); outline-offset: 3px; }
+.home-btn:active { transform: translateY(1px); }
+
+/* Featured: BFF'27 tickets. */
+.home-btn--featured { flex-basis: 100%; align-items: flex-start; gap: var(--space-2xs); min-height: 10rem; padding: var(--space-md) var(--space-lg); background: var(--color-paper); border-color: var(--color-paper); color: var(--color-ink); text-align: left; }
+.home-btn--featured:hover, .home-btn--featured:focus-visible { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); }
+.home-btn-big { font-size: clamp(3rem, 9vw, 4.75rem); letter-spacing: -0.02em; line-height: 0.95; }
+.home-btn--featured .home-btn-title { font-size: clamp(var(--text-md), 3.2vw, var(--text-xl)); letter-spacing: 0.02em; line-height: 1.1; }
+.home-emoji { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; letter-spacing: 0; text-transform: none; }
+.home-btn-detail { font-size: var(--text-sm); letter-spacing: 0.04em; text-transform: none; }
+
+/* Rabbit: the hi-res brand art is wider than tall (the old 193px file was not). */
+@media (min-width: 64rem) {
+  /* The hero spans the whole screen so the copy can sit just right of the logo in the
+     background art (logo edge = 45cqw - 0.335 * art height, art height = 105dvh), and
+     the large rabbit takes the space to its right, cropped by the screen edge if needed. */
+  .home-hero {
+    --home-art-h: 105dvh;
+    --home-copy-left: calc(45cqw - 0.335 * var(--home-art-h) + 4rem);
+    --home-copy-w: clamp(26rem, 34cqw, 38rem);
+    --home-rabbit-w: clamp(26rem, 48vw, 52rem);
+    width: 100cqw;
+    margin-inline: calc(50% - 50cqw);
+  }
+  .home-copy { justify-self: start; width: var(--home-copy-w); margin-inline: var(--home-copy-left) 0; }
+  .home-actions { width: 100%; }
+  .home-rabbit { width: var(--home-rabbit-w); inset-inline-start: calc(var(--home-copy-left) + var(--home-copy-w) + 1rem); inset-inline-end: auto; }
+}
+/* Short laptop screens: a smaller title so the buttons stay on the first screen. */
+@media (max-height: 56rem) and (min-width: 64rem) {
+  .home-copy h1 { font-size: clamp(2.5rem, 9dvh, 4.25rem); }
+  .home-copy .hero-sub { margin-block-end: var(--space-xl); }
+  .home-hero { min-height: 0; align-items: start; }
+}
+/* Tall screens: start the copy near the top so every button clears the seat band. */
+@media (min-height: 56rem) { .home-hero { align-items: start; padding-block-start: clamp(var(--space-lg), 8dvh, var(--space-3xl)); } }
+@media (max-width: 64rem) {
+  .home-hero { --home-rabbit-w: clamp(11rem, 60vw, 22rem); padding-block-end: calc(var(--home-rabbit-w) * 0.85 + var(--space-sm)); }
+}
+
+/* "Stay on set" scrolls to the footer newsletter form. */
+#subscribe { scroll-margin-block-start: 5rem; }
+#subscribe:target { outline: 2px solid var(--color-on-dark, currentColor); outline-offset: 0.75rem; }
+
+/* Testimonials: their own full-width cream screen between the curtain call and the footer. */
+.home-testimonials { width: 100cqw; max-width: none; margin-block: var(--space-2xl) calc(-1 * clamp(var(--space-xl), 6vw, var(--space-3xl))); margin-inline: calc(50% - 50cqw); padding: clamp(var(--space-xl), 5vw, var(--space-2xl)) clamp(var(--space-md), 5vw, var(--space-2xl)); background: var(--color-paper); color: var(--color-ink); }
+.home-testimonials__inner { width: min(100%, 62rem); margin-inline: auto; }
+
+/* Title: two lines ("the heart of" / "bitcoin cinema") with room to breathe. */
+.home-copy h1 { max-width: none; font-size: clamp(1.75rem, min(8.6vw, 10dvh), 4.5rem); line-height: 1.04; }
+.home-copy h1 span { display: inline-block; }
+
+/* Testimonials: at least half a screen tall, faint festival photos across the full width. */
+.home-testimonials { margin-block-start: var(--space-md); display: flex; align-items: center; min-height: 50dvh; background-color: var(--color-paper); background-image: linear-gradient(color-mix(in oklch, var(--color-paper) 84%, transparent), color-mix(in oklch, var(--color-paper) 84%, transparent)), url("../images/home/testimonials-strip.jpg"); background-position: center; background-size: cover; }
+.home-testimonials__inner { flex: 1 1 auto; }
+
+/* On the home page the current-page label in the top bar is a house icon, not the word "home". */
+body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline-block; width: 1.15rem; height: 1.15rem; max-width: none; overflow: hidden; background: currentColor; font-size: 0; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8 1.8 12h3v9h5.6v-6h3.2v6h5.6v-9h3z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8 1.8 12h3v9h5.6v-6h3.2v6h5.6v-9h3z'/%3E%3C/svg%3E") center / contain no-repeat; }
+
+@media (min-width: 64rem) { .home-copy h1 { font-size: min(4.5rem, calc(var(--home-copy-w) / 8.6), 10dvh); } }
+
+/* Small action buttons: icon tile on top, label below, three in a row. Lighter tint so dark emoji stay visible. */
+.home-btn:not(.home-btn--featured) { flex: 1 1 7rem; align-items: center; justify-content: center; min-height: 4.75rem; padding: var(--space-sm) var(--space-xs); background: color-mix(in oklch, var(--color-on-screen) 12%, transparent); }
+.home-btn:not(.home-btn--featured) .home-btn-title { display: flex; flex-direction: column; align-items: center; gap: var(--space-2xs); font-size: var(--text-sm); line-height: 1.15; }
+.home-btn:not(.home-btn--featured) .home-emoji { font-size: 1.6rem; line-height: 1; }
+.home-btn:not(.home-btn--featured):hover, .home-btn:not(.home-btn--featured):focus-visible { background: var(--color-accent); }
+
+/* Featured BFF'27 card: big "BFF'27", then the ticket line, then two small lines. */
+.home-btn--featured { min-height: 0; gap: var(--space-xs); padding: var(--space-md) var(--space-lg); }
+.home-btn-big { font-size: clamp(2.75rem, 9vw, 4.75rem); }
+.home-btn--featured .home-btn-title { display: block; font-size: clamp(1rem, 5.4vw, 1.95rem); line-height: 1.15; }
+.home-btn--featured .home-btn-detail { font-size: var(--text-sm); line-height: 1.35; }
+@media (min-width: 64rem) { .home-btn-big { font-size: clamp(2.75rem, 5vw, 4.75rem); } .home-btn--featured .home-btn-title { font-size: clamp(1rem, 2vw, 1.95rem); } }
+
+/* Dark emoji (camera) stay readable on the blue; shorter eyebrow on phones. */
+.home-btn:not(.home-btn--featured) .home-emoji { filter: drop-shadow(0 0 2px rgb(255 255 255 / 0.7)); }
+@media (max-width: 30rem) { .home-copy .festival-dateline { font-size: var(--text-xs); letter-spacing: 0.06em; } }
