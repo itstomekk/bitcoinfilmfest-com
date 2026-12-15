@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-15 — Filmmaker profiles, batch 3
+
+- Seventeen new filmmaker profile pages under `/cinema/people/`: Tomer Kantor (Bond to Unbind), Aaron Mucke (Human B), Rémi Forte (The Satoshi Mystery), Luke Willms (Unbankable), Tomasz Agencki (Menger. Notes on the Margin), Dimitri Raft (The Gimp and the Hitman), Lauren Sieckmann (Unbanked), Naeem Mahmood (Gods of Their Own Religion), Paul Kemp (Searching for Satoshi), Matt Hornick (Hummingbird: The Bitcoin Jungle Story), Tucker Tooley (Finding Satoshi), Carlos "Pocho" Villaverde (Hotel Bitcoin), Martin Piga (Parallel Space), Jenna Reid (Network Effect), Bruno Schiebel (Bitcoin Castle), Alexander Heil (Lekker Feeling) and Redy (The Maxis Club Show).
+- Twelve profiles have a credited portrait from a public page. Naeem Mahmood, Matt Hornick, Tucker Tooley, Carlos "Pocho" Villaverde and Redy have none, because no clear public photo of their face was found.
+- Finding Satoshi: directors corrected to Matthew Miele and Tucker Tooley (it wrongly named Alex Winter), producers and production companies added, release date corrected to April 22, 2026.
+
 ## 2026-12-15 — BFF’27 ticket section: Pre-Release Pass price deadline next to the price
 
 - The Pre-Release Pass ticket on `/27/#tickets` now says "Pre-Release Pass price: until 31 December 2026" directly under the 55,555 sats price, in addition to the existing lines in the section intro and the pass note.
