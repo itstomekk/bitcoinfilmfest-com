@@ -10,59 +10,40 @@ screen: blue
 
 <section class="home-hero" data-page-hero>
   <figure class="home-rabbit hero-enter hero-enter--rabbit">
-    <img src="{{ '/assets/images/legacy-home/mr-rabbit.png' | relative_url }}" width="193" height="212" alt="Mr. Rabbit filming Bitcoin cinema with a camcorder" fetchpriority="high">
+    <img src="{{ '/assets/images/legacy-home/mr-rabbit-hd.webp' | relative_url }}" width="900" height="757" alt="Mr. Rabbit in a director's chair with sunglasses, a drink and popcorn" fetchpriority="high">
   </figure>
 
   <div class="home-copy">
-    <p class="festival-dateline hero-enter hero-enter--date">Warsaw · since 2022</p>
-    <h1 class="hero-enter hero-enter--title">the <span aria-label="heart">🧡</span> of bitcoin cinema</h1>
+    <p class="festival-dateline hero-enter hero-enter--date">Worldwide since 2022 · <span title="First block mined on 17 November 2022 (UTC)">block 763,500</span></p>
+    <h1 class="hero-enter hero-enter--title">the <span aria-label="heart">🧡</span> of<br> bitcoin cinema</h1>
     <p class="hero-sub hero-enter hero-enter--sub">orange-pill cinema<br>unfiat the culture</p>
 
-    <nav class="showtimes hero-enter hero-enter--showtimes" aria-label="Festival editions and participation">
-      <a class="showtime showtime--current" href="{{ '/27/' | relative_url }}">
-        <span class="showtime-title">BFF’27</span>
-        <span class="showtime-detail">24–27 June 2027 · Warsaw</span>
-        <span class="showtime-action">Enter</span>
+    <div class="home-actions hero-enter hero-enter--showtimes">
+      <a class="home-btn home-btn--featured" href="{{ '/27/#tickets' | relative_url }}">
+        <span class="home-btn-big">BFF’27</span>
+        <span class="home-btn-title"><span class="home-emoji" aria-hidden="true">🎟️</span> Get your tickets <span aria-hidden="true">→</span></span>
+        <span class="home-btn-detail">24–27 June 2027 · Warsaw<br>Pre-Release Pass available</span>
       </a>
-      <a class="showtime" href="{{ '/26/' | relative_url }}">
-        <span class="showtime-title">BFF’26</span>
-        <span class="showtime-detail">Festival archive · 4–7 June 2026</span>
-        <span class="showtime-action">Rewind</span>
+      {% assign filmmakers_url = site.join_filmmakers_url | strip %}{% if filmmakers_url != "" %}<a class="home-btn" href="{{ filmmakers_url }}" target="_blank" rel="noopener noreferrer">{% else %}<a class="home-btn" href="{{ '/join/' | relative_url }}">{% endif %}
+        <span class="home-btn-title"><span class="home-emoji" aria-hidden="true">🎥</span> Filmmakers zone</span>
       </a>
-      <a class="showtime" href="{{ '/25/' | relative_url }}">
-        <span class="showtime-title">BFF’25</span>
-        <span class="showtime-detail">Festival archive · 22–25 May 2025</span>
-        <span class="showtime-action">Rewind</span>
+      <a class="home-btn" href="{{ '/join/' | relative_url }}">
+        <span class="home-btn-title"><span class="home-emoji" aria-hidden="true">🤍</span> Contribute</span>
       </a>
-      <a class="showtime" href="{{ '/24/' | relative_url }}">
-        <span class="showtime-title">BFF’24</span>
-        <span class="showtime-detail">Festival archive · 19–21 April 2024</span>
-        <span class="showtime-action">Rewind</span>
+      <a class="home-btn" href="#subscribe">
+        <span class="home-btn-title"><span class="home-emoji" aria-hidden="true">🔔</span> Stay on set</span>
       </a>
-      <a class="showtime" href="{{ '/23/' | relative_url }}">
-        <span class="showtime-title">BFF’23</span>
-        <span class="showtime-detail">Festival archive · 24–26 March 2023</span>
-        <span class="showtime-action">Rewind</span>
-      </a>
-      <a class="showtime" href="{{ '/festivals/roadshows/' | relative_url }}">
-        <span class="showtime-title">BFF Minis</span>
-        <span class="showtime-detail">Travelling cinema · roadshows</span>
-        <span class="showtime-action">Explore</span>
-      </a>
-      <a class="showtime" href="{{ '/join/' | relative_url }}">
-        <span class="showtime-title">Contribute</span>
-        <span class="showtime-detail">Film · volunteer · collaborate</span>
-        <span class="showtime-action">Join</span>
-      </a>
-    </nav>
+    </div>
   </div>
-</section>
-
-<section class="home-testimonials" aria-label="What guests said">
-{% include testimonials.html feature="home" label="What guests said about BFF’26" hide_label=true %}
 </section>
 
 <section class="home-curtain-call">
   <p>Stories no one else is telling, projected in the heart of Warsaw.</p>
   <a href="{{ '/about/' | relative_url }}">Meet Bitcoin FilmFest</a>
+</section>
+
+<section class="home-testimonials" aria-label="What guests said">
+  <div class="home-testimonials__inner">
+{% include testimonials.html feature="home" label="What guests said about BFF’26" hide_label=true %}
+  </div>
 </section>

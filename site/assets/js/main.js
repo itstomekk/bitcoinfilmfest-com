@@ -156,6 +156,14 @@
     return true;
   }
 
+  // A link such as /27/#tickets swaps the page first, so the browser's own anchor
+  // scroll never runs. Scroll to the fragment target once the new screen is in place.
+  function scrollToHash(url) {
+    if (!url.hash || url.hash.length < 2) return;
+    var target = document.getElementById(decodeURIComponent(url.hash.slice(1)));
+    if (target) target.scrollIntoView({ block: 'start', behavior: 'auto' });
+  }
+
   async function navigate(url, options) {
     options = options || {};
     if (navigating) return;
@@ -187,6 +195,7 @@
         setActiveNavigation(url.pathname);
         window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
         focusMain(nextMain);
+        scrollToHash(url);
         document.dispatchEvent(new CustomEvent('bff:pagechange'));
       };
 
@@ -198,6 +207,7 @@
       }
 
       if (options.push !== false) history.pushState({ bff: true }, '', url.href);
+      lastLocation = url.pathname + url.search;
       announceRoute(nextDocument.title);
     } catch (error) {
       window.location.assign(url.href);
@@ -235,7 +245,13 @@
     closeNavigation({ restoreFocus: hadOpenMenu });
   });
 
+  // Same-page fragment changes (#subscribe, #tickets) also fire popstate. Leave those
+  // to the browser; re-fetching the page here scrolled it back to the top.
+  var lastLocation = window.location.pathname + window.location.search;
   window.addEventListener('popstate', function () {
+    var here = window.location.pathname + window.location.search;
+    if (here === lastLocation) return;
+    lastLocation = here;
     navigate(new URL(window.location.href), { push: false });
   });
 

@@ -5,6 +5,9 @@ primary:
   - label: "Festivals"
     key: "festivals"
     children:
+      - label: "All festivals"
+        url: "/festivals/"
+        meta: "Editions, Minis, archive"
       - label: "BFF’27"
         url: "/27/"
         meta: "24–27 June 2027"

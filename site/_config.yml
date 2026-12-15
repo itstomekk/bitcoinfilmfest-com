@@ -15,6 +15,9 @@ twitter:
   username: "bitcoinfilmfest"
 
 contact_email: "info@bitcoinfilmfest.com"
+# Home page "Join filmmakers" button: the public Google Form "Artists' submissions".
+# If this is emptied the button falls back to /join/.
+join_filmmakers_url: "https://docs.google.com/forms/d/e/1FAIpQLSc82TqzPmlC0YO0XiUzkxPrhQZddr0NKO62fI37buGeVpShBQ/viewform"
 
 # Shared menu and footer links live in _data/navigation.yml so collaborators
 # can edit structure without touching layout markup or site metadata.

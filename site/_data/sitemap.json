@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-14",
   "summary": {
-    "generated_routes": 224,
-    "public_indexable_routes": 184,
-    "shared_core_pages": 20,
+    "generated_routes": 225,
+    "public_indexable_routes": 185,
+    "shared_core_pages": 21,
     "film_profiles": 78,
     "company_profiles": 7,
     "people_profiles": 10,
@@ -18,8 +18,8 @@
     "excluded_or_separate": 4
   },
   "count_notes": [
-    "Generated routes = 20 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 7 company profiles + 10 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 224.",
-    "Public/indexable routes = 184; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 184 pages plus 2 PDFs (186 entries).",
+    "Generated routes = 21 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 7 company profiles + 10 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 225.",
+    "Public/indexable routes = 185; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 185 pages plus 2 PDFs (187 entries).",
     "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-14 production-config build."
   ],
   "categories": [
@@ -34,6 +34,7 @@
         {"route": "/25/", "title": "BFF’25", "source": "site/bff25.md", "status": "implemented", "note": "Canonical BFF’25 route."},
         {"route": "/26/", "title": "BFF’26", "source": "site/26.md", "status": "implemented"},
         {"route": "/27/", "title": "BFF’27", "source": "site/27.md", "status": "implemented"},
+        {"route": "/festivals/", "title": "Festivals", "source": "site/festivals.md", "status": "implemented"},
         {"route": "/awards/", "title": "Golden Rabbits", "source": "site/awards.md", "status": "implemented"},
         {"route": "/cinema/", "title": "Cinema", "source": "site/cinema.md", "status": "implemented"},
         {"route": "/cinema/films/", "title": "Films", "source": "site/cinema-films.md", "status": "implemented"},
