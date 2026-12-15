@@ -8,7 +8,7 @@ director: "Neil Berkeley (parts 1-3), Curt Taylor and Peter McCormack (parts 4-5
 cast:
   - "Peter McCormack (presenter)"
 studio: "What Bitcoin Did"
-company: null
+company: "what-bitcoin-did"
 last_modified_at: 2026-12-09
 country: "UK / El Salvador / USA / Argentina / Lebanon"
 platform: "YouTube (free)"

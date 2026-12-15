@@ -2,6 +2,14 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-15 — Studio and community profiles (Bitcoin-aligned only)
+
+- Six new company pages under `/cinema/companies/`: MandelDuck Studios (Christian and Mayu Moss, Planet Bitcoin), 21C Studios (Bitcoin-only video agency), 21 Bitcoin Polska (the Polish Bitcoin-only community, TwentyOne network), My First Bitcoin (Bitcoin education nonprofit), Simple Proof (Bitcoin timestamping, Immutable Democracy and Immutable History) and What Bitcoin Did (Bitcoin podcast and documentaries, Follow the Money).
+- New filmmaker profile: Brad Mills (producer of This Machine Greens, Magic Internet Money podcast, BFF'26 jury member).
+- Bigger Than Bitcoin, Immutable Democracy, Immutable History and Follow the Money now link to their company page.
+- Film pages now show a production company's name instead of its internal slug in the details list.
+- Only studios whose work is Bitcoin-native were added. Large broadcasters and streamers credited on films were left out on purpose.
+
 ## 2026-12-15 — Filmmaker profiles, batch 3
 
 - Seventeen new filmmaker profile pages under `/cinema/people/`: Tomer Kantor (Bond to Unbind), Aaron Mucke (Human B), Rémi Forte (The Satoshi Mystery), Luke Willms (Unbankable), Tomasz Agencki (Menger. Notes on the Margin), Dimitri Raft (The Gimp and the Hitman), Lauren Sieckmann (Unbanked), Naeem Mahmood (Gods of Their Own Religion), Paul Kemp (Searching for Satoshi), Matt Hornick (Hummingbird: The Bitcoin Jungle Story), Tucker Tooley (Finding Satoshi), Carlos "Pocho" Villaverde (Hotel Bitcoin), Martin Piga (Parallel Space), Jenna Reid (Network Effect), Bruno Schiebel (Bitcoin Castle), Alexander Heil (Lekker Feeling) and Redy (The Maxis Club Show).

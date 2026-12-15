@@ -7,7 +7,7 @@ status: released
 director: "Kyle Huber"
 cast: []
 studio: "My First Bitcoin"
-company: null
+company: "my-first-bitcoin"
 last_modified_at: 2026-12-09
 country: "Kenya / Indonesia / USA"
 platform: "YouTube (free)"
