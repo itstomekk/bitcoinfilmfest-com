@@ -117,7 +117,7 @@
     });
   }
 
-  var RETRY_HINT = 'Checkout did not load. Tap the button to try again, or reload the page. If it keeps failing, try another browser or network (a VPN, ad blocker or filtering DNS can block it), or write to hello@bitcoinfilmfest.com and we will sort your ticket out.';
+  var RETRY_HINT = 'Checkout did not load. Tap the button to try again, or reload the page. If it keeps failing, try another browser or network (a VPN, ad blocker or filtering DNS can block it). You can also pay by hand with the Lightning address or on-chain address in the "Pay by hand" box below, or write to hello@bitcoinfilmfest.com.';
   var loading = false;
   function loadType(attempt) {
     if (loading) return;

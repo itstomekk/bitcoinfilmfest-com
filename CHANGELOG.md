@@ -6,6 +6,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - The ticket buttons on `/27/` no longer wait for ever when the ticket server does not answer (blocked domain, VPN, ad blocker, slow connection). The checkout status request has a 10-second limit and one automatic retry; if it still fails the button says "Checkout not loading · Retry" and the ticket section explains what to try and gives hello@bitcoinfilmfest.com.
 - Ordering has a 25-second limit with the existing "Checkout is having trouble" message.
+- New "Pay by hand" box in the ticket section of `/27/`: a Lightning address (bitcoinfilmfest@getalby.com) and an on-chain Bitcoin address for visitors whose checkout does not load or who have a slow connection. They pay, e-mail us, and we send the ticket by hand. The checkout failure message points to it.
 - Anonymous GoatCounter events count checkout outcomes (`bff27-checkout/types-ok`, `types-fail-timeout`, `types-fail-network`, `order-created`, `order-fail-*`), with no personal data, so a stuck visitor shows up as a number.
 
 ## 2026-12-15 — Filmmaker profiles, batch 3
