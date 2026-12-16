@@ -7,10 +7,10 @@ description: "A feature documentary following Bitcoin mining operations, energy 
 year: 2024
 type: Documentary
 status: released
-director: "Alana Mediavilla"
-writer: "Alana Mediavilla"
-producer: "Alana Mediavilla"
-executive_producer: "Alana Mediavilla and Barry Goers"
+director: "Halana Mediavilla"
+writer: "Halana Mediavilla"
+producer: "Halana Mediavilla"
+executive_producer: "Halana Mediavilla and Barry Goers"
 studio: "Campo Libre"
 company: null
 country: "Puerto Rico"
@@ -41,7 +41,7 @@ synopsis: >
   Malawi and across four continents. Interviews with energy experts, miners and
   local residents examine both the controversy around mining's energy use and
   the case for data centres as drivers of energy infrastructure. The feature
-  expands Alana Mediavilla's short film STRANDED.
+  expands Halana Mediavilla's short film STRANDED.
 bitcoin_angle: >
   The film treats Bitcoin mining as an energy and infrastructure question,
   contrasting environmental criticism with arguments about flexible demand,

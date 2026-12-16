@@ -14,7 +14,7 @@ cast:
 studio: "CBC"
 company: null
 country: "Canada"
-runtime: 60
+runtime: 44
 synopsis: >
   Filmmaker Paul Kemp investigates the identity and disappearance of Bitcoin's creator, Satoshi
   Nakamoto, who vanished in 2011 after launching the digital currency. The three-year investigation
@@ -32,5 +32,5 @@ sources:
   - label: "CBC — Searching for Satoshi documentary page"
     url: "https://www.cbc.ca/documentaries/the-passionate-eye/searching-for-satoshi"
   - label: "IMDb"
-    url: "https://www.imdb.com/title/tt27923262/"
+    url: "https://www.imdb.com/title/tt31459884/"
 ---

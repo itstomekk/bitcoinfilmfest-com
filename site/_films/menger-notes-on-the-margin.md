@@ -105,8 +105,7 @@ The film features interviews and contributions from:
 ## Director & Production
 
 **Director:** Tomasz Agencki (Polish filmmaker)  
-**Production:** Mises Institute (Poland)  
-**Contact:** [podcast.agent@gmail.com](mailto:podcast.agent@gmail.com)
+**Production:** Mises Institute (Poland)
 
 Agencki's directorial approach combines archival historical materials with contemporary documentary footage, creating a bridge between Menger's 19th-century life and the 21st-century relevance of his ideas. In a May 2025 interview with economics educator Erwin Dekker, Agencki discussed the film's narrative structure and its role in preserving and promoting Menger's intellectual legacy globally.
 

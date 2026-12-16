@@ -24,7 +24,6 @@ bitcoin_angle: >
   accessible episodes connect the origin story to privacy, cryptography and the
   political questions around digital money.
 platform: "ARTE; Amazon Prime Video; ARTE Campus"
-trailer: "https://www.youtube.com/watch?v=qkNhjVJZ4N0"
 awards:
   - "Marseille Web Fest 2022 — Best Web Documentary"
   - "Bitcoin FilmFest 2023 — first prize (most votes)"

@@ -5,7 +5,7 @@ year: 2026
 type: Documentary
 status: released
 last_modified_at: 2026-11-07
-director: "DirectorHodl"
+director: "Matt Hornick (DirectorHodl)"
 producers:
   - "Paul Keating"
 country: "Costa Rica"
@@ -20,7 +20,7 @@ synopsis: >
 bitcoin_angle: >
   Bitcoin is presented not as financial speculation but as a tool for community autonomy and trust. The film explores Bitcoin Jungle as a real-world experiment in peer-to-peer economics, organic commerce, and the integration of Bitcoin into daily life within a tight-knit jungle community. It demonstrates Bitcoin's practical adoption alongside traditional farming and spiritual values, positioning cryptocurrency as part of a larger philosophy of sovereignty and self-determination.
 platform: "YouTube (free); Indeehub.Studio (May 15, 2026)"
-trailer: "https://hummingbirdfilm.com/"
+trailer: "https://www.youtube.com/watch?v=G3sxMbRM-ZE"
 bff_screening: "TBD"
 sources:
   - label: "Hummingbird — official site"
