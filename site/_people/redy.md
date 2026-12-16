@@ -10,7 +10,28 @@ website: "https://maxisclub.carrd.co/"
 x: "https://x.com/MaxisClub"
 image: "/assets/images/social/people/redy.jpg"
 image_alt: "Bitcoin FilmFest share card for Redy: name, films (The Maxis Club Show) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/redy-1.jpg"
+    film: the-maxis-club-show
+    alt: "Scene from The Maxis Club Show: a green frog-like cartoon character in sunglasses and a red jacket"
+    source_url: "https://www.youtube.com/watch?v=Pfr4d2Nh9UE"
+    source_label: "Full episode on YouTube"
+  - path: "/assets/images/cinema/people/scenes/redy-2.jpg"
+    film: the-maxis-club-show
+    alt: "Scene from The Maxis Club Show: an animated bedroom at night with a moon in the window, a boombox and scattered banknotes"
+    source_url: "https://www.youtube.com/watch?v=JAdaCSjg6S8"
+    source_label: "Full episode on YouTube"
+  - path: "/assets/images/cinema/people/scenes/redy-3.jpg"
+    film: the-maxis-club-show
+    alt: "Scene from The Maxis Club Show: an orange octopus in a Santa hat and a green frog in an elf costume among presents"
+    source_url: "https://www.youtube.com/watch?v=JAdaCSjg6S8"
+    source_label: "Full episode on YouTube"
+  - path: "/assets/images/cinema/people/scenes/redy-4.jpg"
+    film: the-maxis-club-show
+    alt: "Scene from The Maxis Club Show: two cartoon characters tied up with rope in front of a window, banknotes on the floor"
+    source_url: "https://www.youtube.com/watch?v=m8MNZNjB0XM"
+    source_label: "Full episode on YouTube"
 bitcoin_angle: >
   Redy makes Bitcoin education funny. Her Maxis Club project began in April 2022
   as a daily Bitcoin meme, with the aim of reaching 2,100 of them, a number

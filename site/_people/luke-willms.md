@@ -14,7 +14,28 @@ photo_credit: "Photo: Luke Willms's profile picture on X (@lukewillms)"
 photo_source_url: "https://x.com/lukewillms"
 image: "/assets/images/social/people/luke-willms.jpg"
 image_alt: "Bitcoin FilmFest share card for Luke Willms: name, films (Unbankable) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/luke-willms-1.jpg"
+    film: unbankable
+    alt: "Scene from Unbankable: a crowd of men in white shirts and dark shorts dancing outdoors near thatched huts"
+    source_url: "https://www.youtube.com/watch?v=Ej-FhNIMycI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/luke-willms-2.jpg"
+    film: unbankable
+    alt: "Scene from Unbankable: aerial view of a large waterfall with mist rising over a green gorge"
+    source_url: "https://www.youtube.com/watch?v=Ej-FhNIMycI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/luke-willms-3.jpg"
+    film: unbankable
+    alt: "Scene from Unbankable: a man and a woman in a pink headscarf talking outdoors, with a child in the background"
+    source_url: "https://www.youtube.com/watch?v=Ej-FhNIMycI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/luke-willms-4.jpg"
+    film: unbankable
+    alt: "Scene from Unbankable: two men in sportswear caught mid-motion at close range"
+    source_url: "https://www.youtube.com/watch?v=Ej-FhNIMycI"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Bitcoin is one thread in Luke Willms's work, not its subject. Unbankable looks
   at savings groups, microfinance, mobile money and digital lending in Africa,

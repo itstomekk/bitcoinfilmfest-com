@@ -10,7 +10,32 @@ website: "https://www.naeemmahmood.co.uk"
 x: "https://x.com/directornaeem"
 image: "/assets/images/social/people/naeem-mahmood.jpg"
 image_alt: "Bitcoin FilmFest share card for Naeem Mahmood: name, films (Gods of Their Own Religion) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+photo: "/assets/images/cinema/people/naeem-mahmood.jpg"
+photo_alt: "Portrait of Naeem Mahmood, smiling in a flat cap and patterned blazer, beside the Gods of Their Own Religion poster."
+photo_credit: "Photo: naeemmahmood.co.uk"
+photo_source_url: "https://www.naeemmahmood.co.uk/news"
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/naeem-mahmood-1.jpg"
+    film: gods-of-their-own-religion
+    alt: "Scene from Gods of Their Own Religion: a hazy rocky coastline with a figure standing on the rocks"
+    source_url: "https://www.youtube.com/watch?v=yxI7lkkqw6U"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/naeem-mahmood-2.jpg"
+    film: gods-of-their-own-religion
+    alt: "Scene from Gods of Their Own Religion: aerial view of turquoise water and a sandy beach with two tiny figures"
+    source_url: "https://www.youtube.com/watch?v=yxI7lkkqw6U"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/naeem-mahmood-3.jpg"
+    film: gods-of-their-own-religion
+    alt: "Scene from Gods of Their Own Religion: close-up of a woman wearing a red face mask, shallow focus"
+    source_url: "https://www.youtube.com/watch?v=yxI7lkkqw6U"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/naeem-mahmood-4.jpg"
+    film: gods-of-their-own-religion
+    alt: "Scene from Gods of Their Own Religion: a woman walking down a city street past shop windows with large posters"
+    source_url: "https://www.youtube.com/watch?v=yxI7lkkqw6U"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Naeem Mahmood's film at Bitcoin FilmFest is Gods of Their Own Religion, a
   dystopian thriller about outsiders hunted by a surveillance state in

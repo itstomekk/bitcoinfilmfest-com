@@ -8,7 +8,28 @@ roles:
 x: "https://x.com/DirectorHodl"
 image: "/assets/images/social/people/matt-hornick.jpg"
 image_alt: "Bitcoin FilmFest share card for Matt Hornick: name, films (Hummingbird: The Bitcoin Jungle Story) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/matt-hornick-1.jpg"
+    film: hummingbird-bitcoin-jungle
+    alt: "Scene from Hummingbird: an illustration of a brain among orange flowers and green leaves"
+    source_url: "https://www.youtube.com/watch?v=G3sxMbRM-ZE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/matt-hornick-2.jpg"
+    film: hummingbird-bitcoin-jungle
+    alt: "Scene from Hummingbird: a hummingbird perched on a thin branch against green foliage"
+    source_url: "https://www.youtube.com/watch?v=G3sxMbRM-ZE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/matt-hornick-3.jpg"
+    film: hummingbird-bitcoin-jungle
+    alt: "Scene from Hummingbird: a bearded man with long hair and a clip-on microphone in a forest clearing"
+    source_url: "https://www.youtube.com/watch?v=G3sxMbRM-ZE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/matt-hornick-4.jpg"
+    film: hummingbird-bitcoin-jungle
+    alt: "Scene from Hummingbird: close-up of a smiling older woman with a deeply lined face"
+    source_url: "https://www.youtube.com/watch?v=G3sxMbRM-ZE"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Matt Hornick's Bitcoin film work is Hummingbird: The Bitcoin Jungle Story, a
   feature documentary on Bitcoin Jungle, the community in and around Uvita,

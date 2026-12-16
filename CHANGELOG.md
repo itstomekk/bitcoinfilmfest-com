@@ -2,6 +2,13 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
+
+- Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.
+- New "Scenes from their films" section on all 27 profiles: four stills from the person's own official trailers or films, each linked to its film page and source video.
+- New "Photos" section on 12 profiles with credited photos from Bitcoin FilmFest's own posts, the filmmakers' own sites, event or speaker pages and podcast pages.
+- Naeem Mahmood now has a portrait, from his own website.
+
 ## 2026-12-16 — Golden Rabbits page: what the awards are, winners with links
 
 - `/awards/` now explains what the Golden Rabbits are (the meaning of the name, the statuette, the four categories, jury and audience vote) before the winners, and links each winner to its film page, to the filmmaker's profile where one exists, and to the edition page (`/23/` to `/26/`).

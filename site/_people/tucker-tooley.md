@@ -8,7 +8,28 @@ roles:
 website: "https://tooleyentertainment.com"
 image: "/assets/images/social/people/tucker-tooley.jpg"
 image_alt: "Bitcoin FilmFest share card for Tucker Tooley: name, films (Finding Satoshi) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/tucker-tooley-1.jpg"
+    film: finding-satoshi
+    alt: "Scene from Finding Satoshi: a man seen from behind writing on a whiteboard covered in notes"
+    source_url: "https://www.youtube.com/watch?v=gVxAwomug08"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tucker-tooley-2.jpg"
+    film: finding-satoshi
+    alt: "Scene from Finding Satoshi: two men talking across a conference table with laptops and coffee cups"
+    source_url: "https://www.youtube.com/watch?v=gVxAwomug08"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tucker-tooley-3.jpg"
+    film: finding-satoshi
+    alt: "Scene from Finding Satoshi: adults and children on a leather couch in a colorful living room"
+    source_url: "https://www.youtube.com/watch?v=gVxAwomug08"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tucker-tooley-4.jpg"
+    film: finding-satoshi
+    alt: "Scene from Finding Satoshi: a gray-haired man in a black sweater speaking, eyes closed"
+    source_url: "https://www.youtube.com/watch?v=gVxAwomug08"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Tucker Tooley came to Bitcoin from mainstream Hollywood producing. He
   co-directed and produced Finding Satoshi with Matthew Miele, a four-year

@@ -14,7 +14,34 @@ photo_credit: "Photo: Halana Mediavilla's profile picture on X (@AlanaMediavilla
 photo_source_url: "https://x.com/AlanaMediavilla"
 image: "/assets/images/social/people/halana-mediavilla.jpg"
 image_alt: "Bitcoin FilmFest share card for Halana Mediavilla: name, films (Dirty Coin) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/halana-mediavilla-1.jpg"
+    film: dirty-coin
+    alt: "Scene from Dirty Coin: aerial view of rows of solar panels between strips of grass"
+    source_url: "https://www.youtube.com/watch?v=6zD9SBUjIEE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/halana-mediavilla-2.jpg"
+    film: dirty-coin
+    alt: "Scene from Dirty Coin: aerial view of a white vehicle driving along a dirt road, trailing dust"
+    source_url: "https://www.youtube.com/watch?v=6zD9SBUjIEE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/halana-mediavilla-3.jpg"
+    film: dirty-coin
+    alt: "Scene from Dirty Coin: close-up of large black cooling fans on mining machines"
+    source_url: "https://www.youtube.com/watch?v=6zD9SBUjIEE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/halana-mediavilla-4.jpg"
+    film: dirty-coin
+    alt: "Scene from Dirty Coin: a view down a long aisle of equipment racks inside a large hall"
+    source_url: "https://www.youtube.com/watch?v=6zD9SBUjIEE"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/halana-mediavilla-1.jpg"
+    alt: "Halana Mediavilla carrying a cinema camera on her shoulder, smiling."
+    caption: "Halana Mediavilla with a cinema camera on her shoulder"
+    credit: "Photo: FilmKik (filmkik.com)"
+    source_url: "https://filmkik.com/"
 bitcoin_angle: >
   Halana Mediavilla's Bitcoin film work is Dirty Coin, a documentary about
   Bitcoin mining as an energy and infrastructure question, filmed across four

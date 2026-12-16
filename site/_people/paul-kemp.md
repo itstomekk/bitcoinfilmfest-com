@@ -13,7 +13,39 @@ photo_credit: "Photo: Paul Kemp Productions website (taken at the Bushwick Film 
 photo_source_url: "https://www.paulkempproductions.com/"
 image: "/assets/images/social/people/paul-kemp.jpg"
 image_alt: "Bitcoin FilmFest share card for Paul Kemp: name, films (Searching for Satoshi) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/paul-kemp-1.jpg"
+    film: searching-for-satoshi
+    alt: "Scene from Searching for Satoshi: a silhouetted man at a desk in front of a large window at sunset"
+    source_url: "https://www.youtube.com/watch?v=227Kw0Ave4o"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/paul-kemp-2.jpg"
+    film: searching-for-satoshi
+    alt: "Scene from Searching for Satoshi: a sunlit interior with window blinds and a blurred figure walking through"
+    source_url: "https://www.youtube.com/watch?v=227Kw0Ave4o"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/paul-kemp-3.jpg"
+    film: searching-for-satoshi
+    alt: "Scene from Searching for Satoshi: hands typing on a laptop in a dim, window-lit room"
+    source_url: "https://www.youtube.com/watch?v=227Kw0Ave4o"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/paul-kemp-4.jpg"
+    film: searching-for-satoshi
+    alt: "Scene from Searching for Satoshi: the shadow of a head and shoulders on a textured wall, crossed by window-bar shadows"
+    source_url: "https://www.youtube.com/watch?v=227Kw0Ave4o"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/paul-kemp-1.jpg"
+    alt: "Paul Kemp in a navy T-shirt and light-blue shorts standing beside a camera gimbal rig on a cobblestone square in front of a baroque church."
+    caption: "Paul Kemp on a shoot, operating a handheld camera rig in a European old town"
+    credit: "Photo: Paul Kemp Productions (paulkempproductions.com)"
+    source_url: "https://www.paulkempproductions.com/"
+  - path: "/assets/images/cinema/people/photos/paul-kemp-2.jpg"
+    alt: "Paul Kemp in a navy blazer smiling and raising a small metal award above his head in front of a black 'YFF' logo backdrop."
+    caption: "Paul Kemp holding an award at a film-festival step-and-repeat"
+    credit: "Photo: Paul Kemp Productions (paulkempproductions.com)"
+    source_url: "https://www.paulkempproductions.com/"
 bitcoin_angle: >
   Paul Kemp's Bitcoin film work is Searching for Satoshi, a documentary built
   from a multi-year, worldwide investigation into who created Bitcoin and why
