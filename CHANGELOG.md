@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — BFF’27 checkout: no more endless "Checking checkout…"
+
+- The ticket buttons on `/27/` no longer wait for ever when the ticket server does not answer (blocked domain, VPN, ad blocker, slow connection). The checkout status request has a 10-second limit and one automatic retry; if it still fails the button says "Checkout not loading · Retry" and the ticket section explains what to try and gives hello@bitcoinfilmfest.com.
+- Ordering has a 25-second limit with the existing "Checkout is having trouble" message.
+- Anonymous GoatCounter events count checkout outcomes (`bff27-checkout/types-ok`, `types-fail-timeout`, `types-fail-network`, `order-created`, `order-fail-*`), with no personal data, so a stuck visitor shows up as a number.
+
 ## 2026-12-15 — Filmmaker profiles, batch 3
 
 - Seventeen new filmmaker profile pages under `/cinema/people/`: Tomer Kantor (Bond to Unbind), Aaron Mucke (Human B), Rémi Forte (The Satoshi Mystery), Luke Willms (Unbankable), Tomasz Agencki (Menger. Notes on the Margin), Dimitri Raft (The Gimp and the Hitman), Lauren Sieckmann (Unbanked), Naeem Mahmood (Gods of Their Own Religion), Paul Kemp (Searching for Satoshi), Matt Hornick (Hummingbird: The Bitcoin Jungle Story), Tucker Tooley (Finding Satoshi), Carlos "Pocho" Villaverde (Hotel Bitcoin), Martin Piga (Parallel Space), Jenna Reid (Network Effect), Bruno Schiebel (Bitcoin Castle), Alexander Heil (Lekker Feeling) and Redy (The Maxis Club Show).
