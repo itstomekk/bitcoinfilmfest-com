@@ -8,7 +8,28 @@ roles:
   - "Producer"
 image: "/assets/images/social/people/carlos-pocho-villaverde.jpg"
 image_alt: "Bitcoin FilmFest share card for Carlos 'Pocho' Villaverde: name, films (Hotel Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/carlos-pocho-villaverde-1.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: dancers under blue and magenta stage lights, a woman's hair swinging mid-motion"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/carlos-pocho-villaverde-2.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a woman in red seated among several men in a warmly lit room"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/carlos-pocho-villaverde-3.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a man in a light shirt speaking toward the camera with a group of people behind him"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/carlos-pocho-villaverde-4.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a woman in a denim jacket walking with two children through a hotel lobby"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Hotel Bitcoin, which Villaverde co-directed and co-wrote, is a comedy in which
   four friends find 4,000 bitcoin on a laptop and hole up in a hotel until

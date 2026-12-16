@@ -12,7 +12,28 @@ photo_credit: "Photo: Bruno Schiebel's XING profile"
 photo_source_url: "https://www.xing.com/profile/Bruno_Schiebel"
 image: "/assets/images/social/people/bruno-schiebel.jpg"
 image_alt: "Bitcoin FilmFest share card for Bruno Schiebel: name, films (Bitcoin Castle) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/bruno-schiebel-1.jpg"
+    film: bitcoin-castle
+    alt: "Scene from Bitcoin Castle: a woman in a dark coat and a man in a brown leather jacket talking in a wooded area"
+    source_url: "https://www.youtube.com/watch?v=hf97ofTlZhk"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bruno-schiebel-2.jpg"
+    film: bitcoin-castle
+    alt: "Scene from Bitcoin Castle: two men and a woman looking at a laptop on a wooden table in a decorated room"
+    source_url: "https://www.youtube.com/watch?v=hf97ofTlZhk"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bruno-schiebel-3.jpg"
+    film: bitcoin-castle
+    alt: "Scene from Bitcoin Castle: a smiling woman holding a glass of red wine on a patterned sofa"
+    source_url: "https://www.youtube.com/watch?v=hf97ofTlZhk"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bruno-schiebel-4.jpg"
+    film: bitcoin-castle
+    alt: "Scene from Bitcoin Castle: close-up of two men in conversation, one with a beard and glasses"
+    source_url: "https://www.youtube.com/watch?v=hf97ofTlZhk"
+    source_label: "Full film on YouTube"
 bitcoin_angle: >
   Bruno Schiebel's Bitcoin film is Bitcoin Castle (Schloss Bitcoin), a German
   short in which a Bitcoin prepper with 42 BTC lives in a French castle and a

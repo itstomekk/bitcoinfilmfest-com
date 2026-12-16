@@ -12,7 +12,34 @@ photo_credit: "Photo: Caroline Schreer, from Aaron Mucke's own website"
 photo_source_url: "https://aaronmucke.com/about/"
 image: "/assets/images/social/people/aaron-mucke.jpg"
 image_alt: "Bitcoin FilmFest share card for Aaron Mucke: name, films (Human B) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/aaron-mucke-1.jpg"
+    film: human-b
+    alt: "Scene from Human B: hazy aerial view of a large city in a valley beneath mountains"
+    source_url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/aaron-mucke-2.jpg"
+    film: human-b
+    alt: "Scene from Human B: a smiling woman with glasses in a black top standing outdoors in front of city buildings"
+    source_url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/aaron-mucke-3.jpg"
+    film: human-b
+    alt: "Scene from Human B: two workers on a lift platform beside a tall glass building facade"
+    source_url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/aaron-mucke-4.jpg"
+    film: human-b
+    alt: "Scene from Human B: a smiling man with glasses and a dark sweater in front of bookshelves"
+    source_url: "https://www.youtube.com/watch?v=RFSBWrAllzw"
+    source_label: "Full film on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/aaron-mucke-1.jpg"
+    alt: "Three panellists seated on the Kinoteka stage after the Human B screening at Bitcoin FilmFest 2023, with Aaron Mucke, the film's director, among them."
+    caption: "Panel after the Human B screening, Bitcoin FilmFest 2023, Warsaw"
+    credit: "Photo: Bitcoin FilmFest"
+    source_url: "https://x.com/bitcoinfilmfest/status/1639308222635950090"
 bitcoin_angle: >
   Aaron Mucke's Bitcoin work is Human B, made with Eva Mühlenbäumer: a
   German-language documentary that follows Jan, an editor and musician between

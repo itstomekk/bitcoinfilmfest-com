@@ -12,7 +12,34 @@ photo_credit: "Photo: Free Cities Podcast episode page, Rémi Forte | Bitcoin Or
 photo_source_url: "https://free-cities.org/remi-forte-bitcoin-origins-cbdcs-social-credit-scoring"
 image: "/assets/images/social/people/remi-forte.jpg"
 image_alt: "Bitcoin FilmFest share card for Rémi Forte: name, films (The Satoshi Mystery) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/remi-forte-1.jpg"
+    film: the-satoshi-mystery
+    alt: "Scene from The Satoshi Mystery: illustrated close-up of two hands typing on a keyboard beside a glowing screen"
+    source_url: "https://educ.arte.tv/serie/satoshi-mystery"
+    source_label: "ARTE Educ series page"
+  - path: "/assets/images/cinema/people/scenes/remi-forte-2.jpg"
+    film: the-satoshi-mystery
+    alt: "Scene from The Satoshi Mystery: illustration of a shadowy figure whose glasses reflect two bright screens, with red light streaks"
+    source_url: "https://educ.arte.tv/serie/satoshi-mystery"
+    source_label: "ARTE Educ series page"
+  - path: "/assets/images/cinema/people/scenes/remi-forte-3.jpg"
+    film: the-satoshi-mystery
+    alt: "Scene from The Satoshi Mystery: illustrated dim room with two glowing monitors on a desk, lit in red and violet"
+    source_url: "https://educ.arte.tv/serie/satoshi-mystery"
+    source_label: "ARTE Educ series page"
+  - path: "/assets/images/cinema/people/scenes/remi-forte-4.jpg"
+    film: the-satoshi-mystery
+    alt: "Scene from The Satoshi Mystery: close-up of computer hardware with perforated vents, cables and a glowing orange connector"
+    source_url: "https://educ.arte.tv/serie/satoshi-mystery"
+    source_label: "ARTE Educ series page"
+photos:
+  - path: "/assets/images/cinema/people/photos/remi-forte-1.jpg"
+    alt: "Rémi Forte, in round wire glasses and a navy sweater, and Geyser co-founder Mick holding a bronze bust trophy on the Bitcoin FilmFest stage."
+    caption: "Rémi Forte with Geyser co-founder Mick, holding the BFF23 Audience Choice award for The Satoshi Mystery"
+    credit: "Photo: Bitcoin FilmFest"
+    source_url: "https://x.com/bitcoinfilmfest/status/1778039926153499067"
 bitcoin_angle: >
   Rémi Forte's Bitcoin work is The Satoshi Mystery, a documentary series he
   conceived in late 2017 and directed for ARTE. It interleaves two stories, the

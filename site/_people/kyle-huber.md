@@ -15,7 +15,34 @@ photo_credit: "Photo: Adopting Bitcoin 2025 speaker page"
 photo_source_url: "https://pretalx.com/ab25/speaker/KUQL9D/"
 image: "/assets/images/social/people/kyle-huber.jpg"
 image_alt: "Bitcoin FilmFest share card for Kyle Huber: name, films (Bigger Than Bitcoin, Build on Bitcoin: The Bulgarian Journey and Finding Home) and a strip of scenes from their work"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/kyle-huber-1.jpg"
+    film: bigger-than-bitcoin
+    alt: "Scene from Bigger Than Bitcoin: a smiling man in a dark jacket in close-up, with people blurred behind him indoors"
+    source_url: "https://www.youtube.com/watch?v=8_9diRs5nBc"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/kyle-huber-2.jpg"
+    film: bigger-than-bitcoin
+    alt: "Scene from Bigger Than Bitcoin: a hand sorting plastic bottles and cans in a green mesh bag on grass"
+    source_url: "https://www.youtube.com/watch?v=8_9diRs5nBc"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/kyle-huber-3.jpg"
+    film: bigger-than-bitcoin
+    alt: "Scene from Bigger Than Bitcoin: a man in a black T-shirt and dark scarf seated in a large hall"
+    source_url: "https://www.youtube.com/watch?v=8_9diRs5nBc"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/kyle-huber-4.jpg"
+    film: bigger-than-bitcoin
+    alt: "Scene from Bigger Than Bitcoin: dancers performing on a pink-lit stage in front of a large screen"
+    source_url: "https://www.youtube.com/watch?v=8_9diRs5nBc"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/kyle-huber-1.jpg"
+    alt: "Kyle Huber in a white cap and a We Are Satoshi sweatshirt, speaking in his podcast studio."
+    caption: "Kyle Huber, host of the We Are Satoshi podcast, in his Bitcoin Asia 2026 speaker photo"
+    credit: "Photo: Bitcoin Asia speaker page"
+    source_url: "https://asia.b.tc/speakers/kyle-huber"
 bitcoin_angle: >
   Kyle Huber tells Bitcoin stories on film and in audio. His documentaries look at
   how people use Bitcoin and learn about it where it matters to daily life, from

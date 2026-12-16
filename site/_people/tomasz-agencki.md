@@ -13,7 +13,39 @@ photo_credit: "Photo: Tomasz Agencki's own website (tomaszagencki.com)"
 photo_source_url: "https://tomaszagencki.com/"
 image: "/assets/images/social/people/tomasz-agencki.jpg"
 image_alt: "Bitcoin FilmFest share card for Tomasz Agencki: name, films (Menger. Notes on the Margin) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/tomasz-agencki-1.jpg"
+    film: menger-notes-on-the-margin
+    alt: "Scene from Menger. Notes on the Margin: the sunlit arched courtyard of a historic building with a statue and a potted tree"
+    source_url: "https://www.youtube.com/watch?v=QKI52d8PSCo"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomasz-agencki-2.jpg"
+    film: menger-notes-on-the-margin
+    alt: "Scene from Menger. Notes on the Margin: aerial view of a city with a large ornate domed building and tree-lined streets"
+    source_url: "https://www.youtube.com/watch?v=9_1Y0SxqeKA"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomasz-agencki-3.jpg"
+    film: menger-notes-on-the-margin
+    alt: "Scene from Menger. Notes on the Margin: a busy outdoor market street with striped awnings and a grand building behind"
+    source_url: "https://www.youtube.com/watch?v=QKI52d8PSCo"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomasz-agencki-4.jpg"
+    film: menger-notes-on-the-margin
+    alt: "Scene from Menger. Notes on the Margin: a bearded man with round glasses and a dark suit in close-up, with arches blurred behind him"
+    source_url: "https://www.youtube.com/watch?v=9_1Y0SxqeKA"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/tomasz-agencki-1.jpg"
+    alt: "Tomasz Agencki in a dark blazer holding a glass award in front of an Anthem festival backdrop."
+    caption: "Tomasz Agencki with the Best International award at the Anthem Festival, June 2025"
+    credit: "Photo: tomaszagencki.com"
+    source_url: "https://tomaszagencki.com/works/"
+  - path: "/assets/images/cinema/people/photos/tomasz-agencki-2.jpg"
+    alt: "Tomasz Agencki in a navy blazer and light blue shirt with a FreedomFest filmmaker badge, standing in front of a black curtain."
+    caption: "Tomasz Agencki at FreedomFest 2025"
+    credit: "Photo: tomaszagencki.com"
+    source_url: "https://tomaszagencki.com/works/"
 bitcoin_angle: >
   Menger. Notes on the Margin is a biography of an economist, not a film about
   Bitcoin, and neither the film's own site nor Agencki's descriptions of it

@@ -2,6 +2,40 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
+
+- Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.
+- New "Scenes from their films" section on all 27 profiles: four stills from the person's own official trailers or films, each linked to its film page and source video.
+- New "Photos" section on 12 profiles with credited photos from Bitcoin FilmFest's own posts, the filmmakers' own sites, event or speaker pages and podcast pages.
+- Naeem Mahmood now has a portrait, from his own website.
+
+## 2026-12-16 — Golden Rabbits page: what the awards are, winners with links
+
+- `/awards/` now explains what the Golden Rabbits are (the meaning of the name, the statuette, the four categories, jury and audience vote) before the winners, and links each winner to its film page, to the filmmaker's profile where one exists, and to the edition page (`/23/` to `/26/`).
+- New at-a-glance table of all winners by edition and category (it stacks on phones), a list of winning filmmakers who have a profile with what they won, and two short stories from BFF’26 (Bruno Schiebel, Redy).
+- Winners data (`_data/golden_rabbits.yml`) now carries the filmmakers as linked people and film pages for all winners (BFF’24 Searching for Satoshi and My Trust in You Is Broken were not linked before). Spelling follows the film pages: Arthur Machado, Halana Mediavilla, Bitcoin Shooter.
+
+## 2026-12-16 — BFF’27 checkout: payment-by-hand details shown when checkout fails
+
+- When the ticket checkout does not load or an order fails on `/27/`, the “Pay by hand” box now opens by itself and the message names the Lightning address (bitcoinfilmfest@getalby.com), points to the on-chain address in the box, and asks the visitor to e-mail hello@bitcoinfilmfest.com with the time of payment and the address for the ticket. Before, the box stayed collapsed until clicked.
+
+## 2026-12-16 — BFF’27 checkout: no more endless "Checking checkout…"
+
+- The ticket buttons on `/27/` no longer wait for ever when the ticket server does not answer (blocked domain, VPN, ad blocker, slow connection). The checkout status request has a 10-second limit and one automatic retry; if it still fails the button says "Checkout not loading · Retry" and the ticket section explains what to try and gives hello@bitcoinfilmfest.com.
+- Ordering has a 25-second limit with the existing "Checkout is having trouble" message.
+- New "Pay by hand" box in the ticket section of `/27/`: a Lightning address (bitcoinfilmfest@getalby.com) and an on-chain Bitcoin address for visitors whose checkout does not load or who have a slow connection. They pay, e-mail us, and we send the ticket by hand. The checkout failure message points to it.
+- Anonymous GoatCounter events count checkout outcomes (`bff27-checkout/types-ok`, `types-fail-timeout`, `types-fail-network`, `order-created`, `order-fail-*`), with no personal data, so a stuck visitor shows up as a number.
+
+## 2026-12-15 — Film page corrections from the filmmaker research
+
+- Searching for Satoshi: IMDb link now points to the right title (tt31459884) and the runtime is 44 minutes (the CBC broadcast).
+- Menger. Notes on the Margin: removed a personal e-mail address from the page; the BFF’24 programme now spells the director Tomasz Agencki and calls the screening the English-language premiere (the Polish premiere was in December 2023).
+- The Gimp and the Hitman: BFF’26 status now reads "selection, online (VOD) after the festival", as in the BFF’26 recap.
+- Dirty Coin: the director is credited as Halana Mediavilla, her own spelling.
+- Bitcoiners: links to the former official site (now a parked domain) point to an archived copy.
+- Hummingbird: The Bitcoin Jungle Story: director credited as Matt Hornick (DirectorHodl); the trailer field now holds the official trailer.
+- The Satoshi Mystery: removed a trailer link that is now a private video.
+
 ## 2026-12-15 — Studio and community profiles (Bitcoin-aligned only)
 
 - Seven new company pages under `/cinema/companies/`: MandelDuck Studios (Christian and Mayu Moss, Planet Bitcoin), Murdawk Media (web, video and live production studio, Bitcoin++ conferences), 21C Studios (Bitcoin-only video agency), 21 Bitcoin Polska (the Polish Bitcoin-only community, TwentyOne network), My First Bitcoin (Bitcoin education nonprofit), Simple Proof (Bitcoin timestamping, Immutable Democracy and Immutable History) and What Bitcoin Did (Bitcoin podcast and documentaries, Follow the Money).
@@ -9,6 +43,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Bigger Than Bitcoin, Immutable Democracy, Immutable History and Follow the Money now link to their company page.
 - Film pages now show a production company's name instead of its internal slug in the details list.
 - Only studios whose work is Bitcoin-native were added. Large broadcasters and streamers credited on films were left out on purpose.
+
 
 ## 2026-12-15 — Filmmaker profiles, batch 3
 

@@ -14,7 +14,34 @@ photo_credit: "Photo: Baby D Productions, About Us page"
 photo_source_url: "https://www.babydproductions.com/about-us"
 image: "/assets/images/social/people/dimitri-raft.jpg"
 image_alt: "Bitcoin FilmFest share card for Dimitri Raft: name, films (The Gimp and the Hitman) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/dimitri-raft-1.jpg"
+    film: the-gimp-and-the-hitman
+    alt: "Scene from The Gimp and the Hitman: a woman in a dark dress walking along a sunny shoreline past a person on a beach chair"
+    source_url: "https://www.youtube.com/watch?v=KUBhqUEtlEI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/dimitri-raft-2.jpg"
+    film: the-gimp-and-the-hitman
+    alt: "Scene from The Gimp and the Hitman: a man in a dark shirt with his arms spread wide in a bright modern kitchen"
+    source_url: "https://www.youtube.com/watch?v=KUBhqUEtlEI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/dimitri-raft-3.jpg"
+    film: the-gimp-and-the-hitman
+    alt: "Scene from The Gimp and the Hitman: an older bald man and a young woman with braids sitting on a curb beside a red car"
+    source_url: "https://www.youtube.com/watch?v=KUBhqUEtlEI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/dimitri-raft-4.jpg"
+    film: the-gimp-and-the-hitman
+    alt: "Scene from The Gimp and the Hitman: two women with raised arms in a bright living room"
+    source_url: "https://www.youtube.com/watch?v=KUBhqUEtlEI"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/dimitri-raft-1.jpg"
+    alt: "Three men seated in a cinema in front of the Love & Hope International Film Festival screen; Dimitri Raft, in a cap and glasses with a grey beard, speaks into a microphone in the centre."
+    caption: "Q&A after the Gimp and the Hitman screening at L'HIFF Barcelona, September 2024"
+    credit: "Photo: Baby D Productions"
+    source_url: "https://www.babydproductions.com/post/enjoying-the-afterglow-of-the-film-festival-in-barcelona"
 bitcoin_angle: >
   Bitcoin is the prize in Dimitri Raft's film: a philosophy professor has put
   his whole fortune into it, and two con artists set out to take it. Baby D

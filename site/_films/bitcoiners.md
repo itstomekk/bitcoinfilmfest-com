@@ -16,7 +16,7 @@ country: "USA"
 runtime: null
 poster: "/assets/images/cinema/films/bitcoiners-poster.jpg"
 poster_credit: "Bitcoiners Movie production"
-poster_source_url: "https://bitcoinersmovie.com/"
+poster_source_url: "https://web.archive.org/web/2024/https://bitcoinersmovie.com/"
 synopsis: >
   Filmed from 2021 to 2023, this independent documentary follows a group of
   Bitcoin devotees in Texas and asks why they believe Bitcoin can change
@@ -34,15 +34,13 @@ awards:
 screenings:
   - "Bitcoin FilmFest 2024 — Official Selection (Warsaw, April 19–21, 2024)"
 official_links:
-  - label: "Bitcoiners — official site"
-    url: "https://bitcoinersmovie.com/"
-  - label: "Watch / buy the film"
-    url: "https://bitcoinersmovie.com/product/bitcoiners-movie/"
+  - label: "Bitcoiners — former official site (archived copy)"
+    url: "https://web.archive.org/web/2024/https://bitcoinersmovie.com/"
   - label: "Bitcoin FilmFest BFF'24 programme"
     url: "https://bitcoinfilmfest.com/bff2024/"
 sources:
   - label: "Bitcoiners — official film site"
-    url: "https://bitcoinersmovie.com/about/"
+    url: "https://web.archive.org/web/2024/https://bitcoinersmovie.com/about/"
   - label: "Bitcoin FilmFest BFF'24 programme"
     url: "https://bitcoinfilmfest.com/bff2024/"
   - label: "BTC Times — film review and interview participants"

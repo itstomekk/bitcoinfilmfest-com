@@ -14,7 +14,34 @@ photo_credit: "Photo: Piaf Producciones team page"
 photo_source_url: "https://www.piafp.com/equipo/"
 image: "/assets/images/social/people/javier-borrayo.jpg"
 image_alt: "Bitcoin FilmFest share card for Javier Borrayo: name, films (Immutable Democracy and Immutable History) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/javier-borrayo-1.jpg"
+    film: immutable-democracy
+    alt: "Scene from Immutable Democracy: men seated on a ledge in a glass-roofed indoor hall, looking at papers"
+    source_url: "https://www.youtube.com/watch?v=PFKfnQXqmIE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/javier-borrayo-2.jpg"
+    film: immutable-democracy
+    alt: "Scene from Immutable Democracy: people in face masks working at laptops in a green-walled room"
+    source_url: "https://www.youtube.com/watch?v=PFKfnQXqmIE"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/javier-borrayo-3.jpg"
+    film: immutable-history
+    alt: "Scene from Immutable History: costumed soldiers in tricorn hats beside a cannon with smoke rising"
+    source_url: "https://www.youtube.com/watch?v=Sc4q7YBw8_s"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/javier-borrayo-4.jpg"
+    film: immutable-history
+    alt: "Scene from Immutable History: two costumed soldiers handling a flag on a wooden porch"
+    source_url: "https://www.youtube.com/watch?v=Sc4q7YBw8_s"
+    source_label: "Full film on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/javier-borrayo-1.jpg"
+    alt: "Javier Borrayo gesturing with a phone in hand on a dark film set lit by a blue light."
+    caption: "Javier Borrayo directing during the shoot of Los imaginarios"
+    credit: "Photo: Piaf Producciones, via Telégrafo"
+    source_url: "https://telegrafo.gt/javier-borrayo-es-muy-de-guatemala-que-cuando-producis-te-imaginas-un-monton-pero-es-un-arte-recortar-acorde-a-tus-recursos/"
 bitcoin_angle: >
   Javier Borrayo has made several Bitcoin documentaries through his company,
   Piaf Producciones. For Simple Proof he directed Immutable Democracy, on how

@@ -12,7 +12,28 @@ photo_credit: "Photo: Isla Audiovisual team page"
 photo_source_url: "https://www.islaaudiovisual.es/quienes-somos"
 image: "/assets/images/social/people/manuel-sanabria.jpg"
 image_alt: "Bitcoin FilmFest share card for Manuel Sanabria: name, films (Hotel Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/manuel-sanabria-1.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: three men in a warmly lit hotel room beside a bar, one raising his arms"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/manuel-sanabria-2.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a man laughing in a crowded club under string lights"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/manuel-sanabria-3.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a group of people sharing wine at a candlelit restaurant table"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/manuel-sanabria-4.jpg"
+    film: hotel-bitcoin
+    alt: "Scene from Hotel Bitcoin: a man in a tan blazer standing in a hallway, looking to the side"
+    source_url: "https://www.youtube.com/watch?v=mgtjYmiTdxo"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Hotel Bitcoin, which Sanabria co-directed and co-wrote, is a comedy in which
   four friends find 4,000 bitcoin on a laptop and hole up in a hotel until

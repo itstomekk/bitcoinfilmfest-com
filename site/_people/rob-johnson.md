@@ -13,7 +13,34 @@ photo_credit: "Photo: Once Bitten podcast #482 (video still)"
 photo_source_url: "https://www.youtube.com/watch?v=JXsV_y8HzeM"
 image: "/assets/images/social/people/rob-johnson.jpg"
 image_alt: "Bitcoin FilmFest share card for Rob Johnson: name, films (Bitcoiners) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/rob-johnson-1.jpg"
+    film: bitcoiners
+    alt: "Scene from Bitcoiners: an older man in a cowboy hat and sunglasses standing in a dry grass field"
+    source_url: "https://www.youtube.com/watch?v=OLi0gLiRoQw"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/rob-johnson-2.jpg"
+    film: bitcoiners
+    alt: "Scene from Bitcoiners: a man in a blue suit speaking at a clear podium in front of a painted palm-tree mural"
+    source_url: "https://www.youtube.com/watch?v=OLi0gLiRoQw"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/rob-johnson-3.jpg"
+    film: bitcoiners
+    alt: "Scene from Bitcoiners: two women in sunglasses sitting outdoors by the water"
+    source_url: "https://www.youtube.com/watch?v=OLi0gLiRoQw"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/rob-johnson-4.jpg"
+    film: bitcoiners
+    alt: "Scene from Bitcoiners: a young man in a red plaid jacket with a hand on a tree trunk in a park"
+    source_url: "https://www.youtube.com/watch?v=OLi0gLiRoQw"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/rob-johnson-1.jpg"
+    alt: "Rob Johnson in a black T-shirt, mid-sentence, in a video call for the Once Bitten podcast."
+    caption: "Rob Johnson talking about making Bitcoiners on the Once Bitten podcast (episode 482, August 2024)"
+    credit: "Video still: Once Bitten podcast (YouTube)"
+    source_url: "https://www.youtube.com/watch?v=JXsV_y8HzeM"
 bitcoin_angle: >
   Rob Johnson's Bitcoin work is Bitcoiners, an independent documentary filmed
   from 2021 to 2023 that follows a group of Bitcoin devotees in Texas and
