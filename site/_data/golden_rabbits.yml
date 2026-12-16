@@ -1,22 +1,27 @@
+# Golden Rabbits archive. Rendered by awards.md (the /awards/ page).
+# people: slug points at a profile in _people/ (linked); no slug = no profile page yet (plain text).
+# film_url is set only for films that have a page under /cinema/films/.
 - label: "BFF’23"
   year: 2023
+  edition_url: "/23/"
   summary: "The first Warsaw edition used community-vote language in its contemporaneous public coverage. The organiser’s mapping is shown here, with that context preserved."
   awards:
     - category: "Best Movie"
       film: "The Satoshi Mystery"
       alias: "Le Mystère Satoshi"
-      director: "Rémi Forte"
       film_url: "/cinema/films/the-satoshi-mystery/"
+      people:
+        - { name: "Rémi Forte", slug: "remi-forte" }
     - category: "Best Short"
-      film: "Not awarded — category not used"
-      director: null
+      film: "Not awarded: category not used"
     - category: "Best Story"
-      film: "Not awarded — category not used"
-      director: null
+      film: "Not awarded: category not used"
     - category: "Audience Choice"
       film: "Human B"
-      director: "Aaron Mucke and Eva Mühlenbäumer"
       film_url: "/cinema/films/human-b/"
+      people:
+        - { name: "Aaron Mucke", slug: "aaron-mucke" }
+        - { name: "Eva Mühlenbäumer" }
   sources:
     - label: "Bitcoin.fr recap"
       url: "https://bitcoin.fr/le-mystere-satoshi-au-bitcoin-filmfest/"
@@ -25,46 +30,60 @@
 
 - label: "BFF’24"
   year: 2024
+  edition_url: "/24/"
   summary: "The second edition joined the European Halving Party in Warsaw. Four Golden Rabbits categories are recorded in the official BFF newsletter."
   awards:
     - category: "Best Movie"
       film: "Dirty Coin"
-      director: "Alana Mediavilla Díaz"
       film_url: "/cinema/films/dirty-coin/"
+      people:
+        - { name: "Halana Mediavilla", slug: "halana-mediavilla" }
     - category: "Best Short"
-      film: "HODL"
-      director: "The Garcia Brothers — Drew Garcia and Nate Garcia"
+      film: "HodL"
       film_url: "/cinema/films/hodl/"
+      people:
+        - { name: "Drew Garcia", slug: "drew-garcia" }
+        - { name: "Nate Garcia" }
     - category: "Best Story"
       film: "Searching for Satoshi"
-      director: "Paul Kemp"
+      film_url: "/cinema/films/searching-for-satoshi/"
+      people:
+        - { name: "Paul Kemp", slug: "paul-kemp" }
     - category: "Audience Choice"
       film: "My Trust in You Is Broken"
-      director: "Parker Worthington"
+      film_url: "/cinema/films/my-trust-in-you-is-broken/"
+      people:
+        - { name: "Parker Worthington", slug: "parker-worthington" }
   sources:
     - label: "Bitcoin FilmFest May 2024 newsletter"
       url: "https://bitcoinfilmfest.com/may-2024-newsletter"
 
 - label: "BFF’25"
   year: 2025
+  edition_url: "/25/"
   summary: "The third edition brought the awards into a four-day programme of screenings, workshops, pitches, art and community stages in Warsaw."
   awards:
     - category: "Best Movie"
       film: "No More Inflation"
-      director: "Bitcoin Shooter"
       film_url: "/cinema/films/no-more-inflation/"
+      people:
+        - { name: "Bitcoin Shooter", slug: "bitcoin-shooter" }
     - category: "Best Short"
       film: "Satoshi, the Creation of Bitcoin"
-      director: "Artur Machado"
       film_url: "/cinema/films/satoshi-the-creation-of-bitcoin/"
+      people:
+        - { name: "Arthur Machado" }
     - category: "Best Story"
       film: "Hotel Bitcoin"
-      director: "Manuel Sanabria and Carlos “Pocho” Villaverde"
       film_url: "/cinema/films/hotel-bitcoin/"
+      people:
+        - { name: "Manuel Sanabria", slug: "manuel-sanabria" }
+        - { name: "Carlos “Pocho” Villaverde", slug: "carlos-pocho-villaverde" }
     - category: "Audience Choice"
       film: "Revolución Bitcoin"
-      director: "Juan Pablo Mejía"
       film_url: "/cinema/films/revolucion-bitcoin/"
+      people:
+        - { name: "Juan Pablo Mejía", slug: "juan-pablo-mejia" }
   sources:
     - label: "Bitcoin News BFF’25 recap"
       url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
@@ -73,20 +92,28 @@
 
 - label: "BFF’26"
   year: 2026
+  edition_url: "/26/"
   summary: "The post-festival record confirms two awards for Bitcoin Castle, one for MaxisClub, and no Best Story award in this edition."
   awards:
     - category: "Best Movie"
-      film: "Bitcoin Castle / Bitcoin Schloss"
-      director: "Bruno Schiebel"
+      film: "Bitcoin Castle"
+      alias: "Bitcoin Schloss"
+      film_url: "/cinema/films/bitcoin-castle/"
+      people:
+        - { name: "Bruno Schiebel", slug: "bruno-schiebel" }
     - category: "Best Short"
-      film: "MaxisClub — episode 3, “Fiat-Backed Things”"
-      director: "Redy"
+      film: "MaxisClub, episode 3, “Fiat-Backed Things”"
+      film_url: "/cinema/films/the-maxis-club-show/"
+      people:
+        - { name: "Redy", slug: "redy" }
     - category: "Best Story"
       film: "Not awarded"
-      director: null
     - category: "Audience Choice"
-      film: "Bitcoin Castle / Bitcoin Schloss"
-      director: "Bruno Schiebel"
+      film: "Bitcoin Castle"
+      alias: "Bitcoin Schloss"
+      film_url: "/cinema/films/bitcoin-castle/"
+      people:
+        - { name: "Bruno Schiebel", slug: "bruno-schiebel" }
   sources:
     - label: "BFF’26 Bitcoin Castle award announcement"
       url: "https://bitcoinfilmfest.com/26/press/bff26-bitcoin-castle.html"

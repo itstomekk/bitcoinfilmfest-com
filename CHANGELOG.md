@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — Golden Rabbits page: what the awards are, winners with links
+
+- `/awards/` now explains what the Golden Rabbits are (the meaning of the name, the statuette, the four categories, jury and audience vote) before the winners, and links each winner to its film page, to the filmmaker's profile where one exists, and to the edition page (`/23/` to `/26/`).
+- New at-a-glance table of all winners by edition and category (it stacks on phones), a list of winning filmmakers who have a profile with what they won, and two short stories from BFF’26 (Bruno Schiebel, Redy).
+- Winners data (`_data/golden_rabbits.yml`) now carries the filmmakers as linked people and film pages for all winners (BFF’24 Searching for Satoshi and My Trust in You Is Broken were not linked before). Spelling follows the film pages: Arthur Machado, Halana Mediavilla, Bitcoin Shooter.
+
 ## 2026-12-16 — BFF’27 checkout: payment-by-hand details shown when checkout fails
 
 - When the ticket checkout does not load or an order fails on `/27/`, the “Pay by hand” box now opens by itself and the message names the Lightning address (bitcoinfilmfest@getalby.com), points to the on-chain address in the box, and asks the visitor to e-mail hello@bitcoinfilmfest.com with the time of payment and the address for the ticket. Before, the box stayed collapsed until clicked.
