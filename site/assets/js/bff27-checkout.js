@@ -75,26 +75,75 @@
     } catch (e) {}
   }
 
-  function setButtons(label, enabled) {
+  function setButtons(label, enabled, hint) {
     var saleStatus = document.getElementById('bff27-sale-status');
-    if (saleStatus) saleStatus.textContent = enabled ? 'Tickets available · ' + sats(type.priceSats) : label + '. For help, write to hello@bitcoinfilmfest.com.';
+    if (saleStatus) saleStatus.textContent = enabled ? 'Tickets available · ' + sats(type.priceSats) : (hint || label + '. For help, write to hello@bitcoinfilmfest.com.');
     buttons.forEach(function (b) {
       // A button may keep its own label when selling (data-label), e.g. the stub,
       // which already shows the price above it.
       b.textContent = enabled && b.dataset.label ? b.dataset.label : label;
-      b.disabled = !enabled;
+      b.disabled = !(enabled || hint === RETRY_HINT);
       b.classList.toggle('bff27-btn--soon', !enabled);
     });
   }
 
-  fetch(api + '/api/types').then(function (r) { if (!r.ok) throw new Error('unavailable'); return r.json(); }).then(function (data) {
-    type = (data.types || [])[0] || null;
-    if (!type) { setButtons('Checkout unavailable', false); return; }
-    if (!type.onSale) { setButtons(type.remaining === 0 ? 'Sold out' : 'Sales closed', false); return; }
-    type.lightningAddress = data.lightningAddress;
-    type.zaps = data.zaps;
-    setButtons('Buy · ' + sats(type.priceSats), true);
-  }).catch(function () { setButtons('Checkout unavailable', false); });
+  // Anonymous outcome counters in GoatCounter (events, no personal data), so a visitor
+  // who is stuck on "Checking checkout…" shows up as a number instead of staying invisible.
+  function track(name) {
+    var tries = 0;
+    (function send() {
+      try {
+        if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'bff27-checkout/' + name, title: 'BFF27 checkout ' + name, event: true });
+        else if (tries++ < 10) setTimeout(send, 500);
+      } catch (e) {}
+    })();
+  }
+
+  // fetch() with a hard time limit. A request that never answers (blocked or filtered
+  // domain, bad connection) used to leave the page on "Checking checkout…" forever.
+  function fetchLimited(url, options, ms) {
+    return new Promise(function (resolve, reject) {
+      var done = false, ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+      var timer = setTimeout(function () {
+        if (done) return;
+        done = true;
+        if (ctrl) ctrl.abort();
+        reject(new Error('timeout'));
+      }, ms);
+      var opts = options ? Object.assign({}, options) : {};
+      if (ctrl) opts.signal = ctrl.signal;
+      fetch(url, opts).then(function (r) { if (done) return; done = true; clearTimeout(timer); resolve(r); },
+        function (e) { if (done) return; done = true; clearTimeout(timer); reject(e); });
+    });
+  }
+
+  var RETRY_HINT = 'Checkout did not load. Tap the button to try again, or reload the page. If it keeps failing, try another browser or network (a VPN, ad blocker or filtering DNS can block it). You can also pay by hand with the Lightning address or on-chain address in the "Pay by hand" box below, or write to hello@bitcoinfilmfest.com.';
+  var loading = false;
+  function loadType(attempt) {
+    if (loading) return;
+    loading = true;
+    fetchLimited(api + '/api/types', null, 10000).then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); }).then(function (data) {
+      loading = false;
+      type = (data.types || [])[0] || null;
+      if (!type) { track('types-empty'); setButtons('Checkout unavailable', false); return; }
+      if (!type.onSale) { setButtons(type.remaining === 0 ? 'Sold out' : 'Sales closed', false); return; }
+      type.lightningAddress = data.lightningAddress;
+      type.zaps = data.zaps;
+      track('types-ok');
+      setButtons('Buy · ' + sats(type.priceSats), true);
+    }).catch(function (e) {
+      loading = false;
+      if (attempt < 2) { loadType(attempt + 1); return; }
+      track('types-fail-' + (e && e.message === 'timeout' ? 'timeout' : e && e.message === 'http' ? 'http' : 'network'));
+      setButtons('Checkout not loading · Retry', false, RETRY_HINT);
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!type && !loading) { setButtons('Checking checkout…', false); loadType(1); }
+    });
+  });
+  loadType(1);
 
   function body() { return dialog.querySelector('.bff27-checkout-body'); }
   function show(nodes) {
@@ -197,14 +246,15 @@
       if (last.code) payload.code = last.code;
       submit.disabled = true;
       submit.textContent = 'Creating invoice…';
-      fetch(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })
+      fetchLimited(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) }, 25000)
         .then(function (r) { if (r.status >= 500) throw new Error('unavailable'); return r.json(); })
         .then(function (order) {
-          if (!order.ok) { showForm(order.error || 'Something went wrong. Try again.'); return; }
+          if (!order.ok) { track('order-rejected'); showForm(order.error || 'Something went wrong. Try again.'); return; }
+          track('order-created');
           if (last.code && Number(order.amountSats) !== Number(unit) * Number(qty.value)) { showForm('The code price could not be confirmed. Do not pay; contact hello@bitcoinfilmfest.com.'); return; }
           showInvoice(order);
         })
-        .catch(function () { showForm('Checkout is having trouble. Try again shortly or write to hello@bitcoinfilmfest.com.'); });
+        .catch(function (e) { track('order-fail-' + (e && e.message === 'timeout' ? 'timeout' : 'error')); showForm('Checkout is having trouble. Try again shortly or write to hello@bitcoinfilmfest.com.'); });
     });
     show([form]);
     if (dialog.open) contact.focus();
