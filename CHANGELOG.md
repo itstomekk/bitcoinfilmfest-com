@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — Filmmaker profiles, batch 4
+
+- Eleven new filmmaker profile pages under `/cinema/people/`: Antonio Toni Andrić and Bratislav Braca Vasilić (BitChamler), Cullen Hoback (Money Electric: The Bitcoin Mystery), Emil T. Jonsson (The Man Who Wouldn't Cry), Graham Rittener (Dare to Dream: A Story From El Salvador), Aubrey Strobel (Lekker Feeling), Pedro (Anatomy of Bitcoin), and Uncle Chris, Robert Allen (Satoshi Sound), Z. W. Amundson and Jake Witzky (Bitcoin and Friends).
+- Six profiles have a credited portrait from a public page (own site or company, festival or conference page). The other five have none, because no clear public photo was found or the person works under a pseudonym.
+- Each new profile has a "Scenes from their films" section and its own share card.
+
 ## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
 
 - Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.
