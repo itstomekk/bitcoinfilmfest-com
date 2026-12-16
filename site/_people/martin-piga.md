@@ -13,7 +13,34 @@ photo_credit: "Photo: Martin Piga's profile on DOKweb (Institute of Documentary 
 photo_source_url: "https://dokweb.net/database/persons/biography/b79678c3-c9fa-4a31-ad9e-d8ba4782b136/martin-piga"
 image: "/assets/images/social/people/martin-piga.jpg"
 image_alt: "Bitcoin FilmFest share card for Martin Piga: name, films (Parallel Space) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/martin-piga-1.jpg"
+    film: parallel-space
+    alt: "Scene from Parallel Space: a dark van driving along a dirt road past trees and a small building"
+    source_url: "https://vimeo.com/1188247965"
+    source_label: "Teaser on Vimeo"
+  - path: "/assets/images/cinema/people/scenes/martin-piga-2.jpg"
+    film: parallel-space
+    alt: "Scene from Parallel Space: rows of apartment blocks in warm, late-day light"
+    source_url: "https://vimeo.com/1188247965"
+    source_label: "Teaser on Vimeo"
+  - path: "/assets/images/cinema/people/scenes/martin-piga-3.jpg"
+    film: parallel-space
+    alt: "Scene from Parallel Space: a view through a car windshield with a cap reading PRIVACY on the dashboard"
+    source_url: "https://vimeo.com/1188247965"
+    source_label: "Teaser on Vimeo"
+  - path: "/assets/images/cinema/people/scenes/martin-piga-4.jpg"
+    film: parallel-space
+    alt: "Scene from Parallel Space: an older man in a flat cap and yellow T-shirt speaking into a microphone outdoors"
+    source_url: "https://vimeo.com/1188247965"
+    source_label: "Teaser on Vimeo"
+photos:
+  - path: "/assets/images/cinema/people/photos/martin-piga-1.jpg"
+    alt: "Young man with a mustache in a white T-shirt and black backpack on a narrow street in front of a trattoria."
+    caption: "Martin Piga, announced presenter of Parallel Space at PechaKucha Night Bratislava"
+    credit: "Photo: PechaKucha Night Bratislava (pechakucha.sk)"
+    source_url: "https://pechakucha.sk/spikri/parallel-space/"
 bitcoin_angle: >
   Martin Piga's Bitcoin film project is Parallel Space, a feature documentary
   that is still in development and has no release date. It follows voluntarists,

@@ -12,7 +12,28 @@ photo_credit: "Photo: Bitcoin Atlantis 2024 speaker page"
 photo_source_url: "https://bitcoinatlantis.com/en/speakers"
 image: "/assets/images/social/people/parker-worthington.jpg"
 image_alt: "Bitcoin FilmFest share card for Parker Worthington: name, films (My Trust in You Is Broken and Finding Home) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/parker-worthington-1.jpg"
+    film: my-trust-in-you-is-broken
+    alt: "Scene from My Trust in You Is Broken: a crowded city crossing at night beneath large illuminated billboards"
+    source_url: "https://www.youtube.com/watch?v=8ywHizrZfAo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/parker-worthington-2.jpg"
+    film: my-trust-in-you-is-broken
+    alt: "Scene from My Trust in You Is Broken: stacks of yellow-and-black packages wrapped in plastic"
+    source_url: "https://www.youtube.com/watch?v=8ywHizrZfAo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/parker-worthington-3.jpg"
+    film: my-trust-in-you-is-broken
+    alt: "Scene from My Trust in You Is Broken: three men talking outdoors at night near folding chairs"
+    source_url: "https://www.youtube.com/watch?v=8ywHizrZfAo"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/parker-worthington-4.jpg"
+    film: my-trust-in-you-is-broken
+    alt: "Scene from My Trust in You Is Broken: a man in a dark suit speaking on a dimly lit stage"
+    source_url: "https://www.youtube.com/watch?v=8ywHizrZfAo"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Parker Worthington's Bitcoin film is My Trust in You Is Broken, a 42-minute
   documentary on how Nicolas Dorier built BTCPay Server in reaction to BitPay's

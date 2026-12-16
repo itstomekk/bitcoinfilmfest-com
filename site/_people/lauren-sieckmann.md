@@ -13,7 +13,28 @@ photo_credit: "Photo: Unbanked film website, filmmakers page"
 photo_source_url: "https://www.unbankedmovie.com/trailer"
 image: "/assets/images/social/people/lauren-sieckmann.jpg"
 image_alt: "Bitcoin FilmFest share card for Lauren Sieckmann: name, films (Unbanked) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/lauren-sieckmann-1.jpg"
+    film: unbanked
+    alt: "Scene from Unbanked: people on a lakeside pier, including a shirtless man in orange shorts"
+    source_url: "https://www.youtube.com/watch?v=LaPYNycHfcs"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/lauren-sieckmann-2.jpg"
+    film: unbanked
+    alt: "Scene from Unbanked: close-up of a man in a dark T-shirt looking off to the side"
+    source_url: "https://www.youtube.com/watch?v=LaPYNycHfcs"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/lauren-sieckmann-3.jpg"
+    film: unbanked
+    alt: "Scene from Unbanked: a crowded street market where people carry large basins on their heads"
+    source_url: "https://www.youtube.com/watch?v=LaPYNycHfcs"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/lauren-sieckmann-4.jpg"
+    film: unbanked
+    alt: "Scene from Unbanked: an outdoor street basketball game with spectators"
+    source_url: "https://www.youtube.com/watch?v=LaPYNycHfcs"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Lauren Sieckmann's Bitcoin film work is Unbanked, a documentary she created
   and co-directed with David Kuhn about how Bitcoin is used by ordinary people

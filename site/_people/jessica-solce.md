@@ -13,7 +13,28 @@ photo_credit: "Photo: Hackers Congress Paralelní Polis 2023 speaker page"
 photo_source_url: "https://resistance.hcpp.cz/"
 image: "/assets/images/social/people/jessica-solce.jpg"
 image_alt: "Bitcoin FilmFest share card for Jessica Solce: name, films (Death Athletic and Forging a Country) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/jessica-solce-1.jpg"
+    film: forging-a-country
+    alt: "Scene from Forging a Country: a man and a woman smiling on a stone balcony, with chandeliers glowing behind them"
+    source_url: "https://www.youtube.com/watch?v=7M9TO7UjcKI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jessica-solce-2.jpg"
+    film: death-athletic
+    alt: "Scene from Death Athletic: dark vehicles driving toward the camera on a wet road in rain and mist"
+    source_url: "https://www.youtube.com/watch?v=3AXuNaT6-Jk"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jessica-solce-3.jpg"
+    film: forging-a-country
+    alt: "Scene from Forging a Country: two people walking down a red carpet in an ornate hall while a camera operator films"
+    source_url: "https://www.youtube.com/watch?v=7M9TO7UjcKI"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jessica-solce-4.jpg"
+    film: death-athletic
+    alt: "Scene from Death Athletic: a woman in a white veil and period-style dress, eyes closed, against a dark background"
+    source_url: "https://www.youtube.com/watch?v=3AXuNaT6-Jk"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Solce's Bitcoin connection runs through how her films were made and sold.
   CoinDesk reported in 2023 that Samourai Wallet, the Bitcoin privacy wallet,

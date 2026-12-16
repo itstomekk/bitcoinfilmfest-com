@@ -15,7 +15,39 @@ photo_credit: "Photo: Ice Cream Entertainment (Drew Garcia's studio site)"
 photo_source_url: "https://www.icecreamentertainment.net/"
 image: "/assets/images/social/people/drew-garcia.jpg"
 image_alt: "Bitcoin FilmFest share card for Drew Garcia: name, films (HodL) and a strip of scenes from their work"
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/drew-garcia-1.jpg"
+    film: hodl
+    alt: "Scene from HodL: a person in an animal-head mask and orange backpack walking past a small house at dusk"
+    source_url: "https://www.youtube.com/watch?v=dktBrlikweo"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/drew-garcia-2.jpg"
+    film: hodl
+    alt: "Scene from HodL: a man working at a laptop in a dim room with blue string lights"
+    source_url: "https://www.youtube.com/watch?v=dktBrlikweo"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/drew-garcia-3.jpg"
+    film: hodl
+    alt: "Scene from HodL: close-up of a man's serious face in warm, dim light"
+    source_url: "https://www.youtube.com/watch?v=dktBrlikweo"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/drew-garcia-4.jpg"
+    film: hodl
+    alt: "Scene from HodL: close-up of a man drinking from a red can"
+    source_url: "https://www.youtube.com/watch?v=dktBrlikweo"
+    source_label: "Full film on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/drew-garcia-1.jpg"
+    alt: "Drew Garcia, bearded, in a beanie and glasses, holding a video camera with a furry shotgun microphone on a rocky hillside."
+    caption: "Drew Garcia on location with his camera and shotgun microphone"
+    credit: "Photo: Drew Garcia, Kayla Garcia or Mark Saari (VoyageLA image credits)"
+    source_url: "https://voyagela.com/interview/conversations-with-drew-garcia/"
+  - path: "/assets/images/cinema/people/photos/drew-garcia-2.jpg"
+    alt: "Drew Garcia, smiling, kneeling beside a camera on a tripod with a boom microphone."
+    caption: "Drew Garcia setting up a camera on a tripod on location"
+    credit: "Photo: Drew Garcia, Kayla Garcia or Mark Saari (VoyageLA image credits)"
+    source_url: "https://voyagela.com/interview/conversations-with-drew-garcia/"
 bitcoin_angle: >
   Drew Garcia's Bitcoin film is HodL, a three-minute comedy about a young man
   who inherits bitcoin and starts spending it as if it were cash. He and his

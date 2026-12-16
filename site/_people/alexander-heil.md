@@ -13,7 +13,28 @@ photo_credit: "Photo: Analogg Studios about page"
 photo_source_url: "https://analoggstudios.com/about"
 image: "/assets/images/social/people/alexander-heil.jpg"
 image_alt: "Bitcoin FilmFest share card for Alexander Heil: name, films (Lekker Feeling: A Bitcoin Ekasi Story) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/alexander-heil-1.jpg"
+    film: lekker-feeling
+    alt: "Scene from Lekker Feeling: a surfer in a wetsuit carrying a board along a rocky coast"
+    source_url: "https://www.youtube.com/watch?v=P8vlzaDSNY0"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/alexander-heil-2.jpg"
+    film: lekker-feeling
+    alt: "Scene from Lekker Feeling: close-up of a woman with wet hair on a beach, with people in wetsuits blurred behind her"
+    source_url: "https://www.youtube.com/watch?v=P8vlzaDSNY0"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/alexander-heil-3.jpg"
+    film: lekker-feeling
+    alt: "Scene from Lekker Feeling: a young man in a black wetsuit on a beach with people in the background"
+    source_url: "https://www.youtube.com/watch?v=P8vlzaDSNY0"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/alexander-heil-4.jpg"
+    film: lekker-feeling
+    alt: "Scene from Lekker Feeling: wide view of a surfer riding a wave on teal water under a hazy sky"
+    source_url: "https://www.youtube.com/watch?v=P8vlzaDSNY0"
+    source_label: "Full film on YouTube"
 bitcoin_angle: >
   Alexander Heil's Bitcoin film work is Lekker Feeling: A Bitcoin Ekasi Story, a
   short documentary he directed, shot and edited in Mossel Bay, South Africa. It

@@ -9,7 +9,28 @@ website: "https://nomoreinflation.com/"
 x: "https://x.com/BitcoinShooter"
 image: "/assets/images/social/people/bitcoin-shooter.jpg"
 image_alt: "Bitcoin FilmFest share card for Bitcoin Shooter: name, films (No More Inflation and Comeback Country) and a strip of scenes from their work"
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/bitcoin-shooter-1.jpg"
+    film: no-more-inflation
+    alt: "Scene from No More Inflation: aerial view of a city in a valley under a hazy sky"
+    source_url: "https://www.youtube.com/watch?v=9RHbzH5SrWQ"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bitcoin-shooter-2.jpg"
+    film: comeback-country
+    alt: "Scene from Comeback Country: a coastal village beside a beach with waves breaking on the shore"
+    source_url: "https://www.youtube.com/watch?v=_ZCr7I3nrlY"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bitcoin-shooter-3.jpg"
+    film: comeback-country
+    alt: "Scene from Comeback Country: close-up of a young man's face beside a weathered reddish wall"
+    source_url: "https://www.youtube.com/watch?v=_ZCr7I3nrlY"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/bitcoin-shooter-4.jpg"
+    film: no-more-inflation
+    alt: "Scene from No More Inflation: gloved hands handling a polished metal cylinder"
+    source_url: "https://www.youtube.com/watch?v=9RHbzH5SrWQ"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Bitcoin Shooter makes his films largely on his own. The site for No More
   Inflation says: "I am a one man crew. I spent two years planning, filming and

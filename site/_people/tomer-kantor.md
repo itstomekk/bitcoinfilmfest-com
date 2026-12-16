@@ -13,7 +13,34 @@ photo_credit: "Photo: Tomer Kantor's profile picture on X (@TomerKantor)"
 photo_source_url: "https://x.com/TomerKantor"
 image: "/assets/images/social/people/tomer-kantor.jpg"
 image_alt: "Bitcoin FilmFest share card for Tomer Kantor: name, films (Bond to Unbind) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/tomer-kantor-1.jpg"
+    film: bond-to-unbind
+    alt: "Scene from Bond to Unbind: aerial view of a power plant with steam plumes among green forest and transmission towers"
+    source_url: "https://www.youtube.com/watch?v=Jx-QWOHuug0"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomer-kantor-2.jpg"
+    film: bond-to-unbind
+    alt: "Scene from Bond to Unbind: overhead view of a large circular elevated roundabout with cars"
+    source_url: "https://www.youtube.com/watch?v=EevmI3oQhfc"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomer-kantor-3.jpg"
+    film: bond-to-unbind
+    alt: "Scene from Bond to Unbind: a woman speaking outdoors beside pink flowers and a thatched roof"
+    source_url: "https://www.youtube.com/watch?v=Jx-QWOHuug0"
+    source_label: "Full film on YouTube"
+  - path: "/assets/images/cinema/people/scenes/tomer-kantor-4.jpg"
+    film: bond-to-unbind
+    alt: "Scene from Bond to Unbind: aerial view of a coastal town on a bay with boats and mountains behind"
+    source_url: "https://www.youtube.com/watch?v=EevmI3oQhfc"
+    source_label: "Official trailer on YouTube"
+photos:
+  - path: "/assets/images/cinema/people/photos/tomer-kantor-1.jpg"
+    alt: "Studio-style portrait of Tomer Kantor, a man with short dark wavy hair and light stubble in a dark zip-up hoodie against a grey wall with white lamp shades."
+    caption: "Tomer Kantor, guest of the Free Cities Podcast (episode 68, March 2024)"
+    credit: "Photo: Free Cities Podcast"
+    source_url: "https://www.freecities.fm/episodes/tomer-kantor-el-salvador-bitcoin-the-imf"
 bitcoin_angle: >
   Tomer Kantor has been documenting Bitcoin since the early 2010s. Cointelegraph
   reported in 2015 that he had spent three years filming the subject under his

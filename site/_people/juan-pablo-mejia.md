@@ -13,7 +13,28 @@ photo_credit: "Photo: Alfa Bitcoin / Alfa Markets mentoring page"
 photo_source_url: "https://alfamarkets.io/mentoria-juan-pablo-mejia"
 image: "/assets/images/social/people/juan-pablo-mejia.jpg"
 image_alt: "Bitcoin FilmFest share card for Juan Pablo Mejía: name, films (Revolución Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/juan-pablo-mejia-1.jpg"
+    film: revolucion-bitcoin
+    alt: "Scene from Revolución Bitcoin: a busy city street lined with ornate buildings, cars and pedestrians"
+    source_url: "https://www.youtube.com/watch?v=kg-zrDxRoH8"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/juan-pablo-mejia-2.jpg"
+    film: revolucion-bitcoin
+    alt: "Scene from Revolución Bitcoin: hands counting stacks of banknotes"
+    source_url: "https://www.youtube.com/watch?v=kg-zrDxRoH8"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/juan-pablo-mejia-3.jpg"
+    film: revolucion-bitcoin
+    alt: "Scene from Revolución Bitcoin: an outdoor public event with crowds, white tents and a large sculpture"
+    source_url: "https://www.youtube.com/watch?v=kg-zrDxRoH8"
+    source_label: "Official trailer on YouTube"
+  - path: "/assets/images/cinema/people/scenes/juan-pablo-mejia-4.jpg"
+    film: revolucion-bitcoin
+    alt: "Scene from Revolución Bitcoin: the stone facade of an ornate building with an arched doorway and carved figures"
+    source_url: "https://www.youtube.com/watch?v=kg-zrDxRoH8"
+    source_label: "Official trailer on YouTube"
 bitcoin_angle: >
   Mejía came to Bitcoin in 2017 after a career in finance and has taught about
   it since, on his YouTube channel Juan en Cripto, at universities and at

@@ -13,7 +13,28 @@ photo_credit: "Photo: Jenna Reid's website (jennareid.xyz); the same photo is he
 photo_source_url: "https://jennareid.xyz/"
 image: "/assets/images/social/people/jenna-reid.jpg"
 image_alt: "Bitcoin FilmFest share card for Jenna Reid: name, films (Network Effect) and a strip of scenes from their work"
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
+scenes:
+  - path: "/assets/images/cinema/people/scenes/jenna-reid-1.jpg"
+    film: network-effect
+    alt: "Scene from Network Effect: a young man in a black wetsuit in profile on a beach"
+    source_url: "https://www.youtube.com/watch?v=Vr45Ar0lsQU"
+    source_label: "Teaser on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jenna-reid-2.jpg"
+    film: network-effect
+    alt: "Scene from Network Effect: a surfer riding a wave on blue-green water, with another surfer behind"
+    source_url: "https://www.youtube.com/watch?v=Vr45Ar0lsQU"
+    source_label: "Teaser on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jenna-reid-3.jpg"
+    film: network-effect
+    alt: "Scene from Network Effect: a dirt street lined with small houses, with two people sitting by the roadside"
+    source_url: "https://www.youtube.com/watch?v=Vr45Ar0lsQU"
+    source_label: "Teaser on YouTube"
+  - path: "/assets/images/cinema/people/scenes/jenna-reid-4.jpg"
+    film: network-effect
+    alt: "Scene from Network Effect: a woman in a white top and long skirt standing at a red door of a beige house"
+    source_url: "https://www.youtube.com/watch?v=Vr45Ar0lsQU"
+    source_label: "Teaser on YouTube"
 bitcoin_angle: >
   Jenna Reid's Bitcoin film is Network Effect (working title), a documentary
   that is still in production and has not been released. It follows Nomsa, a
