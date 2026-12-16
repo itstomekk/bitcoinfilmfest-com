@@ -4,7 +4,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 ## 2026-12-15 — Studio and community profiles (Bitcoin-aligned only)
 
-- Six new company pages under `/cinema/companies/`: MandelDuck Studios (Christian and Mayu Moss, Planet Bitcoin), 21C Studios (Bitcoin-only video agency), 21 Bitcoin Polska (the Polish Bitcoin-only community, TwentyOne network), My First Bitcoin (Bitcoin education nonprofit), Simple Proof (Bitcoin timestamping, Immutable Democracy and Immutable History) and What Bitcoin Did (Bitcoin podcast and documentaries, Follow the Money).
+- Seven new company pages under `/cinema/companies/`: MandelDuck Studios (Christian and Mayu Moss, Planet Bitcoin), Murdawk Media (web, video and live production studio, Bitcoin++ conferences), 21C Studios (Bitcoin-only video agency), 21 Bitcoin Polska (the Polish Bitcoin-only community, TwentyOne network), My First Bitcoin (Bitcoin education nonprofit), Simple Proof (Bitcoin timestamping, Immutable Democracy and Immutable History) and What Bitcoin Did (Bitcoin podcast and documentaries, Follow the Money).
 - New filmmaker profile: Brad Mills (producer of This Machine Greens, Magic Internet Money podcast, BFF'26 jury member).
 - Bigger Than Bitcoin, Immutable Democracy, Immutable History and Follow the Money now link to their company page.
 - Film pages now show a production company's name instead of its internal slug in the details list.
