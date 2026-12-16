@@ -75,7 +75,15 @@
     } catch (e) {}
   }
 
+  // The "Pay by hand" box is collapsed by default; open it whenever checkout fails so the
+  // Lightning and on-chain addresses are in front of the visitor without a click.
+  function openManualPay() {
+    var d = document.getElementById('bff27-manual-pay');
+    if (d) d.open = true;
+  }
+
   function setButtons(label, enabled, hint) {
+    if (hint === RETRY_HINT) openManualPay();
     var saleStatus = document.getElementById('bff27-sale-status');
     if (saleStatus) saleStatus.textContent = enabled ? 'Tickets available · ' + sats(type.priceSats) : (hint || label + '. For help, write to hello@bitcoinfilmfest.com.');
     buttons.forEach(function (b) {
@@ -117,7 +125,7 @@
     });
   }
 
-  var RETRY_HINT = 'Checkout did not load. Tap the button to try again, or reload the page. If it keeps failing, try another browser or network (a VPN, ad blocker or filtering DNS can block it). You can also pay by hand with the Lightning address or on-chain address in the "Pay by hand" box below, or write to hello@bitcoinfilmfest.com.';
+  var RETRY_HINT = 'Checkout did not load. Tap the button to try again, or reload the page. If it keeps failing, try another browser or network (a VPN, ad blocker or filtering DNS can block it). Or pay by hand: send the price to the Lightning address bitcoinfilmfest@getalby.com (the on-chain address is in the "Pay by hand" box below), then e-mail hello@bitcoinfilmfest.com with the time of payment and the address for your ticket.';
   var loading = false;
   function loadType(attempt) {
     if (loading) return;
@@ -254,7 +262,7 @@
           if (last.code && Number(order.amountSats) !== Number(unit) * Number(qty.value)) { showForm('The code price could not be confirmed. Do not pay; contact hello@bitcoinfilmfest.com.'); return; }
           showInvoice(order);
         })
-        .catch(function (e) { track('order-fail-' + (e && e.message === 'timeout' ? 'timeout' : 'error')); showForm('Checkout is having trouble. Try again shortly or write to hello@bitcoinfilmfest.com.'); });
+        .catch(function (e) { track('order-fail-' + (e && e.message === 'timeout' ? 'timeout' : 'error')); openManualPay(); showForm('Checkout is having trouble. Try again shortly, or pay by hand: send the price to the Lightning address bitcoinfilmfest@getalby.com (the on-chain address is in the "Pay by hand" box on the page), then e-mail hello@bitcoinfilmfest.com with the time of payment and the address for your ticket.'); });
     });
     show([form]);
     if (dialog.open) contact.focus();

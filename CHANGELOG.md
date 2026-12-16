@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-16 — BFF’27 checkout: payment-by-hand details shown when checkout fails
+
+- When the ticket checkout does not load or an order fails on `/27/`, the “Pay by hand” box now opens by itself and the message names the Lightning address (bitcoinfilmfest@getalby.com), points to the on-chain address in the box, and asks the visitor to e-mail hello@bitcoinfilmfest.com with the time of payment and the address for the ticket. Before, the box stayed collapsed until clicked.
+
 ## 2026-12-16 — BFF’27 checkout: no more endless "Checking checkout…"
 
 - The ticket buttons on `/27/` no longer wait for ever when the ticket server does not answer (blocked domain, VPN, ad blocker, slow connection). The checkout status request has a 10-second limit and one automatic retry; if it still fails the button says "Checkout not loading · Retry" and the ticket section explains what to try and gives hello@bitcoinfilmfest.com.
