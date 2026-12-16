@@ -53,6 +53,6 @@ sources:
     url: "https://www.imdb.com/title/tt19799572/"
   - label: "Baby D Productions — official trailer post"
     url: "https://www.babydproductions.com/post/new-trailer-gimp-and-the-hitman"
-bff_screening: "BFF'26 Official Selection"
+bff_screening: "BFF'26 selection, online (VOD) after the festival"
 featured: true
 ---

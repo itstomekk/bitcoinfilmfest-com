@@ -19,6 +19,16 @@ Short, human-readable record of public website changes. One dated entry is requi
 - New "Pay by hand" box in the ticket section of `/27/`: a Lightning address (bitcoinfilmfest@getalby.com) and an on-chain Bitcoin address for visitors whose checkout does not load or who have a slow connection. They pay, e-mail us, and we send the ticket by hand. The checkout failure message points to it.
 - Anonymous GoatCounter events count checkout outcomes (`bff27-checkout/types-ok`, `types-fail-timeout`, `types-fail-network`, `order-created`, `order-fail-*`), with no personal data, so a stuck visitor shows up as a number.
 
+## 2026-12-15 — Film page corrections from the filmmaker research
+
+- Searching for Satoshi: IMDb link now points to the right title (tt31459884) and the runtime is 44 minutes (the CBC broadcast).
+- Menger. Notes on the Margin: removed a personal e-mail address from the page; the BFF’24 programme now spells the director Tomasz Agencki and calls the screening the English-language premiere (the Polish premiere was in December 2023).
+- The Gimp and the Hitman: BFF’26 status now reads "selection, online (VOD) after the festival", as in the BFF’26 recap.
+- Dirty Coin: the director is credited as Halana Mediavilla, her own spelling.
+- Bitcoiners: links to the former official site (now a parked domain) point to an archived copy.
+- Hummingbird: The Bitcoin Jungle Story: director credited as Matt Hornick (DirectorHodl); the trailer field now holds the official trailer.
+- The Satoshi Mystery: removed a trailer link that is now a private video.
+
 ## 2026-12-15 — Filmmaker profiles, batch 3
 
 - Seventeen new filmmaker profile pages under `/cinema/people/`: Tomer Kantor (Bond to Unbind), Aaron Mucke (Human B), Rémi Forte (The Satoshi Mystery), Luke Willms (Unbankable), Tomasz Agencki (Menger. Notes on the Margin), Dimitri Raft (The Gimp and the Hitman), Lauren Sieckmann (Unbanked), Naeem Mahmood (Gods of Their Own Religion), Paul Kemp (Searching for Satoshi), Matt Hornick (Hummingbird: The Bitcoin Jungle Story), Tucker Tooley (Finding Satoshi), Carlos "Pocho" Villaverde (Hotel Bitcoin), Martin Piga (Parallel Space), Jenna Reid (Network Effect), Bruno Schiebel (Bitcoin Castle), Alexander Heil (Lekker Feeling) and Redy (The Maxis Club Show).
