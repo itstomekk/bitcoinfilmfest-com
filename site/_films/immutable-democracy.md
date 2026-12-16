@@ -9,7 +9,7 @@ cast:
   - "Peter Todd"
   - "Rafael Cordón"
 studio: "Simple Proof"
-company: null
+company: "simple-proof"
 country: "Guatemala"
 runtime: 17
 poster: "/assets/images/cinema/films/immutable-democracy-key-art.jpg"

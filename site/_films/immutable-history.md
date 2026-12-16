@@ -10,7 +10,7 @@ status: released
 director: "Javier Borrayo"
 studio: "Simple Proof"
 last_modified_at: 2026-12-09
-company: null
+company: "simple-proof"
 country: "United States"
 filming_locations:
   - "Screven County, Georgia, USA"
