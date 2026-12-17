@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/emil-t-jonsson.jpg"
 photo_alt: "Head-and-shoulders portrait of Emil T. Jonsson, a man with short, tousled dark brown hair and light stubble, in a black cardigan over a white T-shirt, with a calm closed-mouth smile against a plain blue-gray backdrop."
 photo_credit: "Photo: Västerås Filmfestival, 2021 winners page (director headshot)"
 photo_source_url: "https://www.vasterasfilmfestival.com/festivaltavling/vinnare-2021/mannen-som-inte-ville-grata/"
-image: "/assets/images/social/people/emil-t-jonsson.jpg"
+image: "/assets/images/social/people/emil-t-jonsson-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Emil T. Jonsson: name, films (The Man Who Wouldn't Cry) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/emil-t-jonsson-1.jpg"
     film: the-man-who-wouldnt-cry

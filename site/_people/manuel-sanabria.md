@@ -10,9 +10,9 @@ photo: "/assets/images/cinema/people/manuel-sanabria.jpg"
 photo_alt: "Portrait of Manuel Sanabria, director of Hotel Bitcoin."
 photo_credit: "Photo: Isla Audiovisual team page"
 photo_source_url: "https://www.islaaudiovisual.es/quienes-somos"
-image: "/assets/images/social/people/manuel-sanabria.jpg"
+image: "/assets/images/social/people/manuel-sanabria-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Manuel Sanabria: name, films (Hotel Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/manuel-sanabria-1.jpg"
     film: hotel-bitcoin

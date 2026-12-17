@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/halana-mediavilla.jpg"
 photo_alt: "Portrait of Halana Mediavilla, a smiling woman with long wavy brown hair with blonde ends."
 photo_credit: "Photo: Halana Mediavilla's profile picture on X (@AlanaMediavilla)"
 photo_source_url: "https://x.com/AlanaMediavilla"
-image: "/assets/images/social/people/halana-mediavilla.jpg"
+image: "/assets/images/social/people/halana-mediavilla-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Halana Mediavilla: name, films (Dirty Coin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/halana-mediavilla-1.jpg"
     film: dirty-coin

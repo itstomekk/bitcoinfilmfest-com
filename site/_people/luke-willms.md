@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/luke-willms.jpg"
 photo_alt: "Portrait of Luke Willms, a man with wavy dark hair and a short beard in an olive-green shirt, against a dark background."
 photo_credit: "Photo: Luke Willms's profile picture on X (@lukewillms)"
 photo_source_url: "https://x.com/lukewillms"
-image: "/assets/images/social/people/luke-willms.jpg"
+image: "/assets/images/social/people/luke-willms-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Luke Willms: name, films (Unbankable) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/luke-willms-1.jpg"
     film: unbankable

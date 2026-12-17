@@ -6,9 +6,9 @@ roles:
   - "Sound Designer"
   - "Cinematographer"
   - "Composer"
-image: "/assets/images/social/people/antonio-andric.jpg"
+image: "/assets/images/social/people/antonio-andric-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Antonio Toni Andrić: name, films (BitChamler) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/antonio-andric-1.jpg"
     film: bitchamler

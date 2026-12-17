@@ -6,9 +6,9 @@ roles:
   - "Producer"
   - "Story"
 x: "https://x.com/SatoshiSound"
-image: "/assets/images/social/people/satoshisound.jpg"
+image: "/assets/images/social/people/satoshisound-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for SatoshiSound: name, films (Bitcoin and Friends) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/satoshisound-1.jpg"
     film: bitcoin-and-friends

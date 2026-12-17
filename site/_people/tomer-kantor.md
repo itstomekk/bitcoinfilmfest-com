@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/tomer-kantor.jpg"
 photo_alt: "Portrait of Tomer Kantor, a man with short dark brown hair and light stubble, in a grey crew-neck T-shirt."
 photo_credit: "Photo: Tomer Kantor's profile picture on X (@TomerKantor)"
 photo_source_url: "https://x.com/TomerKantor"
-image: "/assets/images/social/people/tomer-kantor.jpg"
+image: "/assets/images/social/people/tomer-kantor-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Tomer Kantor: name, films (Bond to Unbind) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/tomer-kantor-1.jpg"
     film: bond-to-unbind

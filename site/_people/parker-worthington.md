@@ -10,9 +10,9 @@ photo: "/assets/images/cinema/people/parker-worthington.jpg"
 photo_alt: "Portrait of Parker Worthington, a bearded man in thin round glasses and a dark green T-shirt."
 photo_credit: "Photo: Bitcoin Atlantis 2024 speaker page"
 photo_source_url: "https://bitcoinatlantis.com/en/speakers"
-image: "/assets/images/social/people/parker-worthington.jpg"
+image: "/assets/images/social/people/parker-worthington-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Parker Worthington: name, films (My Trust in You Is Broken and Finding Home) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/parker-worthington-1.jpg"
     film: my-trust-in-you-is-broken

@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/jessica-solce.jpg"
 photo_alt: "Portrait of Jessica Solce, a woman with long dark hair pulled back, wearing a white top with a lace neckline."
 photo_credit: "Photo: Hackers Congress Paralelní Polis 2023 speaker page"
 photo_source_url: "https://resistance.hcpp.cz/"
-image: "/assets/images/social/people/jessica-solce.jpg"
+image: "/assets/images/social/people/jessica-solce-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Jessica Solce: name, films (Death Athletic and Forging a Country) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/jessica-solce-1.jpg"
     film: forging-a-country
