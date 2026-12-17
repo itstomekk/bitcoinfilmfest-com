@@ -6069,6 +6069,26 @@ button.bff27-btn:disabled { cursor:not-allowed; }
     max-width: 11rem;
   }
 }
+/* Company logo beside the title: landscape wordmark, not a square portrait */
+.cinema-profile-portrait.cinema-company-logo {
+  align-self: flex-start;
+}
+
+.cinema-profile-portrait.cinema-company-logo img {
+  width: 9rem;
+  height: auto;
+  margin: 0;
+  aspect-ratio: 486 / 343;
+  object-fit: contain;
+}
+
+@media (min-width: 40rem) {
+  .cinema-profile-portrait.cinema-company-logo img {
+    width: 14rem;
+    height: auto;
+  }
+}
+
 /* Filmmaker profiles: film posters as cards, scenes and photo galleries */
 .profile-films {
   display: grid;
