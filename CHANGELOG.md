@@ -2,6 +2,14 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Film pages: full-width hero
+
+- Film pages with a poster or stills now open with the artwork running edge to edge, straight under the menu, with no paper frame or sprocket holes on the sides.
+- A white lowercase "← all films" link sits on the image. A soft dark fade along the top keeps it and the menu readable on bright artwork.
+- The film title is larger and has a shadow; poster and text sit further in from the left edge on a deep fade instead of a dark box.
+- The active menu item is now plain white instead of blue, site-wide.
+- Film pages without artwork keep the old layout and back link.
+
 ## 2026-12-17 — $BLEEP: Season 1 player, research and artwork
 
 - The `$BLEEP` page is rewritten from primary sources: a retro sci-fi animated series by Fzero (Ninefold), Season 1 released on Rumble and Nostr from May to September 2026, screened at Bitfest Manchester, with the Season 2 world premiere announced for BFF'27. The old placeholder text about an "anthology TV series" is gone.

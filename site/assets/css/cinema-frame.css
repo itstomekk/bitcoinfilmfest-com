@@ -6631,3 +6631,98 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   color: var(--color-muted);
   font-size: var(--text-xs);
 }
+
+/* Film page hero, full width (2026-12). On every film page with artwork the hero
+   runs edge to edge straight under the nav, with no paper frame, and
+   "← all films" sits on the image. The artwork fills a tall hero; poster and text
+   sit on a deep bottom-left fade instead of a boxed scrim. */
+.screen-canvas > .inner:has(> .cinema-profile--hero) {
+  padding-block-start: 0;
+}
+
+/* No frame around film pages: the screen itself runs the full viewport width. */
+.screen-canvas:has(.cinema-profile--hero) {
+  margin-inline: 0;
+}
+.screen-canvas:has(.cinema-profile--hero) .cinema-sprocket {
+  display: none;
+}
+
+.cinema-profile--hero {
+  --hero-inset: calc(var(--frame-side) + clamp(0.5rem, 5vw, 5.5rem));
+}
+
+.cinema-profile--hero .cinema-hero {
+  width: 100cqw;
+  max-width: none;
+  min-height: 78svh;
+  margin-inline: calc(50% - 50cqw);
+  margin-block: 0 var(--space-2xl);
+  border-radius: 0;
+}
+
+.cinema-profile--hero .cinema-hero-gradient {
+  background:
+    linear-gradient(90deg, color-mix(in oklch, var(--color-room) 70%, transparent) 0%, transparent 60%),
+    linear-gradient(180deg, transparent 25%, color-mix(in oklch, var(--color-room) 70%, transparent) 60%, var(--color-room) 100%);
+}
+
+/* A soft dark band along the top keeps the nav and the white link readable on bright artwork. */
+.cinema-profile--hero .cinema-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  height: 7rem;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.55), transparent);
+  pointer-events: none;
+}
+
+.cinema-profile--hero .cinema-hero-inner {
+  max-width: none;
+  padding-inline: var(--hero-inset) var(--frame-side);
+  padding-block-end: var(--space-2xl);
+}
+
+.cinema-profile--hero .cinema-hero-meta::before {
+  display: none;
+}
+
+.cinema-profile--hero .cinema-hero-title {
+  font-size: clamp(2.25rem, 7vw, 5.5rem);
+  line-height: 1;
+  text-shadow:
+    0 2px 4px rgb(0 0 0 / 0.6),
+    0 4px 24px rgb(0 0 0 / 0.75);
+}
+
+.cinema-profile--hero .cinema-hero-type,
+.cinema-profile--hero .cinema-hero-synopsis {
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.8);
+}
+
+.cinema-hero-back {
+  position: absolute;
+  z-index: 3;
+  inset-block-start: var(--space-md);
+  inset-inline-start: var(--hero-inset, var(--frame-side));
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  text-transform: none;
+  text-shadow: 0 1px 8px rgb(0 0 0 / 0.75);
+}
+
+.cinema-hero-back:hover,
+.cinema-hero-back:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* Active nav item: simply brighter, not blue. */
+.nav-link.active,
+.nav-group.active > summary {
+  color: var(--color-on-dark);
+}

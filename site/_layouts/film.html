@@ -8,8 +8,8 @@ layout: default
 {% assign film_year = page.year | default: '' | append: '' | strip %}
 {% assign film_status_text = page.status | default: '' | strip %}
 {% capture film_type_line %}{% assign film_separator = '' %}{% if film_type != '' %}{{ film_type }}{% assign film_separator = ' · ' %}{% endif %}{% if film_year != '' %}{{ film_separator }}{{ film_year }}{% assign film_separator = ' · ' %}{% endif %}{% if film_status_text != '' and film_pending == false %}{{ film_separator }}{{ film_status_text | replace: '-', ' ' }}{% endif %}{% endcapture %}
-<article class="cinema-profile">
-  <a class="cinema-back" href="{{ '/cinema/films/' | relative_url }}">← All films</a>
+<article class="cinema-profile{% if page.poster or page.stills %} cinema-profile--hero{% endif %}">
+  {% unless page.poster or page.stills %}<a class="cinema-back" href="{{ '/cinema/films/' | relative_url }}">← All films</a>{% endunless %}
 
   {% comment %}
     Two hero variants, decided by whether the record has artwork. 38 of the 64 film
@@ -26,6 +26,7 @@ layout: default
     {% endif %}
     <header class="cinema-hero" style="{% if hero_image %}background-image: url('{{ hero_image | relative_url }}');{% endif %}">
       <div class="cinema-hero-gradient"></div>
+      <a class="cinema-hero-back" href="{{ '/cinema/films/' | relative_url }}">← all films</a>
       <div class="cinema-hero-inner">
         {% if page.poster %}
           <figure class="cinema-hero-poster">
