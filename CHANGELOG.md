@@ -8,6 +8,10 @@ Short, human-readable record of public website changes. One dated entry is requi
 - New "Watch here: Season 1" block: all 11 transmissions play in one full-screen-width player, with a filmstrip switcher, previous/next buttons and a Rumble link. Any series page can use it through an `episodes:` list in its front matter (`_includes/film-episodes.html`, `assets/js/episode-player.js`). Without JavaScript every card links to the episode on Rumble.
 - Official key art replaces the generated title card; eight stills from the episodes, the Season 2 artwork and episode cards added.
 
+## 2026-12-17 — Signup form records which page it was used on
+
+- The footer newsletter form now sends the path of the page it was submitted from (for example `/27/`) together with the e-mail. The signup service stores only that path, so the festival can see which pages bring in subscribers. No change to what visitors see.
+
 ## 2026-12-17 — Laissez Faire PL company page, with a logo
 
 - New community page `/cinema/companies/laissez-faire-pl/`: the Warsaw libertarian play-tank behind the Laissez Faire podcast (228 episodes, including the Bitcoin series Bujać! and Yellow Pill), the Laissez Fest meetups and the Laissez Faire United football team.
