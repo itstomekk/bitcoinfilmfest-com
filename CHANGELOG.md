@@ -7,6 +7,13 @@ Short, human-readable record of public website changes. One dated entry is requi
 - New community page `/cinema/companies/laissez-faire-pl/`: the Warsaw libertarian play-tank behind the Laissez Faire podcast (228 episodes, including the Bitcoin series Bujać! and Yellow Pill), the Laissez Fest meetups and the Laissez Faire United football team.
 - Company pages can now show an optional logo beside the title (`logo` and `logo_alt` in the page's front matter). Laissez Faire PL is the first to use it, with its own wordmark.
 
+## 2026-12-16 — Filmmaker profiles, batch 4
+
+- Eleven new filmmaker profile pages under `/cinema/people/`: Antonio Toni Andrić and Bratislav Braca Vasilić (BitChamler), Cullen Hoback (Money Electric: The Bitcoin Mystery), Emil T. Jonsson (The Man Who Wouldn't Cry), Graham Rittener (Dare to Dream: A Story From El Salvador), Aubrey Strobel (Lekker Feeling), Pedro (Anatomy of Bitcoin), Uncle Chris, SatoshiSound and Jake Witzky (Bitcoin and Friends), and Graham Elwood, whose announced documentary Bitcoin Saves El Salvador has not been released yet.
+- Six profiles have a credited portrait from a public page (own site, channel or company, festival or conference page). The other five have none, because no clear public photo was found or the person works under a pseudonym.
+- Each new profile has its own share card, and all but Graham Elwood have a "Scenes from their films" section.
+- Bitcoin and Friends film page: producer shown as SatoshiSound (Robert Allen).
+
 ## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
 
 - Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.

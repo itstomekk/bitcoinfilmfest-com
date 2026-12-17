@@ -6,7 +6,7 @@ year: 2019
 type: Animated Series
 status: released
 director: "Uncle Chris"
-producer: "Robert Allen"
+producer: "SatoshiSound (Robert Allen)"
 runtime: 25 min per episode
 country: USA
 language: English
