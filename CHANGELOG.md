@@ -11,6 +11,13 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - The film page now plays the longer 2024 teaser (about 5 minutes) from the festival's own YouTube channel. The shorter 2026 CinePunkt teaser on Vimeo stays linked under official links.
 
+## 2026-12-16 — Filmmaker profiles, batch 4
+
+- Eleven new filmmaker profile pages under `/cinema/people/`: Antonio Toni Andrić and Bratislav Braca Vasilić (BitChamler), Cullen Hoback (Money Electric: The Bitcoin Mystery), Emil T. Jonsson (The Man Who Wouldn't Cry), Graham Rittener (Dare to Dream: A Story From El Salvador), Aubrey Strobel (Lekker Feeling), Pedro (Anatomy of Bitcoin), Uncle Chris, SatoshiSound and Jake Witzky (Bitcoin and Friends), and Graham Elwood, whose announced documentary Bitcoin Saves El Salvador has not been released yet.
+- Six profiles have a credited portrait from a public page (own site, channel or company, festival or conference page). The other five have none, because no clear public photo was found or the person works under a pseudonym.
+- Each new profile has its own share card, and all but Graham Elwood have a "Scenes from their films" section.
+- Bitcoin and Friends film page: producer shown as SatoshiSound (Robert Allen).
+
 ## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
 
 - Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.
