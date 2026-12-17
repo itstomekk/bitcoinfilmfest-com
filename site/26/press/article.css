@@ -254,7 +254,8 @@ article li { margin-bottom: 0.4rem; }
 
 /* Shared dark reading surface, including the older static article pages. */
 .press-hub { background: var(--color-room); color: var(--color-on-dark); font-size: 1rem; }
-.press-hub::before { display: none; }
+/* Keep the black cinema bars on the window edges, like every other page. */
+.press-hub::before { border-block-width: 0; border-inline-width: var(--frame-side); border-color: var(--color-room); }
 .press-hub .stage { background: var(--color-room-raised); padding: var(--space-2xl) var(--frame-side) var(--space-3xl); }
 .press-hub .edition-nav { margin-top: var(--nav-height); background: var(--color-room-raised); padding: var(--space-sm) var(--frame-side); }
 .press-hub .edition-nav-inner { display: flex; gap: var(--space-lg); flex-wrap: wrap; }
