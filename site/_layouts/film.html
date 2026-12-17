@@ -31,8 +31,6 @@ layout: default
         {% if page.poster %}
           <figure class="cinema-hero-poster">
             <img src="{{ page.poster | relative_url }}" alt="{{ page.poster_alt | default: page.title | escape }}" loading="eager">
-            {% if page.poster_credit %}<figcaption>{{ page.poster_credit }}</figcaption>{% endif %}
-            {% if page.poster_source_url %}<figcaption><a href="{{ page.poster_source_url | escape }}" target="_blank" rel="noopener noreferrer">Poster source</a></figcaption>{% elsif page.poster_source %}<figcaption>{{ page.poster_source }}</figcaption>{% endif %}
           </figure>
         {% endif %}
         <div class="cinema-hero-meta">
@@ -100,6 +98,7 @@ layout: default
     {% if page.filming_locations and page.filming_locations.size > 0 %}<dt>Filmed in</dt><dd>{{ page.filming_locations | join: ", " }}</dd>{% endif %}
     {% if page.runtime %}<dt>Runtime</dt><dd>{{ page.runtime }} min</dd>{% endif %}
     {% if page.platform %}<dt>Where to watch</dt><dd>{% include film-platform.html %}</dd>{% endif %}
+    {% if page.poster_credit or page.poster_source_url or page.poster_source %}<dt>Poster</dt><dd>{% if page.poster_credit %}{{ page.poster_credit }}{% endif %}{% if page.poster_source_url %}{% if page.poster_credit %} · {% endif %}<a href="{{ page.poster_source_url | escape }}" target="_blank" rel="noopener noreferrer">Poster source</a>{% elsif page.poster_source %}{% if page.poster_credit %} · {% endif %}{{ page.poster_source }}{% endif %}</dd>{% endif %}
     {% if page.bff_screening %}<dt>Bitcoin FilmFest</dt><dd>{{ page.bff_screening }}</dd>{% endif %}
   </dl>
 

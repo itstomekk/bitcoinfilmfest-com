@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Film pages: black side bars back, poster only
+
+- The black cinema bars on the left and right stay on film pages with artwork, like on every other page. The hero image runs underneath them.
+- Under the poster in the hero there is no caption or "Poster source" link any more, and the poster is larger. The poster credit and source link moved to the facts list lower on the page.
+
 ## 2026-12-17 — Film pages: hero reaches both window edges
 
 - The black room frame no longer covers the left and right edges of film pages with artwork, so the hero image now runs to the window edges.
