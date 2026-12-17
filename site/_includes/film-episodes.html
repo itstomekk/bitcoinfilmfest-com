@@ -1,0 +1,62 @@
+{% comment %}
+  Episode player for series pages. Renders only when the film record has an
+  `episodes:` list. Without JavaScript it shows the first episode and every card
+  links to the episode on its host. assets/js/episode-player.js (loaded on every
+  page, so it also works after soft navigation) swaps the embed in place.
+  Each episode: number, title, embed (https iframe URL), url (watch page),
+  thumb, duration, released (YYYY-MM-DD), logline.
+{% endcomment %}
+{% assign first_episode = page.episodes | first %}
+<section class="cinema-episodes" id="watch" aria-labelledby="cinema-episodes-title" data-episode-player>
+  <div class="cinema-episodes-head">
+    {% if page.episodes_kicker %}<p class="cinema-episodes-kicker">{{ page.episodes_kicker }}</p>{% endif %}
+    <h2 class="cinema-episodes-title" id="cinema-episodes-title">{{ page.episodes_label | default: 'Watch here' }}</h2>
+    {% if page.episodes_note %}<p class="cinema-episodes-note">{{ page.episodes_note }}</p>{% endif %}
+  </div>
+
+  <div class="cinema-episodes-screen">
+    <iframe
+      data-episode-frame
+      data-episode-series="{{ page.title | escape }}"
+      src="{{ first_episode.embed | escape }}"
+      title="{{ page.title | escape }}, transmission {{ first_episode.number }}: {{ first_episode.title | escape }}"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+
+  <div class="cinema-episodes-now" aria-live="polite">
+    <div class="cinema-episodes-now-text">
+      <p class="cinema-episodes-now-meta" data-episode-meta>Transmission {{ first_episode.number }} · {{ first_episode.duration }} · {{ first_episode.released | date: "%-d %B %Y" }}</p>
+      <h3 class="cinema-episodes-now-title" data-episode-title>{{ first_episode.title }}</h3>
+      {% if first_episode.logline %}<p class="cinema-episodes-now-logline" data-episode-logline>{{ first_episode.logline }}</p>{% endif %}
+    </div>
+    <div class="cinema-episodes-controls">
+      <button type="button" class="cinema-episodes-step" data-episode-step="-1" aria-label="Previous episode" hidden>← Prev</button>
+      <button type="button" class="cinema-episodes-step" data-episode-step="1" aria-label="Next episode" hidden>Next →</button>
+      <a class="cinema-episodes-host" data-episode-host href="{{ first_episode.url | escape }}" target="_blank" rel="noopener noreferrer">{{ page.episodes_host_label | default: 'Watch on the host site' }} ↗</a>
+    </div>
+  </div>
+
+  <ol class="cinema-episodes-list" aria-label="{{ page.episodes_label | default: 'Episodes' | escape }}">
+    {% for episode in page.episodes %}
+      <li>
+        <a class="cinema-episode"
+           href="{{ episode.url | escape }}"
+           target="_blank" rel="noopener noreferrer"
+           data-episode-embed="{{ episode.embed | escape }}"
+           data-episode-number="{{ episode.number | escape }}"
+           data-episode-name="{{ episode.title | escape }}"
+           data-episode-meta="Transmission {{ episode.number | escape }} · {{ episode.duration | escape }} · {{ episode.released | date: '%-d %B %Y' }}"
+           data-episode-logline="{{ episode.logline | escape }}"
+           {% if forloop.first %}aria-current="true"{% endif %}>
+          <span class="cinema-episode-thumb"><img src="{{ episode.thumb | relative_url }}" alt="" width="480" height="270" loading="lazy"></span>
+          <span class="cinema-episode-num">{{ episode.number }}</span>
+          <span class="cinema-episode-name">{{ episode.title }}</span>
+          <span class="cinema-episode-time">{{ episode.duration }}</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
