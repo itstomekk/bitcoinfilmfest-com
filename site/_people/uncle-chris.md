@@ -69,7 +69,7 @@ Uncle Chris is the credited director of Bitcoin and Friends and the voice of its
 
 The first episode, "Tears of a Clown", was released on YouTube by Uncle Chris Productions on 29 March 2019. Bitcoin.com News quoted him as the show's director and the voice of the lead character, and other coverage at the time described the series as written and directed by him. In that interview he said the pilot starts at the beginning of Bitcoin in 2009 to show the frailty of those early days, and that Bitcoin would become more powerful and confident as the season went on. A December 2023 press release from the production company B & Friends LLC calls him the series' creator and says he sees it as a bridge between newcomers and long-time Bitcoin users.
 
-In the end credits of the relaunched first season (January 2024) he is credited with direction, sound design and edit, the voices of Bitcoin and Jamus, a producer credit, and a shared story credit with Z. W. Amundson and Satoshi Sound. Producer Robert Allen said in a 2023 podcast interview that Uncle Chris voices roughly 40 percent of the characters. In a 2021 interview Allen said Uncle Chris writes the scripts himself, after the story has been outlined together.
+In the end credits of the relaunched first season (January 2024) he is credited with direction, sound design and edit, the voices of Bitcoin and Jamus, a producer credit, and a shared story credit with SatoshiSound. Producer SatoshiSound (Robert Allen) said in a 2023 podcast interview that Uncle Chris voices roughly 40 percent of the characters. In a 2021 interview SatoshiSound said Uncle Chris writes the scripts himself, after the story has been outlined together.
 
 ## Recent work
 

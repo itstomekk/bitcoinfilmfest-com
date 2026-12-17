@@ -1,37 +1,37 @@
 ---
-title: "Robert Allen"
-description: "Producer of the animated series Bitcoin and Friends, credited in the series as Satoshi Sound. He co-develops the story, books talent and promotes the show, and is the founder of Coincube."
+title: "SatoshiSound"
+description: "SatoshiSound, the name used by Robert Allen, is a producer and co-author of the story of the animated series Bitcoin and Friends. He books talent and promotes the show, and is the founder of Coincube."
 type: "Filmmaker"
 roles:
   - "Producer"
   - "Story"
 x: "https://x.com/SatoshiSound"
-image: "/assets/images/social/people/robert-allen.jpg"
-image_alt: "Bitcoin FilmFest share card for Robert Allen: name, films (Bitcoin and Friends) and a strip of scenes from their work"
+image: "/assets/images/social/people/satoshisound.jpg"
+image_alt: "Bitcoin FilmFest share card for SatoshiSound: name, films (Bitcoin and Friends) and a strip of scenes from their work"
 last_modified_at: 2026-12-16
 scenes:
-  - path: "/assets/images/cinema/people/scenes/robert-allen-1.jpg"
+  - path: "/assets/images/cinema/people/scenes/satoshisound-1.jpg"
     film: bitcoin-and-friends
     alt: "Scene from Bitcoin and Friends: a crowd in yellow hard hats and dark suits gathers around a dark-haired woman with folded arms under a blue sky"
     source_url: "https://www.youtube.com/watch?v=0FW34kWdYSE"
     source_label: "Season 1 trailer on the official YouTube channel"
-  - path: "/assets/images/cinema/people/scenes/robert-allen-2.jpg"
+  - path: "/assets/images/cinema/people/scenes/satoshisound-2.jpg"
     film: bitcoin-and-friends
     alt: "Scene from Bitcoin and Friends: an elderly bald man with a cane walks past a dark armoured vehicle marked with Bitcoin logos, with an orange coin character beside him"
     source_url: "https://www.youtube.com/watch?v=0FW34kWdYSE"
     source_label: "Season 1 trailer on the official YouTube channel"
-  - path: "/assets/images/cinema/people/scenes/robert-allen-3.jpg"
+  - path: "/assets/images/cinema/people/scenes/satoshisound-3.jpg"
     film: bitcoin-and-friends
     alt: "Scene from Bitcoin and Friends: a blond young man and a bearded man in headphones and blue shorts sit at computers in a cluttered room with a torso statue"
     source_url: "https://www.youtube.com/watch?v=uDLOBzhZIB0"
     source_label: "Episode 1 (A Coin Is Born) on the official YouTube channel"
-  - path: "/assets/images/cinema/people/scenes/robert-allen-4.jpg"
+  - path: "/assets/images/cinema/people/scenes/satoshisound-4.jpg"
     film: bitcoin-and-friends
     alt: "Scene from Bitcoin and Friends: a group stands in front of a building with a JAIL sign: a man in a white cap, a woman, a blond man and an orange coin character in a blue number 23 jersey"
     source_url: "https://www.youtube.com/watch?v=oGoaC2qVyFA"
     source_label: "Episode 5 (No Parole) on the official YouTube channel"
 bitcoin_angle: >
-  Robert Allen produces Bitcoin and Friends, the animated comedy in which a
+  SatoshiSound (Robert Allen) produces Bitcoin and Friends, the animated comedy in which a
   personified bitcoin searches for his creator. He says he came to Bitcoin in
   2013 from a gold-brokerage background, and that the series was a way to
   tell Bitcoin's story to people outside the community. He has been the
@@ -66,11 +66,11 @@ sources:
 
 ## About
 
-Robert Allen is a producer of the animated series Bitcoin and Friends. In the series' end credits he appears as Satoshi Sound, which is also the name of his account on X, where his profile reads Robert Allen and describes him as a Bitcoin monetary maximalist and founder of Coincube. Bitcoin Magazine introduced him in 2019 as the series' executive producer, and a 2020 episode of the Anarchast talk show is titled "Bitcoin and Friends Producer Robert Allen". Press coverage of the March 2019 launch also names him as producer and quotes him on why the team chose comedy: the story of Bitcoin and crypto, he said, was a treasure trove of good comedy and compelling characters.
+SatoshiSound is the name used by Robert Allen, a producer of the animated series Bitcoin and Friends. In the series' end credits he appears as Satoshi Sound, which is also the name of his account on X, where his profile reads Robert Allen and describes him as a Bitcoin monetary maximalist and founder of Coincube. Bitcoin Magazine introduced him in 2019 as the series' executive producer, and a 2020 episode of the Anarchast talk show is titled "Bitcoin and Friends Producer Robert Allen". Press coverage of the March 2019 launch also names him as producer and quotes him on why the team chose comedy: the story of Bitcoin and crypto, he said, was a treasure trove of good comedy and compelling characters.
 
-Allen has described his own part in interviews. In a 2021 podcast he said that he works with the director, Uncle Chris, on the characters and story arcs, and that his role is mostly production: finding talent, booking and paying people, going to conferences and promoting the show. He has done only one small voice part, a boy shouting at the ice-cream truck in the first episode. In the same interview he said he had worked as a gold broker, first read the Bitcoin white paper in 2013 and moved fully into Bitcoin after about six months. The podcast's show notes also describe him as involved in Bitcoin mining.
+SatoshiSound has described his own part in interviews. In a 2021 podcast he said that he works with the director, Uncle Chris, on the characters and story arcs, and that his role is mostly production: finding talent, booking and paying people, going to conferences and promoting the show. He has done only one small voice part, a boy shouting at the ice-cream truck in the first episode. In the same interview he said he had worked as a gold broker, first read the Bitcoin white paper in 2013 and moved fully into Bitcoin after about six months. The podcast's show notes also describe him as involved in Bitcoin mining.
 
-When the series was rebuilt as a relaunched first season in 2023, Allen said the team wanted to cut profanity, refocus the writing on four main characters and reach viewers who know nothing about Bitcoin. He credited Jake Witzky, who animates the series, with taking the team further with Adobe Character Animator than he had himself, a tool he said had cut production time and cost by five to ten times compared with frame-by-frame animation. The relaunched Episode 1 credits him as producer and as one of three authors of the story, with Uncle Chris and Z. W. Amundson.
+When the series was rebuilt as a relaunched first season in 2023, SatoshiSound said the team wanted to cut profanity, refocus the writing on four main characters and reach viewers who know nothing about Bitcoin. He credited Jake Witzky, who animates the series, with taking the team further with Adobe Character Animator than he had himself, a tool he said had cut production time and cost by five to ten times compared with frame-by-frame animation. The relaunched Episode 1 credits him as producer and as a co-author of the story, with Uncle Chris.
 
 ## Recent work
 

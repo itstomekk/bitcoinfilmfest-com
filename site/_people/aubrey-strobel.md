@@ -61,8 +61,6 @@ sources:
     url: "https://www.coindesk.com/author/aubrey-strobel"
   - label: "The Block, The Scoop: Aubrey Strobel, host of The Aubservation (Lekker Feeling interview, 17 August 2023)"
     url: "https://www.theblock.co/podcasts/the-scoop/2023-08-18-aubrey-strobel-host-the-aubservation-246246"
-  - label: "Bitcoin Ekasi: community page mentioning the film"
-    url: "https://bitcoinekasi.com/cbaf"
   - label: "Bitcoin FilmFest: BFF'24 archive page"
     url: "https://bitcoinfilmfest.com/24/"
   - label: "Bitcoin FilmFest: Lekker Feeling film page"
@@ -75,7 +73,7 @@ Aubrey Strobel is a communications professional and podcast host based in New Yo
 
 Her Bitcoin film is Lekker Feeling: A Bitcoin Ekasi Story, a short documentary about Bitcoin Ekasi and The Surfer Kids in Mossel Bay, South Africa. The film's YouTube credits, published on her own channel, name her as producer and writer, with Alexander Heil as director and editor, Elena Nisinoff as associate producer and Josh Kale as animator. Analogg Studios lists her as producer, Aubservation Films as executive producer and Cash App as client. The film was released as a fundraiser: its site asked viewers for 1 BTC or $30,000 to rebuild the facilities of Bitcoin Ekasi and The Surfer Kids, and Analogg Studios reports that the goal was passed many times over within 48 hours of the premiere. It premiered at the Angelika Film Center in New York in July 2023 and was uploaded to YouTube on 19 July 2023. In Europe it was shown at BFF'24 ShortFest at Kinoteka in Warsaw on 20 April 2024.
 
-In August 2023 she discussed the film and its production on The Block's podcast The Scoop. A Bitcoin Ekasi community page credits the film as "directed by Aubrey Strobel and produced by Aubservation Films", which differs from the film's own credits; this page follows the credits on the YouTube upload and the Analogg Studios page.
+In August 2023 she discussed the film and its production on The Block's podcast The Scoop.
 
 ## Recent work
 

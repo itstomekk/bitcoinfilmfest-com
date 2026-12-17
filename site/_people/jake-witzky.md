@@ -34,7 +34,7 @@ bitcoin_angle: >
   Jake Witzky animates Bitcoin and Friends, the comedy series in which a
   personified bitcoin looks for his creator, and voices Mitalik, its parody
   of an Ethereum founder. The team says it uses Adobe Character Animator to
-  produce the series on a small budget, and Robert Allen says Witzky took
+  produce the series on a small budget, and SatoshiSound (Robert Allen) says Witzky took
   that tool further than he did himself.
 filmography:
   - film: bitcoin-and-friends
@@ -56,9 +56,9 @@ sources:
 
 Jake Witzky is credited as animator and as one of four producers of Bitcoin and Friends in the end credits of the relaunched first season, released on the series' official YouTube channel from January 2024. The same credits list him as the voice of Mitalik, the series' parody of an Ethereum founder, and of the character Char LeeLee.
 
-When the first episode of the original series appeared in March 2019, a team member told Decrypt that the core team consisted of Uncle Chris, Jumper Jake, Broccoli Rob and Berdian Torres, and that some members used pseudonyms in homage to Satoshi Nakamoto. In a 2023 podcast interview, producer Robert Allen described Jumper Jake as the voice of Mitalik and of about 40 percent of the other characters.
+When the first episode of the original series appeared in March 2019, a team member told Decrypt that the core team consisted of Uncle Chris, Jumper Jake, Broccoli Rob and Berdian Torres, and that some members used pseudonyms in homage to Satoshi Nakamoto. In a 2023 podcast interview, producer SatoshiSound described Jumper Jake as the voice of Mitalik and of about 40 percent of the other characters.
 
-Allen said the team builds the series with Adobe Character Animator, which he estimated cuts production time and cost by five to ten times compared with frame-by-frame animation. He said he had pioneered the tool for the show and taught what he knew to Jake, who then took it further than he had. According to Allen, the relaunched season mixes that puppet-style animation with some frame-by-frame shots, and the team has been in direct contact with Adobe and given feedback on the software.
+SatoshiSound said the team builds the series with Adobe Character Animator, which he estimated cuts production time and cost by five to ten times compared with frame-by-frame animation. He said he had pioneered the tool for the show and taught what he knew to Jake, who then took it further than he had. According to SatoshiSound, the relaunched season mixes that puppet-style animation with some frame-by-frame shots, and the team has been in direct contact with Adobe and given feedback on the software.
 
 ## Recent work
 
