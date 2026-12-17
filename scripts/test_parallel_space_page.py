@@ -17,7 +17,7 @@ class ParallelSpacePageTest(unittest.TestCase):
         for needle in ['Martin Piga', 'Tereza Tokárová', 'CinePunkt', 'Pavol Luptak',
                        'DOCXS Consultancy Award', 'HBO Award', 'East Doc Platform',
                        'IDFA Project Showcase', 'Slovakia, Czech Republic', '2028',
-                       'player.vimeo.com/video/1188247965', 'Marek Moučka']:
+                       'youtube-nocookie.com/embed/JJjYBDiMzDE', 'Marek Moučka']:
             with self.subTest(needle=needle):
                 self.assertIn(needle, self.page)
 
