@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Press pages: black side bars
+
+- The BFF'26 press pages (`/26/press/`, all articles, FAQ and infobase, EN and PL) now keep the black cinema bars on the left and right window edges, like the rest of the site. Before, the blurred header photo showed through at the edges.
+
 ## 2026-12-17 — Film pages: black side bars back, poster only
 
 - The black cinema bars on the left and right stay on film pages with artwork, like on every other page. The hero image runs underneath them.
