@@ -9,9 +9,9 @@ photo: "/assets/images/cinema/people/bratislav-vasilic.jpg"
 photo_alt: "Portrait of Bratislav Braca Vasilić, a smiling bearded man in a cream bucket hat and a blue and white striped shirt, photographed outdoors beside a river."
 photo_credit: "Photo: Kontakt Showcase & Conference Belgrade (conference delegate page)"
 photo_source_url: "https://www.kontakt.org.rs/delegates/bratislav-vasilic-braca-fakultet-dramskih-umetnosti-srbija/"
-image: "/assets/images/social/people/bratislav-vasilic.jpg"
+image: "/assets/images/social/people/bratislav-vasilic-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Bratislav Braca Vasilić: name, films (BitChamler) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/bratislav-vasilic-1.jpg"
     film: bitchamler

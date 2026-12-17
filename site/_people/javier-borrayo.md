@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/javier-borrayo.jpg"
 photo_alt: "Black and white portrait of Javier Borrayo, a man with swept-back dark hair, a short beard, round glasses and a black turtleneck, looking up and to the side."
 photo_credit: "Photo: Piaf Producciones team page"
 photo_source_url: "https://www.piafp.com/equipo/"
-image: "/assets/images/social/people/javier-borrayo.jpg"
+image: "/assets/images/social/people/javier-borrayo-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Javier Borrayo: name, films (Immutable Democracy and Immutable History) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/javier-borrayo-1.jpg"
     film: immutable-democracy

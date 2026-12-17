@@ -6,9 +6,9 @@ roles:
   - "Director"
   - "Screenwriter"
   - "Producer"
-image: "/assets/images/social/people/carlos-pocho-villaverde.jpg"
+image: "/assets/images/social/people/carlos-pocho-villaverde-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Carlos 'Pocho' Villaverde: name, films (Hotel Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/carlos-pocho-villaverde-1.jpg"
     film: hotel-bitcoin

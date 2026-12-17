@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/alexander-heil.jpg"
 photo_alt: "Portrait of Alexander Heil, a man with short platinum-blond hair and light stubble, in a cream crew-neck sweater, with tortoiseshell glasses hanging from a cord at his chest."
 photo_credit: "Photo: Analogg Studios about page"
 photo_source_url: "https://analoggstudios.com/about"
-image: "/assets/images/social/people/alexander-heil.jpg"
+image: "/assets/images/social/people/alexander-heil-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Alexander Heil: name, films (Lekker Feeling: A Bitcoin Ekasi Story) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/alexander-heil-1.jpg"
     film: lekker-feeling

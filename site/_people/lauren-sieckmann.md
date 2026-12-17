@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/lauren-sieckmann.jpg"
 photo_alt: "Portrait of Lauren Sieckmann, a smiling woman with long wavy brown hair, photographed outdoors."
 photo_credit: "Photo: Unbanked film website, filmmakers page"
 photo_source_url: "https://www.unbankedmovie.com/trailer"
-image: "/assets/images/social/people/lauren-sieckmann.jpg"
+image: "/assets/images/social/people/lauren-sieckmann-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Lauren Sieckmann: name, films (Unbanked) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/lauren-sieckmann-1.jpg"
     film: unbanked

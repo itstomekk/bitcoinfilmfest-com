@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/juan-pablo-mejia.jpg"
 photo_alt: "Portrait of Juan Pablo Mejía, smiling, in a white shirt."
 photo_credit: "Photo: Alfa Bitcoin / Alfa Markets mentoring page"
 photo_source_url: "https://alfamarkets.io/mentoria-juan-pablo-mejia"
-image: "/assets/images/social/people/juan-pablo-mejia.jpg"
+image: "/assets/images/social/people/juan-pablo-mejia-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Juan Pablo Mejía: name, films (Revolución Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/juan-pablo-mejia-1.jpg"
     film: revolucion-bitcoin

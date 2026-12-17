@@ -8,9 +8,9 @@ roles:
   - "Illustrator"
 website: "https://maxisclub.carrd.co/"
 x: "https://x.com/MaxisClub"
-image: "/assets/images/social/people/redy.jpg"
+image: "/assets/images/social/people/redy-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Redy: name, films (The Maxis Club Show) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/redy-1.jpg"
     film: the-maxis-club-show

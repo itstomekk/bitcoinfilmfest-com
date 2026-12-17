@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/paul-kemp.jpg"
 photo_alt: "Portrait of Paul Kemp, a smiling man with short light-brown hair, in a navy blazer and white shirt in front of a film-festival photo wall."
 photo_credit: "Photo: Paul Kemp Productions website (taken at the Bushwick Film Festival)"
 photo_source_url: "https://www.paulkempproductions.com/"
-image: "/assets/images/social/people/paul-kemp.jpg"
+image: "/assets/images/social/people/paul-kemp-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Paul Kemp: name, films (Searching for Satoshi) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/paul-kemp-1.jpg"
     film: searching-for-satoshi

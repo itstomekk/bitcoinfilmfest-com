@@ -13,9 +13,9 @@ photo: "/assets/images/cinema/people/drew-garcia.jpg"
 photo_alt: "Portrait of Drew Garcia, a bearded man in a navy blazer."
 photo_credit: "Photo: Ice Cream Entertainment (Drew Garcia's studio site)"
 photo_source_url: "https://www.icecreamentertainment.net/"
-image: "/assets/images/social/people/drew-garcia.jpg"
+image: "/assets/images/social/people/drew-garcia-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Drew Garcia: name, films (HodL) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/drew-garcia-1.jpg"
     film: hodl

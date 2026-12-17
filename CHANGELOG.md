@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Filmmaker share cards: new look for all 40 profiles
+
+- New link-preview cards (dark sea blue, cut-out portrait, strip of the filmmaker's own scenes) for all 40 filmmaker profiles, including John McManus and Terence Michael. The files are new names (`<slug>-t3.jpg`) so Telegram and X fetch them fresh.
+
 ## 2026-12-17 — John McManus and Terence Michael filmmaker profiles
 
 - Add filmmaker profiles and credited portraits for the STRANGE CURRENCIES collaborators.

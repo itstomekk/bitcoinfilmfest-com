@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/graham-elwood.jpg"
 photo_alt: "Portrait of Graham Elwood, a man with short dark hair graying at the temples and a dark top, speaking into a black handheld microphone against a dark blue stage background."
 photo_credit: "Photo: Graham Elwood official YouTube channel profile image"
 photo_source_url: "https://www.youtube.com/@grahamelwoodofficial"
-image: "/assets/images/social/people/graham-elwood.jpg"
+image: "/assets/images/social/people/graham-elwood-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Graham Elwood: name, his announced documentary Bitcoin Saves El Salvador and a strip of stills from his own El Salvador videos"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 bitcoin_angle: >
   Graham Elwood first heard about Bitcoin when Max Keiser was a guest on his
   show The Political Vigilante. After a trip to El Salvador, including Bitcoin
