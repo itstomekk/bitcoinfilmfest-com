@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Laissez Faire PL company page, with a logo
+
+- New community page `/cinema/companies/laissez-faire-pl/`: the Warsaw libertarian play-tank behind the Laissez Faire podcast (228 episodes, including the Bitcoin series Bujać! and Yellow Pill), the Laissez Fest meetups and the Laissez Faire United football team.
+- Company pages can now show an optional logo beside the title (`logo` and `logo_alt` in the page's front matter). Laissez Faire PL is the first to use it, with its own wordmark.
+
 ## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
 
 - Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.

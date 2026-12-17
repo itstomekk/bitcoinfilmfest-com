@@ -4,10 +4,17 @@ layout: default
 <article class="cinema-profile">
   <a class="cinema-back" href="{{ '/cinema/companies/' | relative_url }}">← All companies</a>
 
-  <header class="page-masthead">
-    <p class="page-context">{{ page.type }}{% if page.established %} · est. {{ page.established }}{% endif %}{% if page.status %} · {{ page.status | replace: '-', ' ' }}{% endif %}</p>
-    <h1>{{ page.title }}</h1>
-  </header>
+  <div class="cinema-profile-head">
+    {% if page.logo %}
+      <figure class="cinema-profile-portrait cinema-company-logo">
+        <img src="{{ page.logo | relative_url }}" alt="{{ page.logo_alt | default: page.title | escape }}" loading="eager">
+      </figure>
+    {% endif %}
+    <header class="page-masthead">
+      <p class="page-context">{{ page.type }}{% if page.established %} · est. {{ page.established }}{% endif %}{% if page.status %} · {{ page.status | replace: '-', ' ' }}{% endif %}</p>
+      <h1>{{ page.title }}</h1>
+    </header>
+  </div>
 
   <dl class="cinema-profile-meta">
     {% if page.founders and page.founders.size > 0 %}<dt>Founders</dt><dd>{{ page.founders | join: ", " }}</dd>{% endif %}
