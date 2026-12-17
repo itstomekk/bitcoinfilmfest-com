@@ -7,9 +7,9 @@ roles:
   - "Writer"
   - "Voice actor"
   - "Sound designer and editor"
-image: "/assets/images/social/people/uncle-chris.jpg"
+image: "/assets/images/social/people/uncle-chris-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Uncle Chris: name, films (Bitcoin and Friends) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/uncle-chris-1.jpg"
     film: bitcoin-and-friends

@@ -6,9 +6,9 @@ roles:
   - "Director"
   - "Editor"
 x: "https://x.com/DirectorHodl"
-image: "/assets/images/social/people/matt-hornick.jpg"
+image: "/assets/images/social/people/matt-hornick-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Matt Hornick: name, films (Hummingbird: The Bitcoin Jungle Story) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/matt-hornick-1.jpg"
     film: hummingbird-bitcoin-jungle

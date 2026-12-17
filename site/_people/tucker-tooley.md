@@ -6,9 +6,9 @@ roles:
   - "Director"
   - "Producer"
 website: "https://tooleyentertainment.com"
-image: "/assets/images/social/people/tucker-tooley.jpg"
+image: "/assets/images/social/people/tucker-tooley-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Tucker Tooley: name, films (Finding Satoshi) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/tucker-tooley-1.jpg"
     film: finding-satoshi

@@ -8,13 +8,13 @@ roles:
   - "Producer"
 website: "https://www.naeemmahmood.co.uk"
 x: "https://x.com/directornaeem"
-image: "/assets/images/social/people/naeem-mahmood.jpg"
+image: "/assets/images/social/people/naeem-mahmood-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Naeem Mahmood: name, films (Gods of Their Own Religion) and a strip of scenes from their work"
 photo: "/assets/images/cinema/people/naeem-mahmood.jpg"
 photo_alt: "Portrait of Naeem Mahmood, smiling in a flat cap and patterned blazer, beside the Gods of Their Own Religion poster."
 photo_credit: "Photo: naeemmahmood.co.uk"
 photo_source_url: "https://www.naeemmahmood.co.uk/news"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/naeem-mahmood-1.jpg"
     film: gods-of-their-own-religion

@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/tomasz-agencki.jpg"
 photo_alt: "Portrait of Tomasz Agencki, a man with short tousled light-brown hair and stubble in a dark blue denim shirt, arms crossed, on a plain light background."
 photo_credit: "Photo: Tomasz Agencki's own website (tomaszagencki.com)"
 photo_source_url: "https://tomaszagencki.com/"
-image: "/assets/images/social/people/tomasz-agencki.jpg"
+image: "/assets/images/social/people/tomasz-agencki-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Tomasz Agencki: name, films (Menger. Notes on the Margin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/tomasz-agencki-1.jpg"
     film: menger-notes-on-the-margin

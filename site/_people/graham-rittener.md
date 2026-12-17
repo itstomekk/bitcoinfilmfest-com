@@ -8,9 +8,9 @@ photo: "/assets/images/cinema/people/graham-rittener.jpg"
 photo_alt: "Portrait of Graham Rittener, a smiling man with a shaved head and short stubble beard, wearing a rust-coloured linen shirt in front of a plain light wall."
 photo_credit: "Photo: Adopting Bitcoin 2022 speaker page (pretalx)"
 photo_source_url: "https://pretalx.com/adopting-bitcoin-2022/speaker/T9CLFT/"
-image: "/assets/images/social/people/graham-rittener.jpg"
+image: "/assets/images/social/people/graham-rittener-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Graham Rittener: name, films (Dare to Dream: A Story From El Salvador) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/graham-rittener-1.jpg"
     film: dare-to-dream-el-salvador

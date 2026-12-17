@@ -7,9 +7,9 @@ roles:
   - "Designer"
 website: "https://pedromvpg.com/"
 x: "https://x.com/pedromvpg"
-image: "/assets/images/social/people/pedro-anatomy-of-bitcoin.jpg"
+image: "/assets/images/social/people/pedro-anatomy-of-bitcoin-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Pedro: name, films (Anatomy of Bitcoin) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/pedro-anatomy-of-bitcoin-1.jpg"
     film: anatomy-of-bitcoin

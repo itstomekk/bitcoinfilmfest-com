@@ -11,9 +11,9 @@ photo: "/assets/images/cinema/people/aubrey-strobel.jpg"
 photo_alt: "Portrait of Aubrey Strobel, a smiling woman with long, wavy light-brown hair, in a black ribbed turtleneck against a plain light background."
 photo_credit: "Photo: Halcyon team page"
 photo_source_url: "https://www.halcyonpr.xyz/team"
-image: "/assets/images/social/people/aubrey-strobel.jpg"
+image: "/assets/images/social/people/aubrey-strobel-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Aubrey Strobel: name, films (Lekker Feeling: A Bitcoin Ekasi Story) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/aubrey-strobel-1.jpg"
     film: lekker-feeling

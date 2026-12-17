@@ -10,6 +10,8 @@ photo: "/assets/images/cinema/people/john-mcmanus.jpg"
 photo_alt: "Portrait of John McManus by the water."
 photo_credit: "Photo: Knox Garvin"
 photo_source_url: "https://johnmcmanus.net/about"
+image: "/assets/images/social/people/john-mcmanus-t3.jpg"
+image_alt: "Bitcoin FilmFest share card for John McManus: name, film (STRANGE CURRENCIES) and a strip of scenes from their work"
 last_modified_at: 2026-12-17
 bitcoin_angle: >
   McManus co-founded Ordain, a marketplace where patrons can commission films and pay in bitcoin over Lightning. Ordain worked with Bitcoin FilmFest and MoneroKon on the Future of Money AI Film Contest at BFF’26, where McManus ran an AI filmmaking workshop.

@@ -12,9 +12,9 @@ photo: "/assets/images/cinema/people/cullen-hoback.jpg"
 photo_alt: "Portrait of Cullen Hoback, a man with short curly dark-brown hair and light stubble, in a grey jacket and a light-blue striped shirt, looking up and to the side."
 photo_credit: "Photo: Hyrax Films website (hyraxfilms.com)"
 photo_source_url: "https://www.hyraxfilms.com/"
-image: "/assets/images/social/people/cullen-hoback.jpg"
+image: "/assets/images/social/people/cullen-hoback-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Cullen Hoback: name, films (Money Electric: The Bitcoin Mystery) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/cullen-hoback-1.jpg"
     film: money-electric-the-bitcoin-mystery

@@ -6,9 +6,9 @@ roles:
   - "Animator"
   - "Producer"
   - "Voice actor"
-image: "/assets/images/social/people/jake-witzky.jpg"
+image: "/assets/images/social/people/jake-witzky-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Jake Witzky: name, films (Bitcoin and Friends) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/jake-witzky-1.jpg"
     film: bitcoin-and-friends

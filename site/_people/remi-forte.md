@@ -10,9 +10,9 @@ photo: "/assets/images/cinema/people/remi-forte.jpg"
 photo_alt: "Portrait of Rémi Forte, a man with short dark hair, light stubble and thin round glasses, in a navy knit sweater."
 photo_credit: "Photo: Free Cities Podcast episode page, Rémi Forte | Bitcoin Origins, CBDCs & Social Credit Scoring"
 photo_source_url: "https://free-cities.org/remi-forte-bitcoin-origins-cbdcs-social-credit-scoring"
-image: "/assets/images/social/people/remi-forte.jpg"
+image: "/assets/images/social/people/remi-forte-t3.jpg"
 image_alt: "Bitcoin FilmFest share card for Rémi Forte: name, films (The Satoshi Mystery) and a strip of scenes from their work"
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 scenes:
   - path: "/assets/images/cinema/people/scenes/remi-forte-1.jpg"
     film: the-satoshi-mystery
