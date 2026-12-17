@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — Film pages: black side bars back, poster only
+
+- The black cinema bars on the left and right stay on film pages with artwork, like on every other page. The hero image runs underneath them.
+- Under the poster in the hero there is no caption or "Poster source" link any more, and the poster is larger. The poster credit and source link moved to the facts list lower on the page.
+
 ## 2026-12-17 — Filmmaker share cards: new look for all 40 profiles
 
 - New link-preview cards (dark sea blue, cut-out portrait, strip of the filmmaker's own scenes) for all 40 filmmaker profiles, including John McManus and Terence Michael. The files are new names (`<slug>-t3.jpg`) so Telegram and X fetch them fresh.
