@@ -6647,6 +6647,11 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
 .screen-canvas:has(.cinema-profile--hero) .cinema-sprocket {
   display: none;
 }
+/* The fixed room frame (body::before) paints black side borders over the page;
+   drop them here so the artwork really reaches both edges of the window. */
+body:has(.cinema-profile--hero)::before {
+  border-inline-width: 0;
+}
 
 .cinema-profile--hero {
   --hero-inset: calc(var(--frame-side) + clamp(0.5rem, 5vw, 5.5rem));
