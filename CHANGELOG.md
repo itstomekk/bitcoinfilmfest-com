@@ -7,6 +7,10 @@ Short, human-readable record of public website changes. One dated entry is requi
 - New community page `/cinema/companies/laissez-faire-pl/`: the Warsaw libertarian play-tank behind the Laissez Faire podcast (228 episodes, including the Bitcoin series Bujać! and Yellow Pill), the Laissez Fest meetups and the Laissez Faire United football team.
 - Company pages can now show an optional logo beside the title (`logo` and `logo_alt` in the page's front matter). Laissez Faire PL is the first to use it, with its own wordmark.
 
+## 2026-12-16 — Parallel Space: teaser embed from the Bitcoin FilmFest YouTube channel
+
+- The film page now plays the longer 2024 teaser (about 5 minutes) from the festival's own YouTube channel. The shorter 2026 CinePunkt teaser on Vimeo stays linked under official links.
+
 ## 2026-12-16 — Filmmaker profiles: posters, scenes and photos
 
 - Each profile now shows its films as poster cards (poster, title, year and the person's role) instead of small thumbnail rows.

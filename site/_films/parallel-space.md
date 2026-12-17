@@ -27,7 +27,7 @@ bitcoin_angle: >
   cryptography appear as tools for living outside institutional control rather
   than as a topic of their own.
 platform: null
-trailer: "https://vimeo.com/1188247965"
+trailer: "https://www.youtube.com/watch?v=JJjYBDiMzDE"
 awards:
   - "DOCXS Consultancy Award, DocsBarcelona Pro 2026 (13 May 2026)"
   - "HBO Award, East Doc Platform 2025"
@@ -36,7 +36,9 @@ screenings:
 official_links:
   - label: "CinePunkt project page"
     url: "https://cinepunkt.site/paralell-space/"
-  - label: "Parallel Space teaser (Vimeo, CinePunkt)"
+  - label: "Parallel Space teaser (YouTube, Bitcoin FilmFest, 2024 cut)"
+    url: "https://www.youtube.com/watch?v=JJjYBDiMzDE"
+  - label: "Parallel Space teaser (Vimeo, CinePunkt, 2026 cut)"
     url: "https://vimeo.com/1188247965"
   - label: "Slovak Film Institute"
     url: "https://sfu.sk/en/films/parallel-space/"
@@ -51,6 +53,8 @@ sources:
     url: "https://businessdoceurope.com/docsbarcelona-industry-2026-and-the-winners-are"
   - label: "Slovak Film Institute: Parallel Space"
     url: "https://sfu.sk/en/films/parallel-space/"
+  - label: "Parallel Space teaser (YouTube, Bitcoin FilmFest channel, uploaded 16 December 2026)"
+    url: "https://www.youtube.com/watch?v=JJjYBDiMzDE"
   - label: "Parallel Space teaser (Vimeo, uploaded 30 April 2026)"
     url: "https://vimeo.com/1188247965"
 poster: "/assets/images/cinema/films/parallel-space-title-card.jpg"
