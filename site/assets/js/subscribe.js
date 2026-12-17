@@ -33,9 +33,13 @@
         }
       }
 
+      // Tell the Worker which page the signup came from (stored as `page`, path only, no address data).
+      var payload = new FormData(form);
+      payload.append('page', window.location.pathname);
+
       fetch(form.action, {
         method: 'POST',
-        body: new FormData(form),
+        body: payload,
         headers: { Accept: 'application/json' }
       })
         .then(function (response) {
