@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-17 — $BLEEP: Season 1 player, research and artwork
+
+- The `$BLEEP` page is rewritten from primary sources: a retro sci-fi animated series by Fzero (Ninefold), Season 1 released on Rumble and Nostr from May to September 2026, screened at Bitfest Manchester, with the Season 2 world premiere announced for BFF'27. The old placeholder text about an "anthology TV series" is gone.
+- New "Watch here: Season 1" block: all 11 transmissions play in one full-screen-width player, with a filmstrip switcher, previous/next buttons and a Rumble link. Any series page can use it through an `episodes:` list in its front matter (`_includes/film-episodes.html`, `assets/js/episode-player.js`). Without JavaScript every card links to the episode on Rumble.
+- Official key art replaces the generated title card; eight stills from the episodes, the Season 2 artwork and episode cards added.
+
 ## 2026-12-17 — Signup form records which page it was used on
 
 - The footer newsletter form now sends the path of the page it was submitted from (for example `/27/`) together with the e-mail. The signup service stores only that path, so the festival can see which pages bring in subscribers. No change to what visitors see.

@@ -69,6 +69,8 @@ layout: default
     </section>
   {% endif %}
 
+  {% if page.episodes and page.episodes.size > 0 %}{% include film-episodes.html %}{% endif %}
+
   {% if page.stills and page.stills.size > 0 %}
     <section class="cinema-stills">
       <p class="section-label">Stills</p>

@@ -1,0 +1,94 @@
+/* Episode player for series pages (_includes/film-episodes.html).
+   Click delegation on document, so it keeps working after main.js swaps the page
+   in place. Without this script every episode card is a plain link to its host. */
+(function () {
+  'use strict';
+
+  function cards(player) {
+    return Array.prototype.slice.call(player.querySelectorAll('[data-episode-embed]'));
+  }
+
+  function current(player) {
+    var list = cards(player);
+    for (var i = 0; i < list.length; i += 1) {
+      if (list[i].getAttribute('aria-current') === 'true') return i;
+    }
+    return 0;
+  }
+
+  function setText(player, selector, value) {
+    var node = player.querySelector(selector);
+    if (node) node.textContent = value || '';
+  }
+
+  function play(player, index, autoplay) {
+    var list = cards(player);
+    if (!list.length) return;
+    index = Math.max(0, Math.min(list.length - 1, index));
+    var card = list[index];
+    var frame = player.querySelector('[data-episode-frame]');
+    if (!frame) return;
+
+    var src = card.getAttribute('data-episode-embed');
+    if (autoplay) src += (src.indexOf('?') === -1 ? '?' : '&') + 'autoplay=2';
+    frame.setAttribute('src', src);
+    frame.setAttribute('title', (frame.getAttribute('data-episode-series') || 'Episode') + ', transmission ' +
+      card.getAttribute('data-episode-number') + ': ' + card.getAttribute('data-episode-name'));
+
+    list.forEach(function (item) { item.removeAttribute('aria-current'); });
+    card.setAttribute('aria-current', 'true');
+
+    setText(player, '[data-episode-meta]', card.getAttribute('data-episode-meta'));
+    setText(player, '[data-episode-title]', card.getAttribute('data-episode-name'));
+    setText(player, '[data-episode-logline]', card.getAttribute('data-episode-logline'));
+    var host = player.querySelector('[data-episode-host]');
+    if (host) host.setAttribute('href', card.getAttribute('href'));
+
+    updateSteps(player, index, list.length);
+    card.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+  }
+
+  function updateSteps(player, index, total) {
+    var steps = player.querySelectorAll('[data-episode-step]');
+    Array.prototype.forEach.call(steps, function (button) {
+      var dir = Number(button.getAttribute('data-episode-step'));
+      button.hidden = false;
+      button.disabled = (dir < 0 && index === 0) || (dir > 0 && index === total - 1);
+    });
+  }
+
+  function init() {
+    var players = document.querySelectorAll('[data-episode-player]');
+    Array.prototype.forEach.call(players, function (player) {
+      updateSteps(player, current(player), cards(player).length);
+    });
+  }
+
+  document.addEventListener('click', function (event) {
+    var player = event.target.closest('[data-episode-player]');
+    if (!player) return;
+
+    var step = event.target.closest('[data-episode-step]');
+    if (step) {
+      play(player, current(player) + Number(step.getAttribute('data-episode-step')), true);
+      return;
+    }
+
+    var card = event.target.closest('[data-episode-embed]');
+    if (!card) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    play(player, cards(player).indexOf(card), true);
+    var screen = player.querySelector('.cinema-episodes-screen');
+    if (screen && screen.getBoundingClientRect().top < 0) {
+      screen.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
+  });
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+  document.addEventListener('bff:pagechange', init);
+})();
