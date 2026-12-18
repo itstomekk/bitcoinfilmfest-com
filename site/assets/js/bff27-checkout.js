@@ -21,7 +21,6 @@
   // ?code=PLEBS21 in the page link pre-fills the discount code. The server sets every price.
   var urlCode = '';
   try { urlCode = (new URLSearchParams(location.search).get('code') || '').trim().toUpperCase().slice(0, 32); } catch (e) {}
-  var last = { qty: '1', email: '', npub: '', code: urlCode };
 
   function el(tag, attrs, children) {
     var node = document.createElement(tag);
@@ -109,7 +108,7 @@
 
   // fetch() with a hard time limit. A request that never answers (blocked or filtered
   // domain, bad connection) used to leave the page on "Checking checkout…" forever.
-  function fetchLimited(url, options, ms) {
+  function fetchJson(url, options, ms) {
     return new Promise(function (resolve, reject) {
       var done = false, ctrl = typeof AbortController === 'function' ? new AbortController() : null;
       var timer = setTimeout(function () {
@@ -120,7 +119,8 @@
       }, ms);
       var opts = options ? Object.assign({}, options) : {};
       if (ctrl) opts.signal = ctrl.signal;
-      fetch(url, opts).then(function (r) { if (done) return; done = true; clearTimeout(timer); resolve(r); },
+      fetch(url, opts).then(function (r) { return r.json().then(function (data) { return { status: r.status, ok: r.ok, data: data }; }); })
+        .then(function (r) { if (done) return; done = true; clearTimeout(timer); resolve(r); },
         function (e) { if (done) return; done = true; clearTimeout(timer); reject(e); });
     });
   }
@@ -130,9 +130,9 @@
   function loadType(attempt) {
     if (loading) return;
     loading = true;
-    fetchLimited(api + '/api/types', null, 10000).then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); }).then(function (data) {
+    fetchJson(api + '/api/types', null, 10000).then(function (r) { if (!r.ok) throw new Error('http'); return r.data; }).then(function (data) {
       loading = false;
-      type = (data.types || [])[0] || null;
+      type = (data.types || []).find(function (t) { return t.id === 'early-bird'; }) || null;
       if (!type) { track('types-empty'); setButtons('Checkout unavailable', false); return; }
       if (!type.onSale) { setButtons(type.remaining === 0 ? 'Sold out' : 'Sales closed', false); return; }
       type.lightningAddress = data.lightningAddress;
@@ -165,7 +165,7 @@
   }
 
   function openDialog() {
-    if (!type) return;
+    if (!type || !type.onSale || (dialog && dialog.open)) return;
     if (!dialog) {
       dialog = el('dialog', { 'class': 'bff27-checkout', 'aria-labelledby': 'bff27-checkout-title' }, [
         el('button', { type: 'button', 'class': 'bff27-checkout-close', 'aria-label': 'Close', text: '×' }),
@@ -177,12 +177,57 @@
       dialog.addEventListener('cancel', function () { clearTimeout(pollTimer); });
       document.body.appendChild(dialog);
     }
-    showForm();
+    showEmail();
     dialog.showModal();
     dialog.querySelector('#bff27-contact').focus();
   }
 
-  function showForm(error) {
+  function newCheckoutId() {
+    return Array.from(crypto.getRandomValues(new Uint8Array(16)), function (n) {
+      return n.toString(16).padStart(2, '0');
+    }).join('');
+  }
+
+  function showEmail() {
+    var id = null, lastEmail = '';
+    var contact = el('input', { name: 'email', id: 'bff27-contact', type: 'email', required: 'required', autocomplete: 'email',
+      inputmode: 'email', placeholder: 'you@example.com', maxlength: '254' });
+    var honey = el('input', { name: 'website', type: 'text', hidden: 'hidden', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
+    var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Get your pass' });
+    var error = el('p', { 'class': 'bff27-checkout-error', role: 'alert' });
+    var form = el('form', { 'class': 'bff27-checkout-form' }, [
+      el('p', { 'class': 'bff27-checkout-note', text: 'Step 1 of 2' }),
+      el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact, honey,
+      el('p', { 'class': 'bff27-checkout-note', text: 'We e-mail your ticket after payment.' }),
+      el('p', {}, [el('a', { href: 'ticket-terms/', text: 'Terms, refunds and privacy' })]),
+      error, submit
+    ]);
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (submit.disabled) return;
+      var email = contact.value.trim();
+      if (!id || lastEmail !== email) { id = newCheckoutId(); lastEmail = email; }
+      submit.disabled = true; contact.readOnly = true;
+      error.textContent = '';
+      submit.textContent = 'Saving e-mail…';
+      fetchJson(api + '/api/leads', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ checkoutId: id, email: email, website: honey.value }) }, 10000)
+        .then(function (r) {
+          if (!dialog.open || !form.isConnected) return;
+          if (r.status !== 201 || !r.data.ok) throw new Error(r.data.error || 'Could not save your e-mail. Try again.');
+          showPayment(id);
+        }).catch(function (e) {
+          if (!dialog.open || !form.isConnected) return;
+          error.textContent = e && e.message && !/timeout|JSON|network|fetch/i.test(e.message)
+            ? e.message : 'Could not save your e-mail. Try again.';
+          submit.disabled = false; contact.readOnly = false;
+          submit.textContent = 'Get your pass';
+        });
+    });
+    show([form]);
+  }
+
+  function showPayment(checkoutId) {
     var unit = type.priceSats;
     var qty = el('select', { name: 'qty', id: 'bff27-qty' }, [1, 2, 3, 4].map(function (n) {
       return el('option', { value: String(n), text: n + (n === 1 ? ' ticket' : ' tickets') + ' · ' + sats(n * unit) });
@@ -193,8 +238,6 @@
         o.textContent = n + (n === 1 ? ' ticket' : ' tickets') + ' · ' + sats(n * unit);
       });
     }
-    var contact = el('input', { name: 'email', id: 'bff27-contact', type: 'email', required: 'required', autocomplete: 'email',
-      inputmode: 'email', placeholder: 'you@example.com', maxlength: '254' });
     var npub = el('input', { name: 'npub', id: 'bff27-npub', type: 'text', autocomplete: 'off', spellcheck: 'false',
       placeholder: 'npub1…', maxlength: '80' });
     var code = el('input', { name: 'code', id: 'bff27-code', type: 'text', autocomplete: 'off', spellcheck: 'false',
@@ -204,8 +247,8 @@
       el('summary', { text: 'Have a code?' }),
       el('label', { 'for': 'bff27-code', text: 'Discount code' }), code, codeNote
     ]);
-    qty.value = last.qty; contact.value = last.email; npub.value = last.npub; code.value = last.code;
-    if (code.value) codeBox.open = true;
+    // Discount codes are switched off in the dialog for now: the box is not shown and a ?code= link is ignored.
+    // To bring them back, add codeBox to the form below and set code.value = urlCode.
     var checkTimer = null, checkSeq = 0, verifiedCode = '';
     function checkCode() {
       clearTimeout(checkTimer);
@@ -215,9 +258,9 @@
       if (!value) { unit = type.priceSats; relabel(); codeNote.textContent = ''; return; }
       checkTimer = setTimeout(function () {
         codeNote.textContent = 'Checking code…';
-        fetch(api + '/api/codes/check', { method: 'POST', headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ type: type.id, qty: Number(qty.value), code: value }) })
-          .then(function (r) { return r.json(); })
+        fetchJson(api + '/api/codes/check', { method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ type: type.id, qty: Number(qty.value), code: value }) }, 10000)
+          .then(function (r) { return r.data; })
           .then(function (res) {
             if (seq !== checkSeq) return;
             unit = res.ok ? res.unitSats : type.priceSats;
@@ -234,43 +277,65 @@
     qty.addEventListener('change', function () { if (code.value.trim()) checkCode(); });
     if (code.value) checkCode();
     var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Get Lightning invoice' });
-    var formError = el('p', { 'class': 'bff27-checkout-error', role: 'alert', text: error || '' });
+    var formError = el('p', { 'class': 'bff27-checkout-error', role: 'alert' });
+    var manual = el('button', { type: 'button', 'class': 'bff27-btn bff27-btn--ghost', text: 'See pay-by-hand options' });
+    var manualRow = el('div', { hidden: 'hidden' }, [manual]);
+    manual.addEventListener('click', function () {
+      close();
+      var details = document.getElementById('bff27-manual-pay');
+      if (details) { details.open = true; details.querySelector('summary').focus(); details.scrollIntoView({ block: 'center' }); }
+    });
     var form = el('form', { 'class': 'bff27-checkout-form' }, [
+      el('p', { 'class': 'bff27-checkout-note', text: 'Step 2 of 2 · Pay with Lightning' }),
       el('label', { 'for': 'bff27-qty', text: 'How many' }), qty,
-      el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact,
       el('label', { 'for': 'bff27-npub', text: 'npub (optional)' }), npub,
-      codeBox,
-      el('p', { 'class': 'bff27-checkout-note', text: 'We collect your e-mail to contact you about your ticket. Order details, including your e-mail, are shared with the festival team through Telegram. A provided npub is used to send a Nostr DM. After payment we e-mail you the link to your ticket; save it here too.' }),
-      el('p', {}, [el('a', { href: 'ticket-terms/', text: 'Ticket terms, refunds and privacy' })]),
-      formError,
-      submit
+      formError, manualRow, submit
     ]);
+    function active() { return dialog.open && form.isConnected; }
+    function busy(value) {
+      submit.disabled = qty.disabled = value;
+      code.readOnly = npub.readOnly = value;
+      submit.textContent = value ? 'Creating invoice…' : 'Get Lightning invoice';
+    }
+    function invoiceFailed(message) {
+      track('order-fail-error');
+      openManualPay(); manualRow.hidden = false;
+      formError.textContent = message + ' Your e-mail is saved. If you already paid, don’t pay again.';
+      busy(false);
+    }
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      last = { qty: qty.value, email: contact.value.trim(), npub: npub.value.trim(), code: code.value.trim() };
-      if (last.code && last.code !== verifiedCode) { formError.textContent = 'Check the code before ordering, or remove it to continue without a code.'; return; }
-      var payload = { type: type.id, qty: Number(qty.value), email: last.email };
-      if (last.npub) payload.npub = last.npub;
-      if (last.code) payload.code = last.code;
-      submit.disabled = true;
-      submit.textContent = 'Creating invoice…';
-      fetchLimited(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) }, 25000)
-        .then(function (r) { if (r.status >= 500) throw new Error('unavailable'); return r.json(); })
-        .then(function (order) {
-          if (!order.ok) { track('order-rejected'); showForm(order.error || 'Something went wrong. Try again.'); return; }
+      if (submit.disabled) return;
+      var npubValue = npub.value.trim(), codeValue = code.value.trim();
+      if (codeValue && codeValue !== verifiedCode) { formError.textContent = 'Check the code before ordering, or remove it to continue without a code.'; return; }
+      var payload = { type: type.id, qty: Number(qty.value), checkoutId: checkoutId };
+      if (npubValue) payload.npub = npubValue;
+      if (codeValue) payload.code = codeValue;
+      var expectedAmount = Number(unit) * payload.qty;
+      formError.textContent = '';
+      manualRow.hidden = true;
+      busy(true);
+      fetchJson(api + '/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) }, 25000)
+        .then(function (r) {
+          if (!active()) return;
+          var order = r.data;
+          if (r.status >= 500) { invoiceFailed('Could not create a Lightning invoice. Try again shortly or pay by hand.'); return; }
+          if (!order.ok) { track('order-rejected'); formError.textContent = order.error || 'Something went wrong. Try again.'; busy(false); return; }
+          if (codeValue && Number(order.amountSats) !== expectedAmount) { formError.textContent = 'The code price could not be confirmed. Do not pay; contact hello@bitcoinfilmfest.com.'; busy(false); return; }
+          if (!safeTicketUrl(order.ticketUrl)) { formError.textContent = 'Could not create a safe ticket link. Please write to hello@bitcoinfilmfest.com before paying.'; busy(false); return; }
           track('order-created');
-          if (last.code && Number(order.amountSats) !== Number(unit) * Number(qty.value)) { showForm('The code price could not be confirmed. Do not pay; contact hello@bitcoinfilmfest.com.'); return; }
           showInvoice(order);
         })
-        .catch(function (e) { track('order-fail-' + (e && e.message === 'timeout' ? 'timeout' : 'error')); openManualPay(); showForm('Checkout is having trouble. Try again shortly, or pay by hand: send the price to the Lightning address bitcoinfilmfest@getalby.com (the on-chain address is in the "Pay by hand" box on the page), then e-mail hello@bitcoinfilmfest.com with the time of payment and the address for your ticket.'); });
+        .catch(function () {
+          if (active()) invoiceFailed('Could not check whether the invoice was created. Try again without changing your order details, or pay by hand.');
+        });
     });
     show([form]);
-    if (dialog.open) contact.focus();
+    qty.focus();
   }
 
   function showInvoice(order) {
     var ticketUrl = safeTicketUrl(order.ticketUrl);
-    if (!ticketUrl) { showForm('Could not create a safe ticket link. Please write to hello@bitcoinfilmfest.com before paying.'); return; }
     var copy = el('button', { type: 'button', 'class': 'bff27-btn bff27-btn--ghost', text: 'Copy invoice' });
     var invoice = el('input', { id: 'bff27-invoice', readonly: 'readonly', value: order.paymentRequest });
     copy.addEventListener('click', function () {
@@ -289,9 +354,8 @@
       ]),
       status,
       el('p', {}, [el('a', { href: ticketUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Save your ticket page now' })]),
-      el('p', { 'class': 'bff27-checkout-note', text: 'Bookmark this private link before paying. Use it to return if you close this window.' })
+      el('p', { 'class': 'bff27-checkout-note', text: 'Bookmark this private link before paying. If you close this window, use it to check payment. We also e-mail your ticket once payment is confirmed.' })
     ]);
-    remember(order.ticketUrl);
     status.focus();
     poll(order, status);
   }
@@ -304,11 +368,12 @@
       return;
     }
     pollTimer = setTimeout(function () {
-      fetch(api + '/api/orders/' + order.orderId).then(function (r) { return r.json(); }).then(function (o) {
+      fetchJson(api + '/api/orders/' + order.orderId, null, 10000).then(function (r) { return r.data; }).then(function (o) {
+        if (!dialog.open || !status.isConnected) return;
         if (o.status === 'paid') showTickets(o);
-        else if (o.status === 'expired') showForm('The invoice has expired. If you paid, contact hello@bitcoinfilmfest.com for help.');
+        else if (o.status === 'expired') status.textContent = 'The invoice has expired. Do not pay it. If you paid, open your ticket page or contact hello@bitcoinfilmfest.com.';
         else poll(order, status);
-      }).catch(function () { status.textContent = 'Checking…'; poll(order, status); });
+      }).catch(function () { if (dialog.open && status.isConnected) { status.textContent = 'Checking…'; poll(order, status); } });
     }, 2500);
   }
 
@@ -327,6 +392,7 @@
     else nodes.push(el('p', { role: 'alert', text: 'Ticket link unavailable. Contact hello@bitcoinfilmfest.com for help.' }));
     nodes.push(el('p', { 'class': 'bff27-checkout-note', text: 'Bookmark that page and show the QR code at the door. Keep the link private.' }));
     show(nodes);
+    remember(ticketUrl);
     paidStatus.focus();
   }
 

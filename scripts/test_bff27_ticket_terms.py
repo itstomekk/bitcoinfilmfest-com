@@ -13,7 +13,9 @@ class TicketTermsTests(unittest.TestCase):
                        'attendee list', 'cancellation or rescheduling', 'sats',
                        'mandatory consumer rights', 'event information', 'Telegram',
                        'hello@bitcoinfilmfest.com', 'Lightning invoice description',
-                       'anyone you share the invoice with'):
+                       'anyone you share the invoice with', 'even if you do not buy a pass',
+                       'deletion after 30 days', 'Invoices and orders are recorded separately',
+                       'do not send reminders about unfinished checkouts'):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, text)
         self.assertNotIn('sent by e-mail', text)
@@ -29,7 +31,7 @@ class TicketTermsTests(unittest.TestCase):
         page = (ROOT / 'site' / '27.md').read_text(encoding='utf-8')
         terms = (ROOT / 'site' / '27-ticket-terms.md').read_text(encoding='utf-8')
         self.assertNotIn('e-mail delivery is not available', js)
-        self.assertIn('we e-mail you the link to your ticket', js.lower())
+        self.assertIn('we e-mail your ticket after payment', js.lower())
         self.assertIn('we also e-mail it to you after payment', page)
         self.assertIn('we e-mail you the link to your private ticket page', terms)
 

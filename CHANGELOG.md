@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-18 — Email-first BFF’27 checkout
+
+- The ticket checkout now asks for the e-mail first (button “Get your pass”, “Step 1 of 2”), saves it, and only then shows quantity, npub and “Get Lightning invoice”. Saving an e-mail does not hold a pass, send reminders or add anyone to the mailing list. The first screen says “We e-mail your ticket after payment.” and links “Terms, refunds and privacy”; the ticket terms page explains what is saved and for how long. The discount-code box is hidden for now.
+
 ## 2026-12-17 — Four new Cinema organization and venue profiles
 
 - Added Filmweb, ARTE, Kinoteka and Kino Amondo to `/cinema/companies/`, with public sources for their festival connections. Cinema profiles now identify their subject in structured data, with cinema venues marked as movie theaters. Refreshed the route inventory from the production build. Kinoteka now has a full-width header photo of its columned entrance in the Palace of Culture and Science (Basia Łabaj, CC BY-SA 4.0, credited on the page), Kino Amondo has a header photo of its night-time neon front (from the venue's own website, credited on the page), and Kinoteka adds a photo of its red screening-room seats (Panek, CC BY 3.0). ARTE shows its wordmark. Company pages can now carry an optional header photo with a credit line.
