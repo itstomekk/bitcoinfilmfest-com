@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-17",
   "summary": {
-    "generated_routes": 225,
-    "public_indexable_routes": 185,
+    "generated_routes": 268,
+    "public_indexable_routes": 228,
     "shared_core_pages": 21,
     "film_profiles": 78,
-    "company_profiles": 7,
-    "people_profiles": 10,
+    "company_profiles": 19,
+    "people_profiles": 41,
     "newsletter_pages": 0,
     "reel_pages": 30,
     "press_room_pages": 34,
@@ -18,9 +18,9 @@
     "excluded_or_separate": 4
   },
   "count_notes": [
-    "Generated routes = 21 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 7 company profiles + 10 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 225.",
-    "Public/indexable routes = 185; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 185 pages plus 2 PDFs (187 entries).",
-    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-14 production-config build."
+    "Generated routes = 21 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 19 company profiles + 41 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 268.",
+    "Public/indexable routes = 228; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 228 pages plus 2 PDFs (230 entries).",
+    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-17 production-config build."
   ],
   "categories": [
     {
@@ -71,9 +71,9 @@
       "name": "Cinema profiles",
       "status": "current",
       "pages": [
-        {"route": "/cinema/films/<slug>/", "title": "64 film profiles", "source": "site/_films/", "status": "implemented", "count": 64},
-        {"route": "/cinema/companies/<slug>/", "title": "7 company profiles", "source": "site/_companies/", "status": "implemented", "count": 7},
-        {"route": "/cinema/people/<slug>/", "title": "10 filmmaker profiles", "source": "site/_people/", "status": "implemented", "count": 10}
+        {"route": "/cinema/films/<slug>/", "title": "78 film profiles", "source": "site/_films/", "status": "implemented", "count": 78},
+        {"route": "/cinema/companies/<slug>/", "title": "19 company profiles", "source": "site/_companies/", "status": "implemented", "count": 19},
+        {"route": "/cinema/people/<slug>/", "title": "41 filmmaker profiles", "source": "site/_people/", "status": "implemented", "count": 41}
       ]
     },
     {
