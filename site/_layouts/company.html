@@ -1,8 +1,20 @@
 ---
 layout: default
 ---
-<article class="cinema-profile">
+<article class="cinema-profile{% if page.header_image %} cinema-profile--hero cinema-profile--venue{% endif %}">
+  {% if page.header_image %}
+    <header class="cinema-venue-hero" style="background-image: url('{{ page.header_image | relative_url }}');" role="img" aria-label="{{ page.header_alt | default: page.title | escape }}">
+      <div class="cinema-venue-hero-shade"></div>
+      <a class="cinema-hero-back" href="{{ '/cinema/companies/' | relative_url }}">← all companies</a>
+      <div class="cinema-venue-hero-inner">
+        <p class="cinema-hero-type">{{ page.type }}{% if page.established %} · est. {{ page.established }}{% endif %}</p>
+        <h1 class="cinema-hero-title">{{ page.title }}</h1>
+      </div>
+    </header>
+  {% else %}
   <a class="cinema-back" href="{{ '/cinema/companies/' | relative_url }}">← All companies</a>
+
+  {% endif %}
 
   <div class="cinema-profile-head">
     {% if page.logo %}
@@ -10,10 +22,12 @@ layout: default
         <img src="{{ page.logo | relative_url }}" alt="{{ page.logo_alt | default: page.title | escape }}" loading="eager">
       </figure>
     {% endif %}
+    {% unless page.header_image %}
     <header class="page-masthead">
       <p class="page-context">{{ page.type }}{% if page.established %} · est. {{ page.established }}{% endif %}{% if page.status %} · {{ page.status | replace: '-', ' ' }}{% endif %}</p>
       <h1>{{ page.title }}</h1>
     </header>
+    {% endunless %}
   </div>
 
   <dl class="cinema-profile-meta">
@@ -49,6 +63,10 @@ layout: default
   {% endif %}
 
   {{ content }}
+
+  {% if page.header_image %}
+    <p class="cinema-photo-credit">Photo: {{ page.header_credit }}</p>
+  {% endif %}
 
   {% if page.sources and page.sources.size > 0 %}
     <p class="section-label">Sources</p>

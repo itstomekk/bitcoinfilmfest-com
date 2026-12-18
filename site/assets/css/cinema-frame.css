@@ -6080,6 +6080,8 @@ button.bff27-btn:disabled { cursor:not-allowed; }
   margin: 0;
   aspect-ratio: 486 / 343;
   object-fit: contain;
+  padding: 0.6rem;
+  box-sizing: content-box;
 }
 
 @media (min-width: 40rem) {
@@ -6731,4 +6733,54 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
 .nav-link.active,
 .nav-group.active > summary {
   color: var(--color-on-dark);
+}
+
+/* Company profile with a venue photo: full-width header like the film backdrop */
+.cinema-profile--venue .cinema-venue-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100cqw;
+  max-width: none;
+  min-height: 62svh;
+  margin-inline: calc(50% - 50cqw);
+  margin-block: 0 var(--space-xl);
+  background-color: var(--color-room);
+  background-position: center 38%;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.cinema-venue-hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 0.55) 0, transparent 7rem),
+    linear-gradient(90deg, color-mix(in oklch, var(--color-room) 78%, transparent) 0%, transparent 62%),
+    linear-gradient(180deg, transparent 35%, color-mix(in oklch, var(--color-room) 72%, transparent) 70%, var(--color-room) 100%);
+}
+
+.cinema-venue-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding-inline: var(--hero-inset, var(--frame-side));
+  padding-block-end: var(--space-xl);
+}
+
+.cinema-venue-hero .cinema-hero-title {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.25rem, 7vw, 5.5rem);
+  line-height: 1;
+  text-shadow: 0 2px 4px rgb(0 0 0 / 0.6), 0 4px 24px rgb(0 0 0 / 0.75);
+}
+
+.cinema-venue-hero .cinema-hero-type {
+  color: #fff;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.8);
+}
+
+.cinema-photo-credit {
+  font-size: var(--text-sm);
+  opacity: 0.75;
 }

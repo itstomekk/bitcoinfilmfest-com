@@ -5,12 +5,17 @@ type: Cinema venue
 established: 2001
 location: "Palace of Culture and Science, Warsaw, Poland"
 website: "https://kinoteka.pl/"
+header_image: /assets/images/cinema/companies/kinoteka-header.jpg
+header_alt: "The columned entrance of Kinoteka in Warsaw's Palace of Culture and Science, with KINOTEKA lettered on the stone above the door"
+header_credit: 'Basia Łabaj, <a href="https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_kultury_-_kinoteka.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (cropped and resized)'
 last_modified_at: 2026-12-17
 sources:
   - label: "Kinoteka: history and cinema network memberships"
     url: "https://kinoteka.pl/o-nas/kim-jestesmy/"
   - label: "Kinoteka: screening rooms"
     url: "https://kinoteka.pl/wynajem/"
+  - label: "Header photo: Pałac kultury - kinoteka.jpg (Wikimedia Commons, CC BY-SA 4.0)"
+    url: "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_kultury_-_kinoteka.jpg"
   - label: "Bitcoin FilmFest: fifth edition announcement"
     url: "https://bitcoinfilmfest.com/27/"
 ---

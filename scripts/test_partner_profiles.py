@@ -49,5 +49,18 @@ class PartnerProfilesTest(unittest.TestCase):
                 expected_type = 'MovieTheater' if kind == 'Cinema venue' else 'Organization'
                 self.assertTrue(any(node.get('@type') == expected_type and node.get('name') == title
                                     for node in nodes))
+                if slug == 'kinoteka':
+                    hero = page.select_one('.cinema-venue-hero')
+                    self.assertIsNotNone(hero, 'Kinoteka needs its header photo')
+                    self.assertIn('kinoteka-header.jpg', hero['style'])
+                    self.assertTrue((SITE / 'assets/images/cinema/companies/kinoteka-header.jpg').is_file())
+                    credit = page.select_one('.cinema-photo-credit')
+                    self.assertIn('CC BY-SA 4.0', credit.get_text())
+                    self.assertTrue(credit.select('a[href*="commons.wikimedia.org"]'))
+                    self.assertEqual(len(page.select('h1')), 1)
+                if slug == 'arte':
+                    logo = page.select_one('figure.cinema-company-logo img')
+                    self.assertIsNotNone(logo)
+                    self.assertTrue((SITE / 'assets/images/cinema/companies/arte.png').is_file())
                 self.assertNotIn('{{', text)
                 self.assertIn(route, hub & human_map & xml_map)

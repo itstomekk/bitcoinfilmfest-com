@@ -4,6 +4,8 @@ description: "Franco-German public cultural broadcaster whose French branch co-p
 type: Public broadcaster
 location: "Strasbourg, France (headquarters)"
 website: "https://corporate.arte.tv/en/who-we-are/"
+logo: /assets/images/cinema/companies/arte.png
+logo_alt: "ARTE wordmark in red-orange lowercase letters"
 last_modified_at: 2026-12-17
 sources:
   - label: "ARTE: how the channel began"
