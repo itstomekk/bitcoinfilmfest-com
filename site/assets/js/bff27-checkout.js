@@ -193,13 +193,13 @@
     var contact = el('input', { name: 'email', id: 'bff27-contact', type: 'email', required: 'required', autocomplete: 'email',
       inputmode: 'email', placeholder: 'you@example.com', maxlength: '254' });
     var honey = el('input', { name: 'website', type: 'text', hidden: 'hidden', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
-    var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Continue to payment' });
+    var submit = el('button', { type: 'submit', 'class': 'bff27-btn', text: 'Get your pass' });
     var error = el('p', { 'class': 'bff27-checkout-error', role: 'alert' });
     var form = el('form', { 'class': 'bff27-checkout-form' }, [
-      el('p', { 'class': 'bff27-checkout-note', text: 'Step 1 of 2 · Your e-mail' }),
+      el('p', { 'class': 'bff27-checkout-note', text: 'Step 1 of 2' }),
       el('label', { 'for': 'bff27-contact', text: 'E-mail' }), contact, honey,
-      el('p', { 'class': 'bff27-checkout-note', text: 'We save your e-mail even if you don’t pay. This doesn’t reserve a pass or sign you up for the newsletter.' }),
-      el('p', {}, [el('a', { href: 'ticket-terms/', text: 'Ticket terms, refunds and privacy' })]),
+      el('p', { 'class': 'bff27-checkout-note', text: 'We e-mail your ticket after payment.' }),
+      el('p', {}, [el('a', { href: 'ticket-terms/', text: 'Terms, refunds and privacy' })]),
       error, submit
     ]);
     form.addEventListener('submit', function (event) {
@@ -221,7 +221,7 @@
           error.textContent = e && e.message && !/timeout|JSON|network|fetch/i.test(e.message)
             ? e.message : 'Could not save your e-mail. Try again.';
           submit.disabled = false; contact.readOnly = false;
-          submit.textContent = 'Continue to payment';
+          submit.textContent = 'Get your pass';
         });
     });
     show([form]);
@@ -247,8 +247,8 @@
       el('summary', { text: 'Have a code?' }),
       el('label', { 'for': 'bff27-code', text: 'Discount code' }), code, codeNote
     ]);
-    code.value = urlCode;
-    if (code.value) codeBox.open = true;
+    // Discount codes are switched off in the dialog for now: the box is not shown and a ?code= link is ignored.
+    // To bring them back, add codeBox to the form below and set code.value = urlCode.
     var checkTimer = null, checkSeq = 0, verifiedCode = '';
     function checkCode() {
       clearTimeout(checkTimer);
@@ -287,10 +287,9 @@
     });
     var form = el('form', { 'class': 'bff27-checkout-form' }, [
       el('p', { 'class': 'bff27-checkout-note', text: 'Step 2 of 2 · Pay with Lightning' }),
-      el('p', { 'class': 'bff27-checkout-note', text: 'E-mail saved. We e-mail you the link to your ticket after payment.' }),
       el('label', { 'for': 'bff27-qty', text: 'How many' }), qty,
       el('label', { 'for': 'bff27-npub', text: 'npub (optional)' }), npub,
-      codeBox, formError, manualRow, submit
+      formError, manualRow, submit
     ]);
     function active() { return dialog.open && form.isConnected; }
     function busy(value) {

@@ -4,7 +4,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 ## 2026-12-18 — Email-first BFF’27 checkout
 
-- Save the buyer’s e-mail in a separate step, before asking them to choose and pay for a pass. Capture does not hold a ticket or trigger a reminder or mailing-list signup. The checkout explains what is saved and links to the updated privacy terms.
+- The ticket checkout now asks for the e-mail first (button “Get your pass”, “Step 1 of 2”), saves it, and only then shows quantity, npub and “Get Lightning invoice”. Saving an e-mail does not hold a pass, send reminders or add anyone to the mailing list. The first screen says “We e-mail your ticket after payment.” and links “Terms, refunds and privacy”; the ticket terms page explains what is saved and for how long. The discount-code box is hidden for now.
 
 ## 2026-12-17 — Four new Cinema organization and venue profiles
 

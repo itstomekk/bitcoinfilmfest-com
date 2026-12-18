@@ -31,7 +31,7 @@ class TicketTermsTests(unittest.TestCase):
         page = (ROOT / 'site' / '27.md').read_text(encoding='utf-8')
         terms = (ROOT / 'site' / '27-ticket-terms.md').read_text(encoding='utf-8')
         self.assertNotIn('e-mail delivery is not available', js)
-        self.assertIn('we e-mail you the link to your ticket', js.lower())
+        self.assertIn('we e-mail your ticket after payment', js.lower())
         self.assertIn('we also e-mail it to you after payment', page)
         self.assertIn('we e-mail you the link to your private ticket page', terms)
 

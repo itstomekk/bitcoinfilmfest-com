@@ -35,7 +35,7 @@ class EmailFirstTests(unittest.TestCase):
 
     def enter_email(self):
         self.page.locator('#bff27-contact').fill('fan@example.com')
-        self.page.get_by_role('button', name='Continue to payment').click(timeout=3000)
+        self.page.get_by_role('button', name='Get your pass').click(timeout=3000)
 
     def test_email_is_saved_before_payment_and_never_sent_again_by_browser(self):
         self.open_checkout()
@@ -58,7 +58,7 @@ class EmailFirstTests(unittest.TestCase):
         self.page.locator('dialog [role=alert]').filter(has_text='Could not save your e-mail.').wait_for()
         self.assertEqual(self.orders, [])
         self.capture_status = 201
-        self.page.get_by_role('button', name='Continue to payment').click()
+        self.page.get_by_role('button', name='Get your pass').click()
         self.page.locator('#bff27-qty').wait_for()
         self.assertEqual(self.leads[0]['checkoutId'], self.leads[1]['checkoutId'])
 
@@ -86,7 +86,7 @@ class EmailFirstTests(unittest.TestCase):
         self.open_checkout()
         self.enter_email()
         self.page.locator('dialog [role=alert]').filter(has_text='Could not save your e-mail.').wait_for(timeout=13000)
-        self.assertTrue(self.page.get_by_role('button', name='Continue to payment').is_enabled())
+        self.assertTrue(self.page.get_by_role('button', name='Get your pass').is_enabled())
         self.assertEqual(self.orders, [])
 
     def test_invoice_failure_opens_manual_fallback_and_keeps_payment_step(self):

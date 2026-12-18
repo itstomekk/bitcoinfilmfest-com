@@ -57,7 +57,7 @@ class CheckoutTests(unittest.TestCase):
     def tearDown(self): self.context.close()
     def continue_to_payment(self):
         self.page.locator('#bff27-contact').fill('buyer@example.com')
-        self.page.get_by_role('button', name='Continue to payment').click()
+        self.page.get_by_role('button', name='Get your pass').click()
         self.page.locator('#bff27-qty').wait_for()
 
     def test_ticket_terms_link_from_section_and_checkout(self):
@@ -143,14 +143,15 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(p.locator('#bff27-saved-tickets a').count(), 0)
         self.assertIn('safe ticket link', p.locator('[role=alert]').inner_text())
 
-    def test_unconfirmed_code_cannot_create_invoice(self):
-        self.mode = 'codecheck'
-        p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
+    def test_discount_code_box_is_hidden_and_url_code_is_not_sent(self):
+        p = self.page; seen = []
+        p.on('request', lambda r: seen.append(r.post_data) if r.url.endswith('/api/orders') else None)
+        p.goto(self.base + '?code=PLEBS21'); p.locator('#tickets [data-bff27-buy]').click()
         self.continue_to_payment()
-        p.locator('summary', has_text='Have a code?').click(); p.locator('#bff27-code').fill('TEST')
-        p.wait_for_timeout(1000); p.locator('dialog button[type=submit]').click()
-        self.assertEqual(p.locator('dialog a[href="'+URL+'"]').count(), 0)
-        self.assertIn('code', p.locator('[role=alert]').inner_text().lower())
+        self.assertEqual(p.locator('dialog summary').count(), 0)
+        self.assertEqual(p.locator('#bff27-code').count(), 0)
+        p.locator('dialog button[type=submit]').click(); p.locator('#bff27-invoice').wait_for()
+        self.assertNotIn('code', json.loads(seen[0]))
 
     def test_expired_reservation_does_not_poll_forever(self):
         self.mode = 'old'
