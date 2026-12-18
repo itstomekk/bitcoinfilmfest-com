@@ -58,6 +58,12 @@ class PartnerProfilesTest(unittest.TestCase):
                     self.assertIn('CC BY-SA 4.0', credit.get_text())
                     self.assertTrue(credit.select('a[href*="commons.wikimedia.org"]'))
                     self.assertEqual(len(page.select('h1')), 1)
+                    self.assertTrue(page.select('.profile-gallery-item img'), 'Kinoteka seats photo missing')
+                    self.assertTrue((SITE / 'assets/images/cinema/companies/kinoteka-seats.jpg').is_file())
+                if slug == 'kino-amondo':
+                    self.assertIsNotNone(page.select_one('.cinema-venue-hero'))
+                    self.assertTrue((SITE / 'assets/images/cinema/companies/kino-amondo-header.jpg').is_file())
+                    self.assertIn('kinoamondo.pl', page.select_one('.cinema-photo-credit').get_text() + str(page.select_one('.cinema-photo-credit')))
                 if slug == 'arte':
                     logo = page.select_one('figure.cinema-company-logo img')
                     self.assertIsNotNone(logo)

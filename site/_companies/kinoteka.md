@@ -8,6 +8,12 @@ website: "https://kinoteka.pl/"
 header_image: /assets/images/cinema/companies/kinoteka-header.jpg
 header_alt: "The columned entrance of Kinoteka in Warsaw's Palace of Culture and Science, with KINOTEKA lettered on the stone above the door"
 header_credit: 'Basia Łabaj, <a href="https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_kultury_-_kinoteka.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (cropped and resized)'
+photos:
+  - path: /assets/images/cinema/companies/kinoteka-seats.jpg
+    alt: "Rows of red cinema seats with black armrests in screening room 1 at Kinoteka"
+    caption: "Screening room 1"
+    credit: "Panek, Wikimedia Commons, CC BY 3.0 (resized)"
+    source_url: "https://commons.wikimedia.org/wiki/File:Siedzenia_w_kinotece.jpg"
 last_modified_at: 2026-12-17
 sources:
   - label: "Kinoteka: history and cinema network memberships"
@@ -16,6 +22,8 @@ sources:
     url: "https://kinoteka.pl/wynajem/"
   - label: "Header photo: Pałac kultury - kinoteka.jpg (Wikimedia Commons, CC BY-SA 4.0)"
     url: "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_kultury_-_kinoteka.jpg"
+  - label: "Photo: Siedzenia w kinotece.jpg (Wikimedia Commons, CC BY 3.0)"
+    url: "https://commons.wikimedia.org/wiki/File:Siedzenia_w_kinotece.jpg"
   - label: "Bitcoin FilmFest: fifth edition announcement"
     url: "https://bitcoinfilmfest.com/27/"
 ---

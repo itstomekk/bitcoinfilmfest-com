@@ -11,6 +11,7 @@ layout: default
         <h1 class="cinema-hero-title">{{ page.title }}</h1>
       </div>
     </header>
+    <p class="cinema-photo-credit cinema-photo-credit--header">Header photo: {{ page.header_credit }}</p>
   {% else %}
   <a class="cinema-back" href="{{ '/cinema/companies/' | relative_url }}">← All companies</a>
 
@@ -64,8 +65,18 @@ layout: default
 
   {{ content }}
 
-  {% if page.header_image %}
-    <p class="cinema-photo-credit">Photo: {{ page.header_credit }}</p>
+  {% if page.photos and page.photos.size > 0 %}
+    <section class="profile-gallery profile-gallery--photos">
+      <p class="section-label">Photos</p>
+      <div class="profile-gallery-grid">
+        {% for photo in page.photos %}
+          <figure class="profile-gallery-item">
+            <img src="{{ photo.path | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">
+            <figcaption>{{ photo.caption }}{% if photo.credit %} <span class="profile-gallery-credit">{% if photo.source_url %}<a href="{{ photo.source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ photo.credit }}</a>{% else %}{{ photo.credit }}{% endif %}</span>{% endif %}</figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    </section>
   {% endif %}
 
   {% if page.sources and page.sources.size > 0 %}

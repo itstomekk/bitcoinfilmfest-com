@@ -4,6 +4,9 @@ description: "Independent Warsaw cinema at Żurawia 20 that hosted Bitcoin FilmF
 type: Cinema venue
 location: "Żurawia 20, Warsaw, Poland"
 website: "https://kinoamondo.pl/"
+header_image: /assets/images/cinema/companies/kino-amondo-header.jpg
+header_alt: "Kino Amondo at night: red neon KINO and AMONDO signs over a café-bar with wooden tables"
+header_credit: 'Kino Amondo, <a href="https://kinoamondo.pl/" target="_blank" rel="noopener noreferrer">kinoamondo.pl</a> (cropped and resized)'
 last_modified_at: 2026-12-17
 sources:
   - label: "Kino Amondo: cinema, screens and operator"

@@ -6784,3 +6784,8 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   font-size: var(--text-sm);
   opacity: 0.75;
 }
+
+.cinema-photo-credit--header {
+  margin-block: calc(-1 * var(--space-md)) var(--space-lg);
+  font-size: var(--text-xs);
+}
