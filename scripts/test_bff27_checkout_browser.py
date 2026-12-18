@@ -13,6 +13,8 @@ URL = API + '/t/' + OID
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args): pass
+    def translate_path(self, path):
+        return super().translate_path(path.removeprefix('/bitcoinfilmfest-com') if path.startswith('/bitcoinfilmfest-com/') else path)
 
 class CheckoutTests(unittest.TestCase):
     @classmethod
@@ -43,6 +45,8 @@ class CheckoutTests(unittest.TestCase):
             if path == '/api/codes/check':
                 if self.mode == 'codecheck': return r.fulfill(status=404, json={'error':'not found'})
                 return r.fulfill(json={'ok':True,'code':'TEST','unitSats':21000,'listSats':55555})
+            if path == '/api/leads':
+                return r.fulfill(status=201, json={'ok': True})
             if path == '/api/orders':
                 if self.mode == 'html500': return r.fulfill(status=500, content_type='text/html', body='error')
                 return r.fulfill(json={'ok':True,'orderId':OID,'amountSats':55555,'paymentRequest':'lnbc123test','invoiceQr':'https://evil.test/track' if self.mode == 'badqr' else API+'/api/orders/'+OID+'/invoice.svg','expiresAt':'2020-01-01T00:00:00Z' if self.mode == 'old' else '2099-01-01T00:00:00Z','ticketUrl':'javascript:alert(1)' if self.mode == 'badurl' else URL})
@@ -51,6 +55,11 @@ class CheckoutTests(unittest.TestCase):
             return r.fulfill(json={'status':'pending'})
         self.page.route('**/*', route)
     def tearDown(self): self.context.close()
+    def continue_to_payment(self):
+        self.page.locator('#bff27-contact').fill('buyer@example.com')
+        self.page.get_by_role('button', name='Continue to payment').click()
+        self.page.locator('#bff27-qty').wait_for()
+
     def test_ticket_terms_link_from_section_and_checkout(self):
         p = self.page
         p.goto(self.base)
@@ -74,28 +83,31 @@ class CheckoutTests(unittest.TestCase):
         p.locator('#tickets [data-bff27-buy]').click()
         self.assertEqual(p.locator('#bff27-checkout-title').inner_text(), 'Pre-Release Pass')
         self.assertNotIn('early', p.locator('dialog').inner_text().lower())
-        p.locator('#bff27-contact').fill('buyer@example.com')
+        self.continue_to_payment()
         p.locator('dialog button[type=submit]').click()
         p.locator('dialog a[href="'+URL+'"]').wait_for()
         self.assertEqual(json.loads(seen[0])['type'], 'early-bird')   # internal id preserved
 
-    def test_ticket_is_recoverable_after_closing_and_reloading(self):
+    def test_paid_ticket_is_recoverable_after_closing_and_reloading(self):
+        self.mode = 'paid'
         p = self.page
         p.goto(self.base)
         p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com')
+        self.continue_to_payment()
         p.locator('dialog button[type=submit]').click()
         p.locator('dialog a[href="'+URL+'"]').wait_for()
+        p.get_by_text('Paid. See you in Warsaw.').wait_for()
         p.keyboard.press('Escape')
         p.reload()
-        self.assertEqual(p.locator('#tickets a[href="'+URL+'"]').count(), 1)
+        p.locator('#tickets a[href="'+URL+'"]').wait_for()
 
     def test_soldout_and_unavailable_are_not_sold_as_on_sale(self):
-        for mode, text in [('soldout', 'Sold out'), ('down', 'unavailable')]:
+        for mode, text in [('soldout', 'Sold out'), ('down', 'Checkout not loading · Retry')]:
             self.mode = mode
             self.page.goto(self.base)
-            self.page.wait_for_timeout(500)
-            self.assertTrue(self.page.locator('#tickets [data-bff27-buy]').is_disabled())
+            button = self.page.locator('#tickets [data-bff27-buy]').filter(has_text=text)
+            button.wait_for()
+            self.assertEqual(button.is_disabled(), mode == 'soldout')
             self.assertIn(text.lower(), self.page.locator('#tickets').inner_text().lower())
             self.assertNotIn('are on sale', self.page.locator('#tickets').inner_text().lower())
 
@@ -113,11 +125,11 @@ class CheckoutTests(unittest.TestCase):
         self.mode = 'html500'
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
         self.assertEqual(p.evaluate('document.activeElement.id'), 'bff27-contact')
-        p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
-        p.locator('[role=alert]').filter(has_text='Checkout is having trouble').wait_for()
+        self.continue_to_payment(); p.locator('dialog button[type=submit]').click()
+        p.locator('dialog [role=alert]').filter(has_text='Your e-mail is saved').wait_for()
         self.mode = 'normal'
         p.locator('dialog button[type=submit]').click()
-        self.assertEqual(p.locator('dialog input[readonly]').input_value(), 'lnbc123test')
+        self.assertEqual(p.locator('#bff27-invoice').input_value(), 'lnbc123test')
         self.assertTrue(p.locator('dialog .bff27-checkout-status').evaluate('(e) => document.activeElement === e'))
 
     def test_unsafe_links_never_render(self):
@@ -125,7 +137,8 @@ class CheckoutTests(unittest.TestCase):
         p = self.page; p.goto(self.base)
         p.evaluate("localStorage.setItem('bff27-tickets', JSON.stringify(['javascript:alert(1)','https://evil.test/t/" + OID + "']))")
         p.reload(); p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
+        self.continue_to_payment(); p.locator('dialog button[type=submit]').click()
+        p.locator('dialog [role=alert]').filter(has_text='safe ticket link').wait_for()
         self.assertEqual(p.locator('a[href^="javascript:"]').count(), 0)
         self.assertEqual(p.locator('#bff27-saved-tickets a').count(), 0)
         self.assertIn('safe ticket link', p.locator('[role=alert]').inner_text())
@@ -133,7 +146,7 @@ class CheckoutTests(unittest.TestCase):
     def test_unconfirmed_code_cannot_create_invoice(self):
         self.mode = 'codecheck'
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com')
+        self.continue_to_payment()
         p.locator('summary', has_text='Have a code?').click(); p.locator('#bff27-code').fill('TEST')
         p.wait_for_timeout(1000); p.locator('dialog button[type=submit]').click()
         self.assertEqual(p.locator('dialog a[href="'+URL+'"]').count(), 0)
@@ -142,14 +155,14 @@ class CheckoutTests(unittest.TestCase):
     def test_expired_reservation_does_not_poll_forever(self):
         self.mode = 'old'
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
+        self.continue_to_payment(); p.locator('dialog button[type=submit]').click()
         p.get_by_text('The reservation time has ended', exact=False).wait_for(timeout=5000)
         self.assertEqual(p.locator('dialog a[href="'+URL+'"]').count(), 1)
 
     def test_untrusted_qr_is_not_loaded(self):
         self.mode = 'badqr'
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
+        self.continue_to_payment(); p.locator('dialog button[type=submit]').click()
         p.get_by_text('Save your ticket page now').wait_for()
         self.assertEqual(p.locator('dialog img[src^="https://evil.test"]').count(), 0)
         self.assertIn('invoice', p.locator('dialog').inner_text().lower())
@@ -157,7 +170,7 @@ class CheckoutTests(unittest.TestCase):
     def test_paid_ticket_renders_trusted_qr_and_link(self):
         self.mode = 'paid'
         p = self.page; p.goto(self.base); p.locator('#tickets [data-bff27-buy]').click()
-        p.locator('#bff27-contact').fill('buyer@example.com'); p.locator('dialog button[type=submit]').click()
+        self.continue_to_payment(); p.locator('dialog button[type=submit]').click()
         p.get_by_text('Paid. See you in Warsaw.').wait_for(timeout=10000)
         self.assertEqual(p.locator('dialog img[alt="Ticket QR code 1"]').count(), 1)
         self.assertEqual(p.locator('dialog a[href="'+URL+'"]').count(), 1)

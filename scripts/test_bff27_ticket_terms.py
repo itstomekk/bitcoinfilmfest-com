@@ -13,7 +13,9 @@ class TicketTermsTests(unittest.TestCase):
                        'attendee list', 'cancellation or rescheduling', 'sats',
                        'mandatory consumer rights', 'event information', 'Telegram',
                        'hello@bitcoinfilmfest.com', 'Lightning invoice description',
-                       'anyone you share the invoice with'):
+                       'anyone you share the invoice with', 'even if you do not buy a pass',
+                       'deletion after 30 days', 'Invoices and orders are recorded separately',
+                       'do not send reminders about unfinished checkouts'):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, text)
         self.assertNotIn('sent by e-mail', text)
