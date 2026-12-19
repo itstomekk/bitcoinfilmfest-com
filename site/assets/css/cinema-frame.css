@@ -6789,3 +6789,220 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   margin-block: calc(-1 * var(--space-md)) var(--space-lg);
   font-size: var(--text-xs);
 }
+
+/* PoWies 2025 archive (/powies/): the restored award page on the shared paper
+   screen. Fact ledger, three category panels, judge portraits on paper, and the
+   white sponsor logos on one dark panel. */
+.powies-page [id] { scroll-margin-block-start: calc(var(--nav-height) + var(--space-lg)); }
+
+.powies-status {
+  max-width: var(--prose-max);
+  margin-block: calc(var(--space-lg) * -0.5) var(--space-xl);
+  padding: var(--space-sm) var(--space-md);
+  border-inline-start: 3px solid var(--color-accent);
+  background: var(--color-paper-2);
+  font-size: var(--text-sm);
+}
+
+.powies-art { margin: 0 0 var(--space-2xl); }
+.powies-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--rule-thin) solid var(--color-rule);
+}
+
+.powies-facts {
+  margin: 0 0 var(--space-2xl);
+  border-block-start: var(--rule-thin) solid var(--color-ink);
+}
+.powies-facts > div {
+  display: grid;
+  gap: var(--space-2xs);
+  padding-block: var(--space-sm);
+  border-block-end: var(--rule-thin) solid var(--color-rule);
+}
+.powies-facts dt {
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.powies-facts dd { margin: 0; max-width: var(--prose-max); }
+@media (min-width: 45rem) {
+  .powies-facts > div { grid-template-columns: 10rem minmax(0, 1fr); column-gap: var(--space-lg); align-items: baseline; }
+}
+
+.powies-aims {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-lg);
+  margin: var(--space-lg) 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.04em;
+}
+.powies-aims li { display: flex; align-items: baseline; gap: var(--space-xs); }
+.powies-aims li::before { content: "•"; color: var(--color-accent); }
+
+.powies-results {
+  max-width: var(--prose-max);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: var(--rule-thin) solid var(--color-rule);
+}
+.powies-results li {
+  display: grid;
+  gap: var(--space-2xs);
+  padding-block: var(--space-md);
+  border-block-end: var(--rule-thin) solid var(--color-rule);
+}
+.powies-result-cat {
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.powies-result-name { font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.2; }
+@media (min-width: 40rem) {
+  .powies-results li { grid-template-columns: 10rem minmax(0, 1fr); column-gap: var(--space-lg); align-items: baseline; }
+  .powies-result-name { font-size: var(--text-xl); }
+}
+
+.powies-categories { display: grid; gap: var(--space-md); }
+.powies-category {
+  padding: var(--space-lg);
+  background: var(--color-paper-2);
+  border-block-start: 3px solid var(--color-accent);
+}
+.powies-category h3 {
+  margin: 0 0 var(--space-2xs);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: 1.2;
+}
+.powies-category-sub {
+  margin: 0 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-style: italic;
+}
+.powies-category ul {
+  display: grid;
+  gap: var(--space-2xs);
+  margin: 0;
+  padding-inline-start: 1.1em;
+  font-size: var(--text-sm);
+}
+@media (min-width: 48rem) {
+  .powies-categories { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.powies-award-grid { display: grid; gap: var(--space-xl); align-items: center; }
+.powies-award-grid > div { max-width: var(--prose-max); }
+.powies-statuette { max-width: 14rem; margin: 0; }
+.powies-statuette img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: var(--space-md);
+  background: var(--color-paper-2);
+  border: var(--rule-thin) solid var(--color-rule);
+}
+.powies-statuette figcaption {
+  margin-block-start: var(--space-xs);
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+@media (min-width: 48rem) {
+  .powies-award-grid { grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr); }
+}
+
+.powies-judges {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: var(--space-lg) var(--space-md);
+  margin: var(--space-lg) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.powies-judges li { display: grid; gap: var(--space-2xs); align-content: start; }
+.powies-judges img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0;
+  border: var(--rule-thin) solid var(--color-rule);
+  filter: grayscale(1);
+}
+.powies-judge-name { font-family: var(--font-display); font-size: var(--text-sm); line-height: 1.35; }
+.powies-judge-role { color: var(--color-muted); font-size: var(--text-xs); line-height: 1.45; }
+
+.powies-sponsors-panel {
+  margin-block-start: var(--space-lg);
+  padding: var(--space-xl) var(--space-lg);
+  background: var(--color-room);
+}
+.powies-sponsors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xl) var(--space-2xl);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.powies-sponsors li { display: flex; align-items: center; justify-content: center; }
+.powies-sponsors img { display: block; width: auto; height: 2.75rem; max-width: min(100%, 15rem); margin: 0; object-fit: contain; }
+
+.powies-quote {
+  max-width: var(--prose-max);
+  margin: var(--space-2xl) 0;
+  padding-inline-start: var(--space-lg);
+  border-inline-start: 3px solid var(--color-accent);
+}
+.powies-quote p { margin: 0; font-size: var(--text-md); line-height: 1.5; }
+.powies-quote-cite {
+  display: block;
+  margin-block-start: var(--space-sm);
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.powies-rules {
+  margin-block: var(--space-2xl);
+  padding-block: var(--space-md);
+  border-block: var(--rule-thin) solid var(--color-rule);
+}
+.powies-rules > summary { cursor: pointer; font-family: var(--font-display); font-size: var(--text-md); }
+.powies-rules-body { max-width: var(--prose-max); margin-block-start: var(--space-lg); }
+.powies-rules-body p { margin-block-end: var(--space-md); }
+.powies-rules-body h3 {
+  margin-block: var(--space-xl) var(--space-xs);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.powies-rules-body ul { display: grid; gap: var(--space-2xs); margin-block: 0 var(--space-md); padding-inline-start: 1.2em; }
+.powies-rules-note { color: var(--color-muted); font-size: var(--text-sm); }
+
+.powies-source-note { max-width: var(--prose-max); margin-block-start: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); }
+.powies-next { margin-block-start: var(--space-xl); font-family: var(--font-display); font-size: var(--text-sm); }
+.powies-next a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 0.25em; }
