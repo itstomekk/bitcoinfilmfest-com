@@ -65,6 +65,12 @@ screen: paper
           <span class="cinema-row-meta"><span>Award winners · 2023–2026</span></span>
         </a>
       </li>
+      <li class="cinema-row">
+        <a class="cinema-row-link" href="{{ '/powies/' | relative_url }}">
+          <span class="cinema-row-title">PoWies 2025</span>
+          <span class="cinema-row-meta"><span>Bitcoin advertising awards</span><span>BFF’25 archive</span></span>
+        </a>
+      </li>
     </ul>
   </section>
 </article>

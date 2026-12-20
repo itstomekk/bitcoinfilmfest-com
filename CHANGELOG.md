@@ -2,6 +2,16 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-20 — PoWies archive: silver awards theme
+
+- `/powies/` now uses the silver PoWies design: brushed silver hero, Olivers Barney (PoWies Display) wordmark and headings, graphite sections, silver medallions, grayscale judge portraits and sponsor logos, the POW! key art in the mission section and a restrained mint accent. The archive facts, winners, categories, judges, sponsors, 2025 terms and dates are unchanged; the page stays a public archive with no submission form, countdown or entry UI.
+- Replaces the paper-screen layout of the PoWies archive with the silver design while keeping the shared Bitcoin FilmFest navigation, seats and footer. No routes were added or removed.
+
+## 2026-12-18 — PoWies 2025 archive page
+
+- Added `/powies/`, a static archive of the first PoWies Bitcoin advertising awards at BFF’25: the original artwork and statuette, categories and prizes, winners (Mempool took Grand Prix and Visual; StreetCyber took Identity), judges, sponsors and the 2025 terms and conditions. The competition is marked closed; there is no entry form, account or backend.
+- Linked the archive from the BFF’25 PoWies section and the festivals list. Updated the route inventory: 269 generated routes, 229 public/indexable, 22 shared/core pages.
+
 ## 2026-12-18 — Email-first BFF’27 checkout
 
 - The ticket checkout now asks for the e-mail first (button “Get your pass”, “Step 1 of 2”), saves it, and only then shows quantity, npub and “Get Lightning invoice”. Saving an e-mail does not hold a pass, send reminders or add anyone to the mailing list. The first screen says “We e-mail your ticket after payment.” and links “Terms, refunds and privacy”; the ticket terms page explains what is saved and for how long. The discount-code box is hidden for now.

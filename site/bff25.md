@@ -273,7 +273,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
         <div>
           <h3>PoW! · Bitcoin advertisement awards</h3>
           <p><strong>PoWies</strong> celebrated the best advertisement efforts in the Bitcoin industry. The first Bitcoin-only advertising awards were part of the Sunday awards ceremony, alongside the Golden Rabbits.</p>
-          <p class="bff25-archive-note">The award artwork is preserved here as an archive asset. This page does not accept entries or imply that the competition is open.</p>
+          <p class="bff25-archive-note">The award artwork is preserved here as an archive asset. This page does not accept entries or imply that the competition is open. <a href="{{ '/powies/' | relative_url }}">The PoWies 2025 archive →</a></p>
         </div>
       </div>
 
