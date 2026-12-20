@@ -7006,3 +7006,481 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
 .powies-source-note { max-width: var(--prose-max); margin-block-start: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); }
 .powies-next { margin-block-start: var(--space-xl); font-family: var(--font-display); font-size: var(--text-sm); }
 .powies-next a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 0.25em; }
+
+/* PoWies 2025 base structure for the canonical /powies/ archive page. The base
+   follows the original thepowies.replit.app layout and type scale (Satoshi +
+   Inter, dot grids, cards); page colours are set by .powies-silver below. The
+   shared BFF nav, seats and footer stay. */
+body:has(.powies-classic) { background: #000; }
+body:has(.powies-classic) .stage { background: #000; }
+body:has(.powies-classic) .screen-canvas { background: #000; color: #fff; }
+body:has(.powies-classic) .cinema-atmosphere,
+body:has(.powies-classic) .cinema-sprocket { display: none; }
+body:has(.powies-classic) .screen-canvas > .inner { width: 100%; max-width: none; margin: 0; padding: 0; }
+
+.powies-classic {
+  --pc-orange: #E87811;
+  --pc-blue: #1E98E5;
+  --pc-ink: #000;
+  --pc-card: #18181B;
+  --pc-white: #fff;
+  --pc-grey: #AFAFAF;
+  --pc-grey-2: #9CA3AF;
+  --pc-line: #27272A;
+  padding-block-end: clamp(6rem, 14vh, 9rem);
+  color: #fff;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.powies-classic h1,
+.powies-classic h2,
+.powies-classic h3 { margin-block-start: 0; font-family: "Inter", system-ui, -apple-system, sans-serif; }
+.powies-classic .pc-title,
+.powies-classic .pc-tagline,
+.powies-classic .pc-meta,
+.powies-classic .pc-status-label,
+.powies-classic .pc-status-date,
+.powies-classic .pc-btn,
+.powies-classic .pc-brand,
+.powies-classic .pc-lede,
+.powies-classic .pc-sub,
+.powies-classic .pc-kicker-line,
+.powies-classic .pc-judge-name,
+.powies-classic .pc-judge-role,
+.powies-classic .pc-quote p,
+.powies-classic .pc-quote cite,
+.powies-classic .pc-end { font-family: "Satoshi", "Inter", system-ui, sans-serif; }
+.powies-classic img { max-width: 100%; margin-block: 0; }
+.powies-classic h1, .powies-classic h2, .powies-classic h3,
+.powies-classic p, .powies-classic li, .powies-classic ul, .powies-classic ol,
+.powies-classic blockquote, .powies-classic figure { max-width: none; }
+.powies-classic ul, .powies-classic ol { margin-block: 0; padding-inline-start: 1.1rem; }
+.powies-classic li { margin-block-end: 0; }
+.powies-classic blockquote { margin: 0; padding: 0; border: 0; color: inherit; font-size: inherit; }
+.powies-classic a { color: inherit; }
+.powies-classic [id] { scroll-margin-block-start: calc(var(--nav-height) + 2rem); }
+
+.powies-classic .pc-wrap { width: min(100% - clamp(2rem, 5vw, 4rem), 80rem); margin-inline: auto; }
+.powies-classic .pc-wrap--narrow { width: min(100% - clamp(2rem, 5vw, 4rem), 54rem); }
+
+.powies-classic .pc-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 1rem;
+  border-block-end: 1px solid #18181B;
+}
+.powies-classic .pc-brand { color: var(--pc-orange); font-size: 1.5rem; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-decoration: none; }
+.powies-classic .pc-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0; padding: 0; list-style: none; }
+.powies-classic .pc-links a { color: #fff; font-size: 0.875rem; font-weight: 500; line-height: 1.5; letter-spacing: 0.02em; text-transform: uppercase; text-decoration: none; }
+.powies-classic .pc-links a:hover,
+.powies-classic .pc-links a:focus-visible { color: var(--pc-orange); }
+.powies-classic .pc-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid var(--pc-blue);
+  border-radius: 6px;
+  background: var(--pc-blue);
+  color: #fff;
+  font-family: "Satoshi", "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.powies-classic .pc-badge:hover,
+.powies-classic .pc-badge:focus-visible { background: #157FC2; border-color: #157FC2; }
+
+.powies-classic .pc-hero {
+  padding: clamp(4rem, 8vw, 7.5rem) 1rem clamp(3.75rem, 6vw, 5rem);
+  text-align: center;
+  background-color: #000;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 16px 16px;
+  background-position: center center;
+}
+.powies-classic .pc-title { margin: 0 0 1.5rem; color: var(--pc-orange); font-size: clamp(4rem, 10vw, 9.375rem); font-weight: 500; line-height: 1.1; letter-spacing: normal; }
+.powies-classic .pc-tagline { max-width: 60rem; margin: 0 auto 1.5rem; color: #fff; font-size: clamp(2rem, 5vw, 4.6875rem); font-weight: 500; line-height: 1.1; letter-spacing: normal; text-wrap: balance; }
+.powies-classic .pc-nw { white-space: nowrap; }
+.powies-classic .pc-meta { max-width: 52rem; margin: 0.5rem auto 2.5rem; color: var(--pc-grey); font-size: clamp(1rem, 1.4vw, 1.125rem); font-weight: 300; line-height: 1.6; letter-spacing: 0.01em; }
+.powies-classic .pc-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem 1rem; margin: 0 0 2.5rem; }
+.powies-classic .pc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 0.75rem 2rem;
+  border: 1px solid var(--pc-blue);
+  border-radius: 6px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.powies-classic .pc-btn--primary { background: var(--pc-blue); color: #fff; }
+.powies-classic .pc-btn--primary:hover,
+.powies-classic .pc-btn--primary:focus-visible { background: #157FC2; border-color: #157FC2; }
+.powies-classic .pc-btn--ghost { border-color: #52525B; background: transparent; color: #fff; box-shadow: none; }
+.powies-classic .pc-btn--ghost:hover,
+.powies-classic .pc-btn--ghost:focus-visible { border-color: var(--pc-orange); color: var(--pc-orange); }
+.powies-classic .pc-status-label { margin: 0 0 0.35rem; color: var(--pc-grey); font-size: 1.125rem; font-weight: 500; line-height: 1.6; }
+.powies-classic .pc-status-date { margin: 0; color: var(--pc-orange); font-size: 1.75rem; font-weight: 600; line-height: 1.3; letter-spacing: 0.1em; text-transform: uppercase; }
+
+.powies-classic .pc-closed { padding: clamp(3rem, 6vw, 4rem) 1rem; background: #FAFAFA; color: #18181B; }
+.powies-classic .pc-closed-card { max-width: 48rem; margin: 0 auto; padding: 2.5rem 2rem; border-radius: 8px; background: #fff; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); text-align: center; }
+.powies-classic .pc-closed-card h2 { margin: 0 0 1rem; color: #DC2626; font-family: "Inter", sans-serif; font-size: 1.25rem; font-weight: 600; line-height: 1.4; letter-spacing: normal; }
+.powies-classic .pc-closed-card p { margin: 0 0 1.25rem; color: #3F3F46; font-size: 1rem; line-height: 1.6; }
+.powies-classic .pc-closed-card p:last-child { margin-block-end: 0; color: #71717A; }
+
+.powies-classic .pc-section { padding-block: clamp(4rem, 7vw, 6rem); }
+.powies-classic .pc-head { max-width: 64rem; margin: 0 auto clamp(2.25rem, 4vw, 3rem); text-align: center; }
+.powies-classic .pc-head--tight { margin-block-end: 1rem; }
+.powies-classic .pc-label { display: inline-block; margin: 0 0 2rem; padding: 0.25rem 1rem; border: 0; border-radius: 9999px; background: var(--pc-card); color: #fff; font-family: "Inter", sans-serif; font-size: 0.875rem; font-weight: 400; line-height: 1.25; letter-spacing: normal; text-transform: none; }
+.powies-classic .pc-heading { margin: 0; color: #fff; font-size: clamp(2.25rem, 4.7vw, 3.75rem); font-weight: 500; line-height: 1.2; letter-spacing: normal; text-wrap: balance; }
+.powies-classic .pc-heading--sm { font-size: clamp(1.5rem, 2.4vw, 1.875rem); font-weight: 700; line-height: 1.3; }
+.powies-classic .pc-orange { color: var(--pc-orange); }
+.powies-classic .pc-lede { max-width: 46rem; margin: 0 auto 2rem; color: var(--pc-grey); font-size: clamp(1rem, 1.4vw, 1.125rem); font-weight: 300; line-height: 1.6; letter-spacing: 0.01em; }
+.powies-classic .pc-sub { max-width: 46rem; margin: 0.75rem auto 0; color: var(--pc-grey); font-size: clamp(1rem, 1.4vw, 1.125rem); font-weight: 300; line-height: 1.6; letter-spacing: 0.01em; }
+.powies-classic .pc-kicker-line { max-width: 42rem; margin: 0.5rem auto 0; color: var(--pc-grey); font-size: clamp(1rem, 1.4vw, 1.125rem); font-weight: 300; line-height: 1.6; letter-spacing: 0.01em; }
+.powies-classic .pc-note { max-width: 46rem; margin: 1.5rem auto 0; color: #A1A1AA; font-size: 0.95rem; text-align: center; }
+
+.powies-classic #mission .pc-heading { font-size: clamp(2.25rem, 4.7vw, 3.75rem); line-height: 1.2; }
+.powies-classic #winners .pc-heading { font-size: clamp(1.875rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.25; }
+.powies-classic #judges .pc-heading { font-size: clamp(1.875rem, 2.8vw, 2.25rem); font-weight: 700; line-height: 1.25; }
+.powies-classic #categories .pc-heading { font-size: clamp(1.75rem, 2.5vw, 1.875rem); font-weight: 700; line-height: 1.3; }
+.powies-classic #sponsors .pc-heading { font-size: clamp(1.75rem, 2.5vw, 1.875rem); font-weight: 700; line-height: 1.3; }
+.powies-classic #categories .pc-head { margin-block-end: clamp(2rem, 3.5vw, 3rem); }
+.powies-classic #sponsors .pc-head { margin-block-end: clamp(2rem, 3vw, 2.5rem); }
+.powies-classic #judges .pc-head { margin-block-end: clamp(2rem, 3vw, 3rem); }
+
+.powies-classic .pc-pillars { display: grid; grid-template-columns: 1fr; gap: 1.5rem; max-width: 25rem; margin: 0 auto; padding: 0; list-style: none; }
+.powies-classic .pc-pillars li { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 25rem; margin-inline: auto; padding: clamp(1.5rem, 2.5vw, 2rem); border: 0; border-radius: 32px; background: var(--pc-card); color: #fff; text-align: center; }
+.powies-classic .pc-pillar-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: calc(100% - 0.5rem);
+  aspect-ratio: 2.15 / 1;
+  border-radius: 24px;
+  background-color: #000;
+  background-image: url("data:image/svg+xml,%3Csvg width='26' height='26' viewBox='0 0 26 26' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='0' x2='0' y2='26' stroke='%23222' stroke-width='1'/%3E%3Cline x1='0' y1='0' x2='26' y2='0' stroke='%23222' stroke-width='1'/%3E%3Cline x1='26' y1='0' x2='26' y2='26' stroke='%23222' stroke-width='1'/%3E%3Cline x1='0' y1='26' x2='26' y2='26' stroke='%23222' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 26px 26px;
+  background-position: center;
+  box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+.powies-classic .pc-pillar-icon { display: grid; place-items: center; width: 5rem; height: 5rem; border-radius: 9999px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2); background-image: radial-gradient(ellipse at top, #FF9D2E 0%, #E84141 100%); }
+.powies-classic .pc-pillar-icon--adoption { background-image: radial-gradient(ellipse at top, #A950FA 0%, #6C16E0 100%); }
+.powies-classic .pc-pillar-icon--quality { background-image: radial-gradient(ellipse at top, #5CFA50 0%, #08BD2D 100%); }
+.powies-classic .pc-pillar-icon svg { width: 3rem; height: 3rem; color: #fff; }
+.powies-classic .pc-pillars h3 { margin: 1.5rem 0.25rem 0; padding: 0; color: #fff; font-size: clamp(1.5rem, 2.34vw, 1.875rem); font-weight: 500; line-height: 1.25; letter-spacing: normal; }
+
+.powies-classic .pc-head--award { margin-block-end: clamp(2.25rem, 3.5vw, 3rem); }
+.powies-classic .pc-head--award .pc-label { margin-block-end: 0; }
+.powies-classic .pc-award { display: grid; align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+.powies-classic .pc-award-copy { position: relative; max-width: none; padding-left: 2rem; }
+.powies-classic .pc-award-copy::before { content: ""; position: absolute; left: 0; top: 0; width: 3px; height: 100%; border-radius: 2px; background: linear-gradient(to bottom, #E87811, rgba(232, 120, 17, 0.3)); }
+.powies-classic .pc-award-copy .pc-heading { margin: 0 0 1.5rem; font-family: "Inter", sans-serif; font-size: clamp(2.25rem, 3.75vw, 3rem); font-weight: 500; line-height: 1.15; text-align: center; }
+.powies-classic .pc-award-line { margin: 0 0 1.5rem; color: var(--pc-grey-2); font-family: "Inter", sans-serif; font-size: clamp(1.05rem, 1.5vw, 1.125rem); font-weight: 400; line-height: 1.6; letter-spacing: normal; text-align: center; }
+.powies-classic .pc-award-copy p:not(.pc-award-line) { max-width: 34rem; margin: 0 auto 1.5rem; color: #A1A1AA; font-size: 0.975rem; line-height: 1.65; text-align: center; }
+.powies-classic .pc-prize-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.powies-classic .pc-prize-row li { display: flex; flex-direction: column; gap: 0.1rem; min-width: 6rem; padding: 0.75rem 1.15rem; border: 0; border-radius: 12px; background: var(--pc-card); color: var(--pc-grey); font-size: 0.8rem; font-weight: 500; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; }
+.powies-classic .pc-prize-row span { color: #fff; font-family: "Inter", sans-serif; font-size: 1.35rem; font-weight: 700; line-height: 1.3; letter-spacing: 0; text-transform: none; }
+.powies-classic .pc-statuette { width: 100%; max-width: none; margin: 0; justify-self: center; padding: 1.25rem; border: 0; border-radius: 24px; background: var(--pc-card); }
+.powies-classic .pc-statuette img { display: block; width: 100%; max-width: 100%; height: clamp(15rem, 24vw, 23rem); padding: 1.5rem; object-fit: contain; border-radius: 16px; background: radial-gradient(circle at 50% 40%, rgba(232, 120, 17, 0.2), rgba(10, 10, 11, 0.6) 55%, #0a0a0b 80%); filter: none; }
+.powies-classic .pc-statuette figcaption { margin-block-start: 0.75rem; color: var(--pc-grey-2); font-size: 0.75rem; letter-spacing: 0.12em; text-align: center; text-transform: uppercase; }
+
+.powies-classic .pc-winner-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; max-width: 70rem; margin: 0 auto; }
+.powies-classic .pc-winner { padding: clamp(1.5rem, 2.5vw, 2rem); border: 0; border-radius: 24px; background: var(--pc-card); text-align: center; }
+.powies-classic .pc-winner-cat { margin: 0 0 0.5rem; color: var(--pc-orange); font-family: "Inter", sans-serif; font-size: 0.8125rem; font-weight: 600; line-height: 1.5; letter-spacing: 0.12em; text-transform: uppercase; }
+.powies-classic .pc-winner-name { margin: 0; color: #fff; font-family: "Inter", sans-serif; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 500; line-height: 1.25; letter-spacing: normal; }
+
+.powies-classic .pc-cards { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+.powies-classic .pc-card { padding: 1.5rem; border-radius: 8px; background: var(--pc-card); }
+.powies-classic .pc-card h3 { margin: 0 0 0.5rem; color: #fff; font-family: "Inter", sans-serif; font-size: 1.5rem; font-weight: 700; line-height: 1.33; letter-spacing: normal; }
+.powies-classic .pc-card-sub { margin: 0 0 1rem; color: #9CA3AF; font-size: 0.875rem; font-style: italic; line-height: 1.43; }
+.powies-classic .pc-card ul { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; color: #E4E4E7; font-size: 1rem; line-height: 1.5; }
+.powies-classic .pc-card li { position: relative; padding-left: 1rem; }
+.powies-classic .pc-card li::before { content: "•"; position: absolute; left: 0; color: #D4D4D8; }
+
+.powies-classic .pc-judges { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem 2rem; max-width: 58rem; margin: 0 auto; padding: 0; list-style: none; }
+.powies-classic .pc-judge { flex: 0 1 100%; max-width: 16rem; min-width: 0; text-align: center; }
+.powies-classic .pc-judge img { display: block; width: 100%; max-width: 12rem; aspect-ratio: 1; object-fit: cover; margin: 0 auto 1rem; border: 2px solid #3F3F46; border-radius: 8px; background: #1F2937; filter: brightness(0.9); }
+.powies-classic .pc-judge-name { display: block; margin-block-end: 0.5rem; color: #fff; font-family: "Satoshi", "Inter", sans-serif; font-size: 1.125rem; font-weight: 700; line-height: 1.55; letter-spacing: 0.025em; }
+.powies-classic .pc-judge-role { display: block; color: var(--pc-grey-2); font-family: "Satoshi", "Inter", sans-serif; font-size: 0.875rem; font-weight: 400; line-height: 1.45; }
+
+.powies-classic .pc-sponsors { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 3.5rem 3rem; max-width: 62rem; margin: 0 auto; padding: 0; list-style: none; }
+.powies-classic .pc-sponsors li { display: flex; align-items: center; justify-content: center; flex: 0 1 calc(33.333% - 2rem); min-width: 0; min-height: 6rem; }
+.powies-classic .pc-sponsors img { display: block; width: auto; max-width: 100%; height: auto; max-height: 4.25rem; margin: 0; object-fit: contain; }
+.powies-classic .pc-sponsors li:nth-child(1) img { height: 6rem; max-height: none; }
+.powies-classic .pc-sponsors li:nth-child(2) img { height: 2.6rem; }
+.powies-classic .pc-sponsors li:nth-child(3) img { height: 4.4rem; }
+.powies-classic .pc-sponsors li:nth-child(4) img { height: 3.6rem; }
+.powies-classic .pc-sponsors li:nth-child(5) img { height: 5.5rem; }
+
+.powies-classic .pc-section--quote {
+  padding-block: clamp(4rem, 7vw, 6rem);
+  background-color: #000;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 16px 16px;
+  background-position: center center;
+}
+.powies-classic .pc-quote { max-width: 48rem; margin: 0 auto; padding-inline: clamp(1rem, 3vw, 2rem); color: var(--pc-grey); text-align: center; }
+.powies-classic .pc-quote p { margin: 0 0 1rem; font-size: clamp(1.35rem, 2.2vw, 1.75rem); font-weight: 300; font-style: italic; line-height: 1.5; letter-spacing: 0.01em; }
+.powies-classic .pc-quote cite { display: block; color: var(--pc-grey); font-size: clamp(1.35rem, 2.2vw, 1.75rem); font-weight: 300; font-style: italic; line-height: 1.5; letter-spacing: 0.01em; text-align: right; }
+
+.powies-classic .pc-rules { padding: clamp(1.25rem, 3vw, 2rem); border: 0; border-radius: 24px; background: var(--pc-card); }
+.powies-classic .pc-rules > summary { color: #fff; font-family: "Inter", sans-serif; font-size: 1.25rem; font-weight: 500; line-height: 1.5; cursor: pointer; }
+.powies-classic .pc-rules > summary::marker { color: var(--pc-orange); }
+.powies-classic .pc-rules-body { margin-block-start: 1.5rem; color: #D4D4D8; font-size: 0.95rem; line-height: 1.65; }
+.powies-classic .pc-rules-body p { margin: 0 0 1rem; }
+.powies-classic .pc-rules-body h3 { margin: 1.75rem 0 0.6rem; color: var(--pc-orange); font-family: "Inter", sans-serif; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.powies-classic .pc-rules-body ul { display: grid; gap: 0.45rem; margin: 0 0 1rem; padding-inline-start: 1.15rem; }
+.powies-classic .pc-rules-note { color: var(--pc-grey-2); font-size: 0.875rem; }
+.powies-classic .pc-rules-body a { color: var(--pc-orange); }
+
+.powies-classic .pc-section--sources .pc-label { margin-block-end: 1rem; }
+.powies-classic .pc-sources { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1rem; margin: 1.25rem 0 0; color: var(--pc-grey); font-size: 0.95rem; }
+.powies-classic .pc-sources a { color: var(--pc-orange); text-decoration: underline; text-underline-offset: 0.22em; }
+.powies-classic .pc-end { margin: 2rem 0 0; font-size: 0.95rem; font-weight: 500; text-align: center; }
+.powies-classic .pc-end a { color: #fff; text-decoration: none; }
+.powies-classic .pc-end a:hover,
+.powies-classic .pc-end a:focus-visible { color: var(--pc-orange); }
+
+@media (min-width: 40rem) {
+  .powies-classic .pc-judge { flex-basis: calc(50% - 1rem); max-width: 18rem; }
+}
+@media (min-width: 48rem) {
+  .powies-classic .pc-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 80rem; }
+  .powies-classic .pc-judge { flex-basis: calc(33.333% - 1.34rem); max-width: 18rem; }
+  .powies-classic .pc-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .powies-classic .pc-winner-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 56rem) {
+  .powies-classic .pc-award { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 47.99rem) {
+  .powies-classic .pc-bar { justify-content: space-between; }
+  .powies-classic .pc-links { display: none; }
+  .powies-classic .pc-brand { font-size: 1.35rem; }
+}
+@media (max-width: 40rem) {
+  .powies-classic .pc-sponsors { gap: 2.25rem 1.5rem; }
+  .powies-classic .pc-sponsors li { flex-basis: 100%; max-width: 17rem; min-height: 4.5rem; }
+  .powies-classic .pc-sponsors li:nth-child(1) img { height: 5rem; }
+  .powies-classic .pc-sponsors li:nth-child(2) img { height: 2.2rem; }
+  .powies-classic .pc-sponsors li:nth-child(3) img { height: 3.8rem; }
+  .powies-classic .pc-sponsors li:nth-child(4) img { height: 3rem; }
+  .powies-classic .pc-sponsors li:nth-child(5) img { height: 4.6rem; }
+  .powies-classic .pc-award-copy { padding-left: 1.25rem; }
+  .powies-classic .pc-prize-row { gap: 0.5rem; }
+  .powies-classic .pc-prize-row li { min-width: 0; padding: 0.65rem 0.8rem; }
+  .powies-classic .pc-prize-row span { font-size: 1.15rem; }
+}
+@media (max-width: 36rem) {
+  .powies-classic .pc-br { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .powies-classic *, .powies-classic *::before, .powies-classic *::after { transition: none !important; animation: none !important; }
+}
+
+/* PoWies 2025 silver theme (/powies/): silver chrome + graphite take on the
+   PoWies key art (silver gradient field, black Olivers Barney lockup,
+   monochrome statuette, mint micro-accent). Canonical archive page. */
+/* Oliver's Barney by Ray Larabie (Typodermic Fonts), released CC0 public domain in 2024. */
+@font-face { font-family: "PoWies Display"; src: url("../fonts/powies/OliversBarney.otf") format("opentype"); font-display: swap; }
+
+body:has(.powies-silver) { background: #050506; }
+body:has(.powies-silver) .stage { background: #050506; }
+body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
+
+.powies-silver {
+  --pc-orange: #E4E4E9;
+  --pc-blue: #D7D7DE;
+  --pc-ink: #050506;
+  --pc-card: #0E0E11;
+  --pc-white: #fff;
+  --pc-grey: #B4B4BC;
+  --pc-grey-2: #9B9BA3;
+  --pc-line: rgba(255, 255, 255, 0.14);
+  background: #050506;
+  color: #fff;
+}
+.powies-silver .pc-title,
+.powies-silver .pc-tagline,
+.powies-silver .pc-heading,
+.powies-silver .pc-heading--sm,
+.powies-silver .pc-brand,
+.powies-silver .pc-winner-name,
+.powies-silver .pc-card h3 { font-family: "PoWies Display", "Satoshi", system-ui, sans-serif; font-weight: 400; text-transform: uppercase; }
+.powies-silver .pc-bar { border-block-end-color: rgba(255, 255, 255, 0.14); }
+.powies-silver .pc-brand { color: #F2F2F5; font-size: 1.5rem; letter-spacing: 0.04em; }
+.powies-silver .pc-links a { color: #D6D6DC; }
+.powies-silver .pc-links a:hover,
+.powies-silver .pc-links a:focus-visible { color: #25F5C8; }
+.powies-silver .pc-badge {
+  border-color: rgba(255, 255, 255, 0.75);
+  background: linear-gradient(180deg, #ffffff 0%, #dcdce3 36%, #9a9aa4 55%, #e6e6ec 74%, #fbfbfd 100%);
+  color: #09090B;
+  font-family: "Satoshi", "Inter", sans-serif;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+.powies-silver .pc-badge:hover,
+.powies-silver .pc-badge:focus-visible { background: linear-gradient(180deg, #ffffff 0%, #ededf2 38%, #b3b3bc 57%, #f8f8fb 78%, #ffffff 100%); border-color: #fff; }
+
+.powies-silver .pc-hero {
+  background-color: #C9C9CE;
+  background-image:
+    radial-gradient(rgba(0, 0, 0, 0.13) 1px, transparent 1px),
+    repeating-linear-gradient(112deg, rgba(255, 255, 255, 0.10) 0 1px, rgba(0, 0, 0, 0.035) 1px 3px, rgba(255, 255, 255, 0) 3px 7px),
+    linear-gradient(112deg, #7F7F87 0%, #C4C4CB 11%, #F7F7FA 23%, #FFFFFF 32%, #D0D0D7 42%, #94949D 51%, #E8E8ED 60%, #FFFFFF 68%, #CECED5 79%, #8A8A92 91%, #696970 100%);
+  background-size: 16px 16px, auto, auto;
+  background-position: center center;
+  border-block-end: 1px solid #050506;
+}
+.powies-silver .pc-title {
+  margin: 0 0 1.25rem;
+  color: #08080A;
+  font-size: clamp(3.4rem, 9.6vw, 8.6rem);
+  line-height: 0.96;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5), 0 -1px 0 rgba(0, 0, 0, 0.25);
+}
+.powies-silver .pc-tagline {
+  max-width: 62rem;
+  margin: 0 auto 1.5rem;
+  color: #101013;
+  font-size: clamp(1.35rem, 2.8vw, 2.7rem);
+  line-height: 1.08;
+  letter-spacing: 0.03em;
+}
+.powies-silver .pc-meta { color: #101013; font-family: "Satoshi", sans-serif; font-size: clamp(0.98rem, 1.3vw, 1.08rem); font-weight: 500; }
+.powies-silver .pc-actions { margin-block-end: 2.5rem; }
+.powies-silver .pc-btn { border-radius: 4px; box-shadow: none; letter-spacing: 0.02em; }
+.powies-silver .pc-btn--primary { background: #0A0A0C; border-color: #0A0A0C; color: #fff; box-shadow: 0 14px 26px -14px rgba(0, 0, 0, 0.75); }
+.powies-silver .pc-btn--primary:hover,
+.powies-silver .pc-btn--primary:focus-visible { background: #232328; border-color: #232328; }
+.powies-silver .pc-btn--ghost { border-color: rgba(0, 0, 0, 0.75); background: rgba(255, 255, 255, 0.5); color: #09090B; }
+.powies-silver .pc-btn--ghost:hover,
+.powies-silver .pc-btn--ghost:focus-visible { border-color: #0A0A0C; background: #0A0A0C; color: #fff; }
+.powies-silver .pc-status-label { color: #16161A; font-family: "Satoshi", sans-serif; font-size: 1rem; font-weight: 500; }
+.powies-silver .pc-status-date { color: #08080A; font-family: "PoWies Display", "Satoshi", sans-serif; font-size: clamp(1.55rem, 2.9vw, 2.35rem); font-weight: 400; letter-spacing: 0.08em; }
+
+.powies-silver .pc-closed { background: #050506; padding-block: clamp(3rem, 6vw, 4.5rem); }
+.powies-silver .pc-closed-card {
+  max-width: 48rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+  background: linear-gradient(135deg, #FAFAFC 0%, #E2E2E7 40%, #C5C5CC 100%);
+  box-shadow: 0 26px 54px -22px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  color: #09090B;
+}
+.powies-silver .pc-closed-card h2 { margin: 0 0 1rem; color: #09090B; font-family: "PoWies Display", "Satoshi", sans-serif; font-size: clamp(1.25rem, 2.1vw, 1.6rem); font-weight: 400; line-height: 1.15; letter-spacing: 0.04em; text-transform: uppercase; }
+.powies-silver .pc-closed-card p { color: #24242A; }
+.powies-silver .pc-closed-card p:last-child { color: #37373F; }
+
+.powies-silver .pc-label { border: 1px solid rgba(255, 255, 255, 0.16); background: #111114; color: #E7E7EC; }
+.powies-silver .pc-heading,
+.powies-silver .pc-heading--sm {
+  background: none;
+  color: #D4D4DC;
+  -webkit-text-fill-color: #D4D4DC;
+  letter-spacing: 0.025em;
+  line-height: 1.08;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.2), 0 -1px 0 rgba(0, 0, 0, 0.55);
+}
+.powies-silver .pc-orange { background: none; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; }
+.powies-silver #mission .pc-heading { font-size: clamp(2.05rem, 3.9vw, 3.3rem); line-height: 1.08; }
+.powies-silver #winners .pc-heading { font-size: clamp(1.75rem, 2.8vw, 2.25rem); }
+.powies-silver #judges .pc-heading { font-size: clamp(1.65rem, 2.6vw, 2.1rem); }
+.powies-silver #categories .pc-heading,
+.powies-silver #sponsors .pc-heading { font-size: clamp(1.55rem, 2.35vw, 1.85rem); }
+.powies-silver .pc-heading--sm { font-size: clamp(1.5rem, 2.2vw, 1.75rem); font-weight: 400; }
+.powies-silver .pc-lede,
+.powies-silver .pc-kicker-line,
+.powies-silver .pc-sub { color: var(--pc-grey); }
+.powies-silver .pc-note { color: #A6A6AE; }
+
+.powies-silver .pc-artwork { max-width: 100%; margin: 0 auto clamp(2rem, 4vw, 3rem); }
+.powies-silver .pc-artwork img { display: block; width: 100%; height: auto; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; box-shadow: 0 26px 50px -22px rgba(0, 0, 0, 0.9); }
+.powies-silver .pc-pillars li { border: 1px solid rgba(255, 255, 255, 0.13); background: #0E0E11; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06); }
+.powies-silver .pc-pillar-art {
+  background-color: #060608;
+  background-image: url("data:image/svg+xml,%3Csvg width='26' height='26' viewBox='0 0 26 26' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='0' x2='0' y2='26' stroke='%233D3D44' stroke-width='1'/%3E%3Cline x1='0' y1='0' x2='26' y2='0' stroke='%233D3D44' stroke-width='1'/%3E%3Cline x1='26' y1='0' x2='26' y2='26' stroke='%233D3D44' stroke-width='1'/%3E%3Cline x1='0' y1='26' x2='26' y2='26' stroke='%233D3D44' stroke-width='1'/%3E%3C/svg%3E");
+  box-shadow: inset 0 2px 14px rgba(0, 0, 0, 0.85), inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+.powies-silver .pc-pillar-icon,
+.powies-silver .pc-pillar-icon--adoption,
+.powies-silver .pc-pillar-icon--quality {
+  background-image: radial-gradient(ellipse at top, #FFFFFF 0%, #D5D5DC 34%, #96969F 66%, #4E4E56 100%);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.38), inset 0 1px 1px rgba(255, 255, 255, 0.75), 0 8px 18px rgba(0, 0, 0, 0.55);
+}
+.powies-silver .pc-pillar-icon--adoption { background-image: radial-gradient(ellipse at top, #FAFAFC 0%, #C8C8D0 35%, #85858E 67%, #46464D 100%); }
+.powies-silver .pc-pillar-icon--quality { background-image: radial-gradient(ellipse at top, #FFFFFF 0%, #DCDCE2 33%, #A3A3AC 66%, #55555D 100%); }
+.powies-silver .pc-pillar-icon svg { color: #0B0B0E; }
+.powies-silver .pc-pillars h3 { color: #F3F3F6; }
+
+.powies-silver .pc-award-copy::before { background: linear-gradient(to bottom, #FFFFFF, rgba(255, 255, 255, 0.14)); }
+.powies-silver .pc-award-line { color: var(--pc-grey-2); }
+.powies-silver .pc-award-copy p:not(.pc-award-line) { color: #A6A6AE; }
+.powies-silver .pc-prize-row li { border: 1px solid rgba(255, 255, 255, 0.14); background: #0E0E11; color: #B4B4BC; }
+.powies-silver .pc-prize-row span { color: #F4F4F6; }
+.powies-silver .pc-statuette { border: 1px solid rgba(255, 255, 255, 0.13); background: #0E0E11; }
+.powies-silver .pc-statuette img { background: radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.12), rgba(12, 12, 14, 0.65) 55%, #070708 80%); }
+.powies-silver .pc-statuette figcaption { color: #B4B4BC; }
+
+.powies-silver .pc-winner { border: 1px solid rgba(255, 255, 255, 0.13); background: #0E0E11; }
+.powies-silver .pc-winner-cat { color: #25F5C8; font-family: "Inter", sans-serif; letter-spacing: 0.16em; }
+.powies-silver .pc-winner-name { color: #F4F4F6; font-size: clamp(1.75rem, 2.9vw, 2.3rem); letter-spacing: 0.03em; line-height: 1.04; }
+
+.powies-silver .pc-card { border: 1px solid rgba(255, 255, 255, 0.13); background: #0E0E11; }
+.powies-silver .pc-card h3 { color: #F3F3F6; font-size: 1.325rem; letter-spacing: 0.035em; line-height: 1.15; }
+.powies-silver .pc-card-sub { color: #9F9FA8; }
+.powies-silver .pc-card ul { color: #D4D4DA; }
+.powies-silver .pc-card li::before { color: #B7B7C0; }
+
+.powies-silver .pc-judge img { border-color: #5E5E67; background: #1A1A1E; filter: grayscale(1) contrast(1.04) brightness(0.96); }
+.powies-silver .pc-judge-name { color: #F2F2F5; }
+.powies-silver .pc-judge-role { color: #B0B0B8; }
+
+.powies-silver .pc-sponsors img { filter: grayscale(1) brightness(1.18) contrast(1.05); opacity: 0.92; }
+
+.powies-silver .pc-section--quote { background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px); }
+.powies-silver .pc-quote,
+.powies-silver .pc-quote cite { color: #C9C9D1; }
+
+.powies-silver .pc-rules { border: 1px solid rgba(255, 255, 255, 0.13); border-radius: 16px; background: #0E0E11; }
+.powies-silver .pc-rules > summary { font-family: "PoWies Display", "Satoshi", sans-serif; font-size: 1.1rem; font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase; }
+.powies-silver .pc-rules > summary::marker { color: #25F5C8; }
+.powies-silver .pc-rules-body { color: #CFCFD6; }
+.powies-silver .pc-rules-body h3 { color: #E4E4E9; }
+.powies-silver .pc-rules-body a { color: #25F5C8; }
+
+.powies-silver .pc-sources { color: #B4B4BC; }
+.powies-silver .pc-sources a { color: #ECECF0; text-decoration-color: rgba(255, 255, 255, 0.35); }
+.powies-silver .pc-sources a:hover,
+.powies-silver .pc-sources a:focus-visible,
+.powies-silver .pc-end a:hover,
+.powies-silver .pc-end a:focus-visible { color: #25F5C8; }
+
+@media (max-width: 47.99rem) {
+  .powies-silver .pc-links { display: none; }
+}
+@media (max-width: 40rem) {
+  .powies-silver .pc-title { font-size: clamp(3rem, 14.8vw, 4.2rem); }
+  .powies-silver .pc-tagline { font-size: clamp(1.15rem, 5vw, 1.65rem); }
+  .powies-silver #mission .pc-heading { font-size: clamp(1.7rem, 7.4vw, 2.4rem); }
+  .powies-silver #judges .pc-heading { font-size: clamp(1.45rem, 6.2vw, 1.85rem); }
+  .powies-silver .pc-heading,
+  .powies-silver .pc-heading--sm { letter-spacing: 0.018em; }
+}
