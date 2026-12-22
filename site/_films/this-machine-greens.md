@@ -4,7 +4,7 @@ title: "This Machine Greens"
 year: 2021
 type: Documentary
 director: "Jamie King"
-runtime: 102
+runtime: 38
 status: released
 release_date: "2021-09-14"
 tags:

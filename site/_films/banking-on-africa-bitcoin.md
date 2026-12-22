@@ -8,7 +8,7 @@ director: "Tamarin Gerriety"
 featuring:
   - "Alakanani Itireleng (SatoshiCentre, Botswana)"
   - "Lorien Gamaroff (Usizo, South Africa)"
-country: "South Africa"
+country: "United Kingdom"
 runtime: 48
 synopsis: >
   One of the first documentaries focused specifically on Bitcoin adoption in Africa, this 48-minute film follows Bitcoin pioneers building financial inclusion across the continent. Centers on Alakanani Itireleng's educational mission at Botswana's SatoshiCentre and grassroots Bitcoin communities throughout the region. Explores how Bitcoin enables leapfrogging traditional banking infrastructure and financial sovereignty in emerging markets. Produced with sponsorship from Luno, a leading cryptocurrency exchange.

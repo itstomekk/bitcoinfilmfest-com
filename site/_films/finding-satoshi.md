@@ -14,10 +14,10 @@ studio: "Tucker Tooley Entertainment, Fried Films"
 release_date: 2026-04-22
 featured: true
 essential_rank: 5
-poster: "/assets/images/cinema/films/finding-satoshi-poster.jpg"
-poster_alt: "Finding Satoshi investigative documentary poster featuring William D. Cohan and Tyler Maroney"
+poster: "/assets/images/cinema/films/finding-satoshi-poster-official.jpg"
+poster_alt: "Official poster for Finding Satoshi"
 poster_credit: "© Finding Satoshi Productions, Range Media Partners"
-poster_source_url: "https://www.complex.com/pop-culture/a/andrew-white/finding-satoshi-investigation-bitcoin-creator"
+poster_source_url: "https://www.imdb.com/title/tt40548010/"
 
 synopsis: "Investigative documentary revealing the four-year evidence-based investigation into Bitcoin's creator Satoshi Nakamoto, featuring William D. Cohan and Tyler Maroney tracing Bitcoin's origins through rare interviews with major crypto figures."
 
@@ -62,7 +62,6 @@ tags:
   - origins
   - cryptocurrency
   - blockchain
-list_poster: "/assets/images/cinema/films/finding-satoshi-list.jpg"
 ---
 
 ## Overview

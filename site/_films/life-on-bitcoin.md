@@ -25,11 +25,11 @@ bitcoin_angle: >
   living on the network—a foundational record of Bitcoin's early ecosystem.
 platform: "VidAngel; YouTube; iTunes; Amazon Prime Video; Apple TV"
 trailer: "https://www.youtube.com/watch?v=vmGDcDmu6ak"
-poster: "/assets/images/cinema/films/life-on-bitcoin-poster.jpg"
-poster_alt: "Promotional artwork reading Life on Bitcoin above a seated man and a red-haired woman in a green field, with snow-capped mountains behind them and a large gold Bitcoin coin in the foreground."
+poster: "/assets/images/cinema/films/life-on-bitcoin-poster-official.jpg"
+poster_alt: "Official poster for Life on Bitcoin"
 poster_credit: "Courtesy of SNS FiReFilms / Life on Bitcoin"
 poster_source: "Official Life on Bitcoin artwork"
-poster_source_url: "https://www.firefilms.org/life-on-bitcoin/"
+poster_source_url: "https://www.imdb.com/title/tt3910512/"
 poster_asset_type: "Landscape promotional key art"
 sources:
   - label: "Life on Bitcoin official film page"
@@ -40,5 +40,4 @@ sources:
     url: "https://tv.apple.com/au/movie/life-on-bitcoin/umc.cmc.2pwbkr52mzmrnkp5q1lgvpblu"
   - label: "The Hollywood Reporter — VidAngel Distribution"
     url: "https://www.hollywoodreporter.com/movies/movie-news/life-bitcoin-documentary-gets-vidangel-distribution-1017587"
-list_poster: "/assets/images/cinema/films/life-on-bitcoin-list.jpg"
 ---

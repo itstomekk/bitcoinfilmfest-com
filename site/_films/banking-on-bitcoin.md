@@ -13,11 +13,11 @@ studio: Gravitas Ventures
 release_date: 2015-02-12
 featured: false
 essential_rank: 7
-poster: "/assets/images/cinema/films/banking-on-bitcoin-poster.webp"
-poster_alt: "Landscape image with a centered Banking on Bitcoin poster on a white canvas, showing a gold Bitcoin piggy bank beneath the title Banking on Bitcoin and the tagline In Open-Source We Trust."
+poster: "/assets/images/cinema/films/banking-on-bitcoin-poster-official.jpg"
+poster_alt: "Official poster for Banking on Bitcoin"
 poster_credit: "Courtesy of Christopher Cannucciari / Dynamic Range"
 poster_source: "Official poster from Christopher Cannucciari's filmmaker portfolio"
-poster_source_url: "https://images.squarespace-cdn.com/content/v1/52efa20ae4b05875be7f8b74/1491077544793-Z5XDWDIIHL94R23L6Y4Q/bankingonbitcoin-poster.jpg"
+poster_source_url: "https://www.imdb.com/title/tt5033790/"
 poster_asset_type: "Official poster presentation"
 
 synopsis: "Explores the rise of Bitcoin and the personalities behind it, following early adopters and entrepreneurs navigating a financial revolution."
@@ -61,7 +61,6 @@ tags:
   - currency
   - blockchain
   - financial-innovation
-list_poster: "/assets/images/cinema/films/banking-on-bitcoin-list.jpg"
 ---
 
 ## Overview

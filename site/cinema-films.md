@@ -6,7 +6,7 @@ description: "A curated list of Bitcoin films: documentaries, features, shorts a
 permalink: /cinema/films/
 screen: paper
 hero_image: /assets/images/cinema/films-db/films-db-hero.jpg
-hero_alt: "An empty cinema hall seen from the back row, the screen glowing amber"
+hero_alt: "A wall of Bitcoin film posters from the database"
 ---
 
 {% assign all_films = site.films | sort: "title" %}
