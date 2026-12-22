@@ -572,7 +572,7 @@ p {
   background: var(--color-room);
   mix-blend-mode: multiply;
   opacity: 0;
-  animation: cinema-flicker-pulse 0.15s steps(2) infinite;
+  animation: cinema-flicker-pulse 0.1875s steps(2) infinite;
 }
 
 /* Keep the production projection neutral: texture only, never a color cast. */
@@ -804,7 +804,7 @@ p {
 
 @keyframes cinema-flicker-pulse {
   0% { opacity: 0; }
-  50% { opacity: 0.06; }
+  50% { opacity: 0.024; }
   100% { opacity: 0; }
 }
 
