@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-22 — Films database: lighter, clearer list
+
+- `/cinema/films/` shares its own header art as the social preview image. Site-wide, a page with header art (`hero_image` or `header_image`, for example the Kinoteka and Kino Amondo company pages) now uses it as its social preview when it has no poster or explicit `image`; film pages keep their poster.
+- List posters are 20% smaller, titles are larger, and every film has a two-sentence description under its title.
+- The list loads small WebP copies of the posters (about 0.6 MB, 1.3 MB on high-density screens, instead of about 33 MB). Run `python scripts/build_film_thumbs.py` after changing a poster.
+
 ## 2026-12-22 — Correct The Crypto Castle profile
 
 - Replaced unrelated documentary claims and a placeholder trailer with verified details and public sources for Viv Ford's comedy series.
