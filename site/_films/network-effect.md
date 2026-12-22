@@ -38,7 +38,7 @@ sources:
     url: "https://thecryptoradio.com/Bitcoin-s-untold-stories-earn-top-film-fest-prize"
   - label: "The Crypto Radio: Bitcoin FilmFest 2025, stories no one else is telling"
     url: "https://thecryptoradio.com/Bitcoin-FilmFest-2025-Stories-no-one-else-is-telling"
-poster: "/assets/images/cinema/films/network-effect-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Network Effect: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/network-effect-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Network Effect: a township on a hillside at dusk with lines of light linking the homes"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---

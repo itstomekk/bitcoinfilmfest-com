@@ -9,6 +9,7 @@ cast:
   - "TJ Murphy"
 studio: null
 company: null
+list_poster: "/assets/images/cinema/films/coined-in-watercolor-list.jpg"
 last_modified_at: 2026-11-21
 country: "USA / South Africa"
 runtime: 12

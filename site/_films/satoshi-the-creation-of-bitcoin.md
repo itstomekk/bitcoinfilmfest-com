@@ -7,7 +7,7 @@ status: released
 director: "Arthur Machado"
 studio: "Odd Global"
 company: null
-country: null
+country: "New Zealand"
 runtime: 2
 synopsis: >
   A two-minute poetic short by Arthur Machado that approaches the creation of
@@ -41,8 +41,10 @@ sources:
     url: "https://bitcoinfilmfest.com/bff25"
   - label: "BFF25 Event Recap — Best Short award"
     url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
-poster: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Satoshi, the Creation of Bitcoin: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-poster.jpg"
+poster_alt: "Official poster for Satoshi, the Creation of Bitcoin"
+poster_credit: "Arthur Machado / Odd Global"
+poster_source_url: "https://vimeo.com/948175350"
+list_poster: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-list.jpg"
 last_modified_at: 2026-12-09
 ---

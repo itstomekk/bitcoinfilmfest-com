@@ -7,6 +7,8 @@ status: released
 executive_producer: "Tim Tayshun"
 studio: "Bitcoin Video Magazine"
 company: null
+list_poster: "/assets/images/cinema/films/bitcoin-video-magazine-list.jpg"
+country: "United States"
 last_modified_at: 2026-11-07
 poster: "/assets/images/cinema/films/bitcoin-video-magazine-logo.jpg"
 poster_alt: "Bitcoin Video Magazine logo: a vintage television showing blue and purple static on a black background, with an orange frame, the orange Bitcoin symbol and the words bitcoin video magazine and www.BitcoinVideoMagazine.com."

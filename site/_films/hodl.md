@@ -16,11 +16,11 @@ company: null
 country: "USA"
 language: English
 runtime: 3
-poster: "/assets/images/cinema/films/hodl-title-card.jpg"
-poster_alt: "Dark, moody title card for HodL. A young man with curly auburn hair looks into the camera, lit in warm orange against blue out-of-focus lights. The title HodL is in large yellow letters on the left, with a short-film credit line to the Garcia Brothers below."
-poster_credit: "Courtesy of Ice Cream Entertainment / The Garcia Brothers"
+poster: "/assets/images/cinema/films/hodl-poster.jpg"
+poster_alt: "Official poster for HodL"
+poster_credit: "Ice Cream Entertainment / The Garcia Brothers"
 poster_source: "Official HodL title card, the YouTube thumbnail of the film on the Ice Cream Entertainment channel"
-poster_source_url: "https://www.youtube.com/watch?v=dktBrlikweo"
+poster_source_url: "https://indeehub.studio/film/3d9a2950-4eb9-49ed-95d9-a5c8d4443594"
 poster_asset_type: "Landscape title-card key art"
 synopsis: >
   Max Sullivan finds out that his uncle left him a healthy sum of bitcoin. He

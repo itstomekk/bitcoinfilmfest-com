@@ -10,9 +10,10 @@ studio: null
 company: null
 country: "Germany"
 runtime: 13
-poster: "/assets/images/cinema/films/the-1up-fever-poster.jpg"
+poster: "/assets/images/cinema/films/the-1up-fever-poster-official.jpg"
+poster_alt: "Official poster for The 1Up Fever"
 poster_credit: "Silvia Dal Dosso / The 1Up Fever"
-poster_source_url: "https://vimeo.com/71559751"
+poster_source_url: "https://www.imdb.com/title/tt3315984/"
 synopsis: >
   Berlin goes wild for an augmented-reality street game that lets players win
   Bitcoins. Silvia Dal Dosso's mockumentary mixes a fictional app, a real city

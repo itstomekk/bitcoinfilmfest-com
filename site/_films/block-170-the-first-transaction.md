@@ -8,6 +8,7 @@ director: "Jonathan Plesel and Thibault Zeller"
 cast: []
 studio: "Ambre Collective"
 company: null
+runtime: 3
 last_modified_at: 2026-12-09
 country: "France"
 platform: null
@@ -37,9 +38,9 @@ sources:
     url: "https://www.behance.net/gallery/127372449/BLOCK-170-The-First-Transaction"
   - label: "Bitcoin FilmFest on X: Block 170 wins at Indie Short Fest (April 20, 2023)"
     url: "https://x.com/bitcoinfilmfest/status/1649117480772595713"
-poster: "/assets/images/cinema/films/block-170-the-first-transaction-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Block 170: The First Transaction: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Block 170: The First Transaction: two giant stone figures in a desert passing a glowing orb"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 
 ## About the film

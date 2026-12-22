@@ -17,7 +17,7 @@ class ForgingACountryPageTest(unittest.TestCase):
         self.assertIn('Jessica Solce', page)
         self.assertIn('Encode Productions', page)
         self.assertIn('youtu.be/CvzSx5xfNIo', page)
-        self.assertIn('forging-a-country-title-card.jpg', page)
+        self.assertIn('forging-a-country-poster.jpg', page)
         self.assertIn('youtube-nocookie.com/embed/7M9TO7UjcKI', page)
         self.assertIn('forging-a-country-still-1.jpg', page)
         self.assertIn('Tiger Joseph', page)

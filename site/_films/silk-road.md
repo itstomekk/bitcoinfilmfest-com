@@ -47,4 +47,8 @@ sources:
   - label: "IMDb"
     url: "https://www.imdb.com/title/tt7937254/"
 featured: true
+poster: "/assets/images/cinema/films/silk-road-poster.jpg"
+poster_alt: "Official poster for Silk Road"
+poster_credit: "Lionsgate"
+poster_source_url: "https://tv.apple.com/us/movie/silk-road/umc.cmc.6dsvnb5iim9arqtnwludaw9rw"
 ---

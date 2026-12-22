@@ -4,6 +4,7 @@ description: "Explores the origins of an organic farmer's market in Uvita, Costa
 year: 2026
 type: Documentary
 status: released
+list_poster: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-list.jpg"
 last_modified_at: 2026-11-07
 director: "Matt Hornick (DirectorHodl)"
 producers:

@@ -57,8 +57,9 @@ sources:
     url: "https://www.nowtv.com/watch/lifehack/A5EK6sKrAayeLW8kVGgY5"
   - label: "British Cinematographer — Manchester Film Festival award"
     url: "https://britishcinematographer.co.uk/manchester-film-festival-celebrates-most-successful-edition"
-poster: "/assets/images/cinema/films/lifehack-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for LifeHack: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/lifehack-poster.jpg"
+poster_alt: "Official poster for LifeHack"
+poster_credit: "Bazelevs / Screenlife Liverpool"
+poster_source_url: "https://www.imdb.com/title/tt32135632/"
 last_modified_at: 2026-12-09
 ---

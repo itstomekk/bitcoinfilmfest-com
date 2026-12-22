@@ -26,9 +26,10 @@ studio: "New Roots Films"
 company: null
 country: "USA"
 runtime: 80
-poster: "/assets/images/cinema/films/god-bless-bitcoin-poster.jpg"
+poster: "/assets/images/cinema/films/god-bless-bitcoin-poster-official.jpg"
+poster_alt: "Official poster for God Bless Bitcoin"
 poster_credit: "God Bless Bitcoin / New Roots Films"
-poster_source_url: "https://www.youtube.com/watch?v=iEvSScm3BmE"
+poster_source_url: "https://www.imdb.com/title/tt32881100/"
 synopsis: >
   Through conversations with Bitcoin experts, financial voices and interfaith
   religious leaders, the film asks how money shapes the lives of working and
