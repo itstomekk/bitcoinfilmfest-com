@@ -7495,7 +7495,7 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
 
 .films-db {
   --hero-inset: calc(var(--frame-side) + clamp(0.5rem, 3vw, 3rem));
-  --db-poster: clamp(6rem, 12vw, 12rem);
+  --db-poster: clamp(4.8rem, 9.6vw, 9.6rem);
 }
 
 .films-db-hero {
@@ -7684,9 +7684,15 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
 
 .films-db-title {
   font-family: var(--font-display);
-  font-size: clamp(1.2rem, 1.9vw, 1.75rem);
+  font-size: clamp(1.45rem, 2.3vw, 2.15rem);
   line-height: 1.15;
   text-transform: uppercase;
+}
+
+.films-db-blurb {
+  max-width: 44rem;
+  font-size: var(--text-sm);
+  line-height: 1.45;
 }
 
 .films-db-director {
@@ -7757,7 +7763,7 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
 /* Phone: poster on the left, title and facts stacked on the right. */
 @media (max-width: 40rem) {
   .films-db {
-    --db-poster: 6.5rem;
+    --db-poster: 5.2rem;
   }
   .films-db-hero {
     min-height: 62svh;
@@ -7782,6 +7788,10 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
   }
   .films-db-name {
     align-self: end;
+  }
+  .films-db-title {
+    font-size: 1.3rem;
+    overflow-wrap: anywhere;
   }
   .films-db-cell {
     font-size: var(--text-sm);
