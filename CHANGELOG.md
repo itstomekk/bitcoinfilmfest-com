@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-22 — Softer film flicker
+
+- The projector-style brightness flicker behind every page is 60% weaker and 20% slower. It was distracting, most of all next to highlighted text, which stays still while the page around it pulses. The film grain, scratches and dust are unchanged.
+
 ## 2026-12-22 — Correct The Crypto Castle profile
 
 - Replaced unrelated documentary claims and a placeholder trailer with verified details and public sources for Viv Ford's comedy series.
