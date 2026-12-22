@@ -25,7 +25,7 @@
   One page, one correct Open Graph type. `article` for Reel entries, `video.movie`
   for film profiles, `website` for everything else.
 {% endcomment %}
-{%- if page.collection == 'films' %}{% assign seo_og_type = 'video.movie' %}{% elsif page.collection == 'reel' %}{% assign seo_og_type = 'article' %}{% else %}{% assign seo_og_type = 'website' %}{% endif %}
+{%- if page.collection == 'films' %}{% assign seo_og_type = page.film_og_type | default: 'video.movie' %}{% elsif page.collection == 'reel' %}{% assign seo_og_type = 'article' %}{% else %}{% assign seo_og_type = 'website' %}{% endif %}
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
 <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large' }}">
@@ -83,7 +83,7 @@
       "inLanguage": {{ site.lang | jsonify }}
     }{% if page.collection == 'films' %},
     {
-      "@type": "Movie",
+      "@type": {{ page.film_schema_type | default: 'Movie' | jsonify }},
       "name": {{ page.title | jsonify }},
       "url": {{ page.url | absolute_url | jsonify }},
       "description": {{ schema_description | jsonify }},
