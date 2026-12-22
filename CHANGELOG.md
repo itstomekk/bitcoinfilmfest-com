@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-22 — Films database redesign and a poster for every film
+
+- `/cinema/films/` opens with a full-width header image like the film pages, then a full-width table: poster, title and director, year, length, country and type. Posters are much larger, the year has its own column, and the status tags are gone. Films in development or production move to their own section below, "Films we are waiting for", on a dark navy band.
+- Every film now has a poster. 24 film pages that showed a plain title card, a still or nothing get the film's official poster or key art, credited to the rights holder with a source link. 17 films with no official poster yet (including every in-development title) get poster artwork made by Bitcoin FilmFest, credited as such. Wide key art gets a portrait list version so it is not cropped in the table.
+- Filled missing runtimes and countries from primary sources (festival listings, distributor pages, the films' own uploads) for 12 films. No existing value was changed.
+
 ## 2026-12-20 — PoWies archive: silver awards theme
 
 - `/powies/` now uses the silver PoWies design: brushed silver hero, Olivers Barney (PoWies Display) wordmark and headings, graphite sections, silver medallions, grayscale judge portraits and sponsor logos, the POW! key art in the mission section and a restrained mint accent. The archive facts, winners, categories, judges, sponsors, 2025 terms and dates are unchanged; the page stays a public archive with no submission form, countdown or entry UI.

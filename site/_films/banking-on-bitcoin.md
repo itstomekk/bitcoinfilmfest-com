@@ -61,6 +61,7 @@ tags:
   - currency
   - blockchain
   - financial-innovation
+list_poster: "/assets/images/cinema/films/banking-on-bitcoin-list.jpg"
 ---
 
 ## Overview

@@ -18,7 +18,7 @@ PAGES = {
     ),
     'my-trust-in-you-is-broken': (
         ['Parker Worthington', 'Documentary', 'BTCPay Server', 'Audience Choice',
-         'my-trust-in-you-is-broken-title-card.jpg', '8ywHizrZfAo', 'CjpfAZdFbOw'],
+         'my-trust-in-you-is-broken-poster.jpg', '8ywHizrZfAo', 'CjpfAZdFbOw'],
         'PT42M',
     ),
     'finding-home': (

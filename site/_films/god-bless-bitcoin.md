@@ -59,4 +59,5 @@ sources:
     url: "https://www.newrootsfilms.com/godblessbitcoin"
   - label: "Bitcoin 2024 — world premiere listing"
     url: "https://b.tc/conference/2024/god-bless-bitcoin"
+list_poster: "/assets/images/cinema/films/god-bless-bitcoin-list.jpg"
 ---

@@ -33,8 +33,9 @@ sources:
     url: "https://www.primevideo.com"
 bff_screening: null
 featured: false
-poster: "/assets/images/cinema/films/bitcoin-digital-gold-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Bitcoin: Digital Gold: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bitcoin-digital-gold-poster.jpg"
+poster_alt: "Official poster for Bitcoin: Digital Gold"
+poster_credit: "3DCH Media / Torsten Hoffmann"
+poster_source_url: "https://www.primevideo.com/detail/0H5AX1400GLGDCTIDLEOW0ILB8"
 last_modified_at: 2026-12-09
 ---

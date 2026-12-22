@@ -44,9 +44,9 @@ sources:
     url: "https://kylehuber.com/2026/11/03/the-bitcoin-revolution-indonesia-tried-to-stop/"
   - label: "My First Bitcoin on X: Episode 2, Indonesia, is out now"
     url: "https://x.com/MyFirstBitcoin_/status/2117432117067981115"
-poster: "/assets/images/cinema/films/bigger-than-bitcoin-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Bigger Than Bitcoin: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bigger-than-bitcoin-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Bigger Than Bitcoin: an East African hillside at dusk with people walking to an evening meetup"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 
 ## About the series

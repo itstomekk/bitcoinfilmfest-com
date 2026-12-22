@@ -40,4 +40,5 @@ sources:
     url: "https://tv.apple.com/au/movie/life-on-bitcoin/umc.cmc.2pwbkr52mzmrnkp5q1lgvpblu"
   - label: "The Hollywood Reporter — VidAngel Distribution"
     url: "https://www.hollywoodreporter.com/movies/movie-news/life-bitcoin-documentary-gets-vidangel-distribution-1017587"
+list_poster: "/assets/images/cinema/films/life-on-bitcoin-list.jpg"
 ---

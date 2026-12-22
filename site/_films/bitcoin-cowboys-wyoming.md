@@ -7,7 +7,7 @@ status: released
 director: null
 studio: null
 country: "USA"
-runtime: null
+runtime: 24
 synopsis: >
   Wyoming pursues becoming the US cryptocurrency capital through novel regulatory
   policies, including the first SPDI bank charter. The film examines whether this
@@ -31,8 +31,9 @@ sources:
     url: "https://www.wyomingnews.com/news/local_news/five-blockchain-banks-may-open-soon-in-wyoming/article_c6581e29-539e-5dea-856b-bc4215277b1b.html"
 bff_screening: null
 featured: false
-poster: "/assets/images/cinema/films/bitcoin-cowboys-wyoming-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Bitcoin Cowboys: Will Wyoming Become the Next Crypto Capital?: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bitcoin-cowboys-wyoming-poster.jpg"
+poster_alt: "Official poster for Bitcoin Cowboys: Will Wyoming Become the Next Crypto Capital?"
+poster_credit: "Motivo Media"
+poster_source_url: "https://anthemfilmfestival.com/films/bitcoin-cowboys-will-wyoming-become-the-next-crypto-capital/"
 last_modified_at: 2026-12-09
 ---

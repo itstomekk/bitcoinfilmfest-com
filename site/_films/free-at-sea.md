@@ -40,9 +40,9 @@ tags:
   - Maritime
   - In-Production
   - Oswald-Horowitz
-poster: "/assets/images/cinema/films/free-at-sea-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Free at Sea: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/free-at-sea-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Free at Sea: a small floating home on a dark ocean with a huge wave on the horizon"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-10
 ---
 

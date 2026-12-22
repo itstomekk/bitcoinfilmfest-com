@@ -75,4 +75,5 @@ sources:
     url: "https://www.imdb.com/title/tt33600145/fullcredits"
   - label: "CNN — Peter Todd's response to the film's claim"
     url: "https://www.cnn.com/2024/10/08/investing/satoshi-nakamoto-identity"
+list_poster: "/assets/images/cinema/films/money-electric-the-bitcoin-mystery-list.jpg"
 ---

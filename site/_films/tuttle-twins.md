@@ -12,6 +12,7 @@ cast:
   - "William Lucas (Grandma Gabby)"
 studio: "Angel Studios"
 company: "Harmon Brothers"
+poster_source_url: "https://www.imdb.com/title/tt14330440/"
 last_modified_at: 2026-12-09
 country: USA
 language: English
@@ -52,9 +53,9 @@ sources:
     url: "https://cryptoslate.com/tuttle-twins-kids-cartoon-to-feature-episode-on-bitcoin/"
   - label: "Wikipedia: Tuttle Twins (creator, production companies, first release 30 June 2021)"
     url: "https://en.wikipedia.org/wiki/The_Tuttle_Twins"
-poster: "/assets/images/cinema/films/tuttle-twins-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Tuttle Twins: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/tuttle-twins-poster.jpg"
+poster_alt: "Official poster for Tuttle Twins"
+poster_credit: "Angel Studios"
 ---
 
 ## About the series

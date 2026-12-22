@@ -27,9 +27,12 @@ platforms:
   - YouTube
   - Online Premiere
 funding: "Bitcoin crowdfunded (first fully Bitcoin-financed documentary)"
-poster: "/assets/images/cinema/films/this-machine-greens-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for This Machine Greens: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/this-machine-greens-poster.jpg"
+poster_alt: "Official poster for This Machine Greens"
+poster_credit: "Bitcoin Movie Club / Schism Films / L9 Goodies / Swan Bitcoin"
+poster_source_url: "https://www.imdb.com/title/tt15413222/"
+list_poster: "/assets/images/cinema/films/this-machine-greens-list.jpg"
+country: "United States"
 last_modified_at: 2026-12-09
 official_links:
   - label: "IMDb — This Machine Greens (2021)"

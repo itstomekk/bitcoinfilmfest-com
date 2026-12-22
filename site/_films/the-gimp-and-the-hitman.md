@@ -16,7 +16,7 @@ cast:
 studio: "Baby D Productions"
 company: null
 country: "Greece"
-runtime: null
+runtime: 90
 synopsis: >
   A scheming couple try to embezzle the Bitcoin fortune of a wealthy professor
   who has put his entire net worth into Bitcoin. A dark comedy-thriller of
@@ -55,4 +55,8 @@ sources:
     url: "https://www.babydproductions.com/post/new-trailer-gimp-and-the-hitman"
 bff_screening: "BFF'26 selection, online (VOD) after the festival"
 featured: true
+poster: "/assets/images/cinema/films/the-gimp-and-the-hitman-poster.jpg"
+poster_alt: "Official poster for The Gimp and the Hitman"
+poster_credit: "Baby D Productions"
+poster_source_url: "https://www.imdb.com/title/tt19799572/"
 ---

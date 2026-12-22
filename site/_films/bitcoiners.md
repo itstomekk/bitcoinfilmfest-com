@@ -13,7 +13,7 @@ cast:
   - "Saifedean Ammous"
 studio: null
 country: "USA"
-runtime: null
+runtime: 86
 poster: "/assets/images/cinema/films/bitcoiners-poster.jpg"
 poster_credit: "Bitcoiners Movie production"
 poster_source_url: "https://web.archive.org/web/2024/https://bitcoinersmovie.com/"

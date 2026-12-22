@@ -7484,3 +7484,312 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
   .powies-silver .pc-heading,
   .powies-silver .pc-heading--sm { letter-spacing: 0.018em; }
 }
+
+
+/* Films database (/cinema/films/, 2026-12 redesign). Full-width header art like the
+   film pages, then a full-width table: poster, title, year, length, country, type.
+   Released films on paper; "Films we are waiting for" on a dark band below. */
+.screen-canvas > .inner:has(> .films-db) {
+  padding-block-start: 0;
+}
+
+.films-db {
+  --hero-inset: calc(var(--frame-side) + clamp(0.5rem, 3vw, 3rem));
+  --db-poster: clamp(6rem, 12vw, 12rem);
+}
+
+.films-db-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100cqw;
+  max-width: none;
+  min-height: 72svh;
+  margin-inline: calc(50% - 50cqw);
+  margin-block: 0 var(--space-xl);
+  background-color: var(--color-room);
+  background-position: center 45%;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.films-db-hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 0.55) 0, transparent 7rem),
+    linear-gradient(90deg, color-mix(in oklch, var(--color-room) 80%, transparent) 0%, transparent 65%),
+    linear-gradient(180deg, transparent 40%, color-mix(in oklch, var(--color-room) 70%, transparent) 75%, var(--color-room) 100%);
+}
+
+.films-db-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 62rem;
+  padding-inline: var(--hero-inset) var(--frame-side);
+  padding-block-end: var(--space-2xl);
+  color: #fff;
+}
+
+.films-db-kicker {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.8);
+}
+
+.films-db-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.4rem, 7vw, 5.75rem);
+  line-height: 1;
+  text-shadow: 0 2px 4px rgb(0 0 0 / 0.6), 0 4px 24px rgb(0 0 0 / 0.75);
+}
+
+.films-db-lede {
+  max-width: 46rem;
+  margin: var(--space-md) 0 0;
+  color: var(--color-on-dark);
+  font-size: var(--text-md);
+  line-height: 1.45;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.85);
+}
+
+.films-db-intro,
+.films-db-section {
+  width: 100cqw;
+  max-width: none;
+  margin-inline: calc(50% - 50cqw);
+  padding-inline: var(--hero-inset);
+  box-sizing: border-box;
+}
+
+.films-db-intro p {
+  max-width: var(--prose-max);
+  margin: 0 0 var(--space-xl);
+  color: var(--color-ink-2);
+}
+
+.films-db-section {
+  padding-block: var(--space-lg) var(--space-2xl);
+}
+
+.films-db-heading {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-md);
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  line-height: 1.1;
+}
+
+.films-db-heading span {
+  color: var(--color-muted);
+  font-size: 0.55em;
+}
+
+.films-db-note {
+  max-width: var(--prose-max);
+  margin: calc(var(--space-xs) * -1) 0 var(--space-lg);
+  font-size: var(--text-sm);
+}
+
+/* Shared column grid for the header row and every film row. */
+.films-db-head,
+.films-db-link {
+  display: grid;
+  grid-template-columns:
+    var(--db-poster)
+    minmax(0, 1fr)
+    4.5rem
+    6.5rem
+    minmax(7rem, 11rem)
+    minmax(7rem, 10rem);
+  align-items: center;
+  column-gap: clamp(var(--space-md), 2.2vw, var(--space-xl));
+}
+
+.films-db-head {
+  padding-block: var(--space-xs);
+  border-block-end: var(--rule-thin) solid var(--color-ink);
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.films-db-facts {
+  display: contents;
+}
+
+.films-db-list {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.films-db-row {
+  display: block;
+  width: 100%;
+  max-width: none;
+  border-block-end: var(--rule-thin) solid var(--color-rule);
+}
+
+.films-db-link {
+  width: 100%;
+  box-sizing: border-box;
+  padding-block: var(--space-sm);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+
+.films-db-link:hover,
+.films-db-link:focus-visible {
+  background: var(--color-paper-2);
+}
+
+.films-db-poster {
+  display: block;
+  aspect-ratio: 2 / 3;
+  width: var(--db-poster);
+  background: var(--color-room);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.25);
+  overflow: hidden;
+}
+
+.films-db-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  transition: transform var(--dur-long) var(--ease-out);
+}
+
+.films-db-link:hover .films-db-poster img {
+  transform: scale(1.04);
+}
+
+.films-db-name {
+  display: grid;
+  gap: var(--space-2xs);
+  min-width: 0;
+}
+
+.films-db-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.9vw, 1.75rem);
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.films-db-director {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.films-db-cell {
+  font-size: var(--text-base);
+}
+
+.films-db-type {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Waiting list: its own dark band across the screen. */
+.films-db-section--waiting {
+  margin-block-start: var(--space-xl);
+  padding-block: var(--space-2xl) var(--space-3xl);
+  background: oklch(20% 0.04 250);
+  color: var(--color-on-dark);
+}
+
+.films-db-section--waiting .films-db-heading,
+.films-db-section--waiting .films-db-link {
+  color: var(--color-on-dark);
+}
+
+.films-db-section--waiting .films-db-heading span,
+.films-db-section--waiting .films-db-director,
+.films-db-section--waiting .films-db-type,
+.films-db-section--waiting .films-db-head {
+  color: color-mix(in oklch, var(--color-on-dark) 62%, transparent);
+}
+
+.films-db-section--waiting .films-db-note {
+  color: color-mix(in oklch, var(--color-on-dark) 80%, transparent);
+}
+
+.films-db-section--waiting .films-db-head {
+  border-block-end-color: var(--color-accent);
+}
+
+.films-db-section--waiting .films-db-row {
+  border-block-end-color: oklch(32% 0.04 250);
+}
+
+.films-db-section--waiting .films-db-link:hover,
+.films-db-section--waiting .films-db-link:focus-visible {
+  background: oklch(25% 0.045 250);
+}
+
+/* Tablet: drop the type column into the title cell. */
+@media (max-width: 64rem) {
+  .films-db-head,
+  .films-db-link {
+    grid-template-columns: var(--db-poster) minmax(0, 1fr) 4rem 5.5rem minmax(6rem, 10rem);
+  }
+  .films-db-head span:last-child,
+  .films-db-type {
+    display: none;
+  }
+}
+
+/* Phone: poster on the left, title and facts stacked on the right. */
+@media (max-width: 40rem) {
+  .films-db {
+    --db-poster: 6.5rem;
+  }
+  .films-db-hero {
+    min-height: 62svh;
+  }
+  .films-db-head {
+    display: none;
+  }
+  .films-db-link {
+    grid-template-columns: var(--db-poster) minmax(0, 1fr);
+    align-items: center;
+  }
+  .films-db-poster {
+    grid-row: span 2;
+  }
+  .films-db-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs) var(--space-sm);
+    grid-column: 2;
+    align-self: start;
+    font-size: var(--text-sm);
+  }
+  .films-db-name {
+    align-self: end;
+  }
+  .films-db-cell {
+    font-size: var(--text-sm);
+  }
+  .films-db-cell:empty {
+    display: none;
+  }
+  .films-db-type {
+    display: inline;
+  }
+}

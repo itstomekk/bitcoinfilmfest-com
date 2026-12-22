@@ -13,10 +13,10 @@ studio: Independent Production
 release_date: 2014-01-06
 featured: false
 essential_rank: 7
-poster: "/assets/images/cinema/films/rise-and-rise-still-1.jpg"
-poster_alt: "Mark Karpeles at the Mt. Gox server farm in The Rise and Rise of Bitcoin"
-poster_credit: "© The Rise and Rise of Bitcoin, Nicholas Mross"
-poster_source_url: "https://bitcoindoc.com/image-gallery"
+poster: "/assets/images/cinema/films/the-rise-and-rise-of-bitcoin-poster.jpg"
+poster_alt: "Official poster for The Rise and Rise of Bitcoin"
+poster_credit: "Gravitas Ventures"
+poster_source_url: "https://bitcoindoc.com/shop/product/details/952/bitcoin-full-size-movie-poster?r="
 stills:
   - path: "/assets/images/cinema/films/rise-and-rise-still-2.jpg"
     alt: "Daniel Mross checking Bitcoin price movement — The Rise and Rise of Bitcoin"

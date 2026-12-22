@@ -62,6 +62,7 @@ tags:
   - origins
   - cryptocurrency
   - blockchain
+list_poster: "/assets/images/cinema/films/finding-satoshi-list.jpg"
 ---
 
 ## Overview

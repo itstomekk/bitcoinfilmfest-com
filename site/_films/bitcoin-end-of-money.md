@@ -40,4 +40,9 @@ sources:
     url: "https://ihavenotv.com/bitcoin-the-end-of-money-as-we-know-it"
 bff_screening: null
 featured: true
+poster: "/assets/images/cinema/films/bitcoin-end-of-money-poster.jpg"
+poster_alt: "Official poster for Bitcoin: The End of Money as We Know It"
+poster_credit: "3D Content Hub / Torsten Hoffmann"
+poster_source_url: "https://www.imdb.com/title/tt4654844/"
+list_poster: "/assets/images/cinema/films/bitcoin-end-of-money-list.jpg"
 ---

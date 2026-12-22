@@ -1,0 +1,28 @@
+{% comment %}
+  One row of the /cinema/films/ database table (2026-12 redesign).
+  Columns: poster | title + director | year | length | country | type.
+  The list poster is `list_poster` (a portrait version made for wide key art),
+  then `poster`, then the first still.
+{% endcomment %}
+{% assign row = include.entry %}
+{% assign thumb = row.list_poster | default: row.poster %}
+{% if thumb == nil and row.stills and row.stills.size > 0 %}{% assign thumb = row.stills[0].path %}{% endif %}
+{% assign rt = row.runtime | append: '' %}
+{% assign country = row.country | default: row.countries | append: '' | replace: ' / ', ', ' | replace: 'United States', 'USA' | replace: 'United Kingdom', 'UK' %}
+{% assign director = row.director | default: row.directors %}
+{% if director.first %}{% assign director = director | join: ', ' %}{% endif %}
+<li class="films-db-row">
+  <a class="films-db-link" href="{{ row.url | relative_url }}">
+    <span class="films-db-poster">{% if thumb %}<img src="{{ thumb | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}</span>
+    <span class="films-db-name">
+      <span class="films-db-title">{{ row.title }}</span>
+      {% if director and director != "" %}<span class="films-db-director">{{ director }}</span>{% endif %}
+    </span>
+    <span class="films-db-facts">
+    <span class="films-db-cell films-db-year" data-label="Year">{{ row.year | default: "TBA" }}</span>
+    <span class="films-db-cell films-db-length" data-label="Length">{% if row.runtime %}{% if rt contains 'min' %}{{ rt | replace: ' per episode', ' / ep' | replace: ' (planned)', '' }}{% else %}{{ rt }} min{% endif %}{% endif %}</span>
+    <span class="films-db-cell films-db-country" data-label="Country">{% if country != "" %}{{ country }}{% endif %}</span>
+    <span class="films-db-cell films-db-type" data-label="Type">{{ row.type }}</span>
+    </span>
+  </a>
+</li>

@@ -41,4 +41,5 @@ sources:
     url: "https://www.imdb.com/title/tt3315984/"
   - label: "Nerds of a Feather — festival history"
     url: "http://www.nerds-feather.com/2023/07/festival-view-1-up-fever.html"
+list_poster: "/assets/images/cinema/films/the-1up-fever-list.jpg"
 ---

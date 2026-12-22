@@ -8,6 +8,7 @@ director: "Tomer Kantor"
 studio: "Proof of Work Media"
 country: "UK / El Salvador"
 runtime: 50
+poster_source_url: "https://www.imdb.com/title/tt20222206/"
 last_modified_at: 2026-12-09
 synopsis: >
   An experimental documentary exploring El Salvador's groundbreaking decision to make Bitcoin legal tender and challenge
@@ -45,7 +46,7 @@ sources:
     url: "https://www.dw.com/en/bitcoin-in-latin-america-a-digital-gold-rush-begins/a-65972892"
 bff_screening: "BFF'23 (March 2023, Warsaw)"
 featured: false
-poster: "/assets/images/cinema/films/bond-to-unbind-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Bond to Unbind: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bond-to-unbind-poster.jpg"
+poster_alt: "Official poster for Bond to Unbind"
+poster_credit: "Proof of Work Media"
 ---
