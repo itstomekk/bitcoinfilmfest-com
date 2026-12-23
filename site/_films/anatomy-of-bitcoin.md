@@ -42,8 +42,8 @@ sources:
     url: "https://github.com/bitcoinanatomy/bitcoinanatomy"
   - label: "High Hash Rate podcast: The Anatomy of Bitcoin with Pedro (30 Jan 2024)"
     url: "https://rss.com/podcasts/high-hash-rate/1323276/"
-poster: "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Anatomy of Bitcoin: an engraved golden coin opened like an anatomy plate, showing chains of blocks inside"
+poster: "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Anatomy of Bitcoin: a colossal gridded monolith rising from white fog, a chain of blocks behind it and one orange seam of light"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 

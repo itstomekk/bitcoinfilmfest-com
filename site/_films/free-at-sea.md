@@ -40,8 +40,8 @@ tags:
   - Maritime
   - In-Production
   - Oswald-Horowitz
-poster: "/assets/images/cinema/films/free-at-sea-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Free at Sea: a small floating home on a dark ocean with a huge wave on the horizon"
+poster: "/assets/images/cinema/films/free-at-sea-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Free at Sea: a small white seastead under a huge breaking wave at dusk"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-10
 ---

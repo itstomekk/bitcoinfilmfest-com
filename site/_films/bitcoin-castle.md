@@ -74,7 +74,7 @@ sources:
   - label: "Einundzwanzig podcast, episode 28: Schloss Bitcoin (April 2020)"
     url: "https://www.podcast.de/episode/625055784/28-schloss-bitcoin"
 bff_screening: "BFF'26 Official Selection, Best Movie and Audience Choice (June 2026, Warsaw)"
-poster: "/assets/images/cinema/films/bitcoin-castle-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Bitcoin Castle: an old castle in a thunderstorm with one lit window"
+poster: "/assets/images/cinema/films/bitcoin-castle-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Bitcoin Castle: a château at dusk in blue duotone among bare branches, with one amber arched window"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
