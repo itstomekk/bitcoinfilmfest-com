@@ -44,9 +44,10 @@ sources:
     url: "https://kylehuber.com/2026/11/03/the-bitcoin-revolution-indonesia-tried-to-stop/"
   - label: "My First Bitcoin on X: Episode 2, Indonesia, is out now"
     url: "https://x.com/MyFirstBitcoin_/status/2117432117067981115"
-poster: "/assets/images/cinema/films/bigger-than-bitcoin-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Bigger Than Bitcoin: an East African hillside at dusk with people walking to an evening meetup"
-poster_credit: "Poster artwork by Bitcoin FilmFest"
+poster: "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg"
+poster_alt: "Official poster for Bigger Than Bitcoin"
+poster_credit: "My First Bitcoin"
+poster_source_url: "https://www.linkedin.com/posts/myfirstbitcoinorg_our-documentary-bigger-than-bitcoin-activity-7511571295201894400-59gf"
 ---
 
 ## About the series

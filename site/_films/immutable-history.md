@@ -49,8 +49,8 @@ sources:
     url: "https://www.simpleproof.com"
   - label: "Vimeo: Immutable History, Chapter 1"
     url: "https://vimeo.com/1061850979"
-poster: "/assets/images/cinema/films/immutable-history-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Immutable History: a small county courthouse at night with one lit window"
+poster: "/assets/images/cinema/films/immutable-history-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Immutable History: a wooden ballot box on an empty Georgia road at dawn, its shadow shaped like a chain"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 

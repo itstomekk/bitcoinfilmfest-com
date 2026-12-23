@@ -39,8 +39,8 @@ sources:
     url: "https://stacker.news/items/1408454"
   - label: "BitChamler on the DvadesetJedan community page"
     url: "https://dvadesetjedan.com/iz-zajednice/bitchamler/"
-poster: "/assets/images/cinema/films/bitchamler-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for BitChamler: a crew on a misty river hauling scrap metal from the water"
+poster: "/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for BitChamler: two crew members in an orange boat haul scrap from a river as it turns into gold coins"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 

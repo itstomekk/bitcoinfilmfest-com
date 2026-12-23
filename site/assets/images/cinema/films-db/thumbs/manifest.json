@@ -3,9 +3,9 @@
   "sha1": "3cd835eea3f31c0dd51ae3da85ad47c210079c74",
   "source": "/assets/images/cinema/films/aimy-in-a-cage-poster.png"
  },
- "anatomy-of-bitcoin-bff-poster": {
-  "sha1": "d937f0f6384ba06183a48c03c42459fe270fc288",
-  "source": "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster.jpg"
+ "anatomy-of-bitcoin-bff-poster-v2": {
+  "sha1": "53770e07d5fc348853183612cb9f5b43573050e8",
+  "source": "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster-v2.jpg"
  },
  "banking-on-africa-bitcoin-poster": {
   "sha1": "f64e1f4f580c95b8da279918ae8f23f4236b033f",
@@ -15,21 +15,21 @@
   "sha1": "715c4713db71616f613004c27ada925dc6745a23",
   "source": "/assets/images/cinema/films/banking-on-bitcoin-poster-official.jpg"
  },
- "bigger-than-bitcoin-bff-poster": {
-  "sha1": "63aebdd6500f4b7db769b0ffb3ebbe672773583d",
-  "source": "/assets/images/cinema/films/bigger-than-bitcoin-bff-poster.jpg"
+ "bigger-than-bitcoin-poster": {
+  "sha1": "cd969eb5e8618776498acdd99b1f461708afd14c",
+  "source": "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg"
  },
- "bitchamler-bff-poster": {
-  "sha1": "c337b4e9ba29d621c08fef72cd35267469b1a30f",
-  "source": "/assets/images/cinema/films/bitchamler-bff-poster.jpg"
+ "bitchamler-bff-poster-v2": {
+  "sha1": "3dcf4bf30a4a3065b0537d57e455e4181545359f",
+  "source": "/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg"
  },
  "bitcoin-and-friends-list": {
   "sha1": "540deda7d82fc847af4e21ddacec477e21c6c2fb",
   "source": "/assets/images/cinema/films/bitcoin-and-friends-list.jpg"
  },
- "bitcoin-castle-bff-poster": {
-  "sha1": "b5eeb767538dc6096eb638f2662844d13aaa03da",
-  "source": "/assets/images/cinema/films/bitcoin-castle-bff-poster.jpg"
+ "bitcoin-castle-bff-poster-v2": {
+  "sha1": "7e8bece5b792ef329774d732d971d14b452768df",
+  "source": "/assets/images/cinema/films/bitcoin-castle-bff-poster-v2.jpg"
  },
  "bitcoin-cowboys-wyoming-poster": {
   "sha1": "9895460d092ca42023ce3adfd0074ed74367acec",
@@ -71,17 +71,17 @@
   "sha1": "5e5f1bc09bb19e540c0aea68a89cef7055486fa2",
   "source": "/assets/images/cinema/films/bleep-key-art.jpg"
  },
- "block-170-the-first-transaction-bff-poster": {
-  "sha1": "ef3c3d49c5bd6da799d0f28651fde111865956df",
-  "source": "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster.jpg"
+ "block-170-the-first-transaction-bff-poster-v2": {
+  "sha1": "9392027dc6fa461bc16046de1a21295f96d028e5",
+  "source": "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg"
  },
  "bond-to-unbind-poster": {
   "sha1": "6ca413f97e9c7f81530e3bb5ba6a450f06b70daa",
   "source": "/assets/images/cinema/films/bond-to-unbind-poster.jpg"
  },
- "build-on-bitcoin-bulgarian-journey-bff-poster": {
-  "sha1": "477bba7e6462741df0e16741e39293bcda6774e3",
-  "source": "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster.jpg"
+ "build-on-bitcoin-bulgarian-journey-bff-poster-v2": {
+  "sha1": "40a34ebf06f63d0bacc366bad23f3f6b7850e634",
+  "source": "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster-v2.jpg"
  },
  "coined-in-watercolor-list": {
   "sha1": "038d72ad8464cbccc2ff044302f96c9e8bb299ec",
@@ -91,9 +91,9 @@
   "sha1": "6601d67998bbe43a6109002298e8a7cdea5fae42",
   "source": "/assets/images/cinema/films/cold-wallet-poster.jpg"
  },
- "comeback-country-bff-poster": {
-  "sha1": "9f3626cf83a84c2dab1feac5a62c9dc9f5355568",
-  "source": "/assets/images/cinema/films/comeback-country-bff-poster.jpg"
+ "comeback-country-bff-poster-v2": {
+  "sha1": "02330d5374cb1cff99d05e708cac1566f8872bff",
+  "source": "/assets/images/cinema/films/comeback-country-bff-poster-v2.jpg"
  },
  "cryptopia-poster": {
   "sha1": "a33d284da8a7d107e07bc6556fde014f5a13e5cd",
@@ -123,17 +123,17 @@
   "sha1": "af4e8d9ee07eb3aaf8536957b3888d0a42e746d9",
   "source": "/assets/images/cinema/films/finding-satoshi-poster-official.jpg"
  },
- "follow-the-money-bff-poster": {
-  "sha1": "ec8ce699d31cede15aee0b29aec8880634e02cd3",
-  "source": "/assets/images/cinema/films/follow-the-money-bff-poster.jpg"
+ "follow-the-money-bff-poster-v2": {
+  "sha1": "426ec521557b2f956b1c09bde6ec27e02ec65717",
+  "source": "/assets/images/cinema/films/follow-the-money-bff-poster-v2.jpg"
  },
  "forging-a-country-poster": {
   "sha1": "7669864a74fb1f09ad31abd553f1d00747194b24",
   "source": "/assets/images/cinema/films/forging-a-country-poster.jpg"
  },
- "free-at-sea-bff-poster": {
-  "sha1": "6deaf1d2e3c507c99b3f770b44c632203aa2213e",
-  "source": "/assets/images/cinema/films/free-at-sea-bff-poster.jpg"
+ "free-at-sea-bff-poster-v2": {
+  "sha1": "2b8fc46b79ed13a2b84d9a97792a0fb2e435b2e9",
+  "source": "/assets/images/cinema/films/free-at-sea-bff-poster-v2.jpg"
  },
  "god-bless-bitcoin-poster-official": {
   "sha1": "ed405e0b5ab04eaf8f3c1a1078af7366466e0628",
@@ -163,9 +163,9 @@
   "sha1": "8420253098f413ef0aabe99a1084a196392712b5",
   "source": "/assets/images/cinema/films/immutable-democracy-list.jpg"
  },
- "immutable-history-bff-poster": {
-  "sha1": "0698c7972ef9bf2ce720aa8993bcfb94a926155b",
-  "source": "/assets/images/cinema/films/immutable-history-bff-poster.jpg"
+ "immutable-history-bff-poster-v2": {
+  "sha1": "d7bd951e33fc7faee29d26068c523b93cafdc253",
+  "source": "/assets/images/cinema/films/immutable-history-bff-poster-v2.jpg"
  },
  "lekker-feeling-poster": {
   "sha1": "6d2e461a304675bebbabb8a55fef18906c52dc53",
@@ -191,9 +191,9 @@
   "sha1": "07c34931b0f39a86ae1a56177aa2eddc7535a42b",
   "source": "/assets/images/cinema/films/my-trust-in-you-is-broken-poster.jpg"
  },
- "network-effect-bff-poster": {
-  "sha1": "02521cdb66e60d44c84bf459dd8094912d57ef97",
-  "source": "/assets/images/cinema/films/network-effect-bff-poster.jpg"
+ "network-effect-bff-poster-v2": {
+  "sha1": "8dc54f882a0462cf89910fbe38f466e503aa1eb8",
+  "source": "/assets/images/cinema/films/network-effect-bff-poster-v2.jpg"
  },
  "new-money-poster": {
   "sha1": "4663baadcea1ce069e8ce2c9717f3b4ee80d584a",
