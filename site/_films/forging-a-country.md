@@ -11,12 +11,13 @@ cast:
   - "Nayib Bukele (self)"
 studio: "Encode Productions"
 imdb: "tt34094710"
+poster_source_url: "https://www.imdb.com/title/tt34094710/"
 last_modified_at: 2026-11-07
 company: null
 country: "USA"
 runtime: 33
-poster: "/assets/images/cinema/films/forging-a-country-title-card.jpg"
-poster_alt: "Title card for Forging a Country: large red capital letters over a candid, softly lit interior scene of a smiling bearded man with his arm around a smiling young woman in a vest and bow tie."
+poster: "/assets/images/cinema/films/forging-a-country-poster.jpg"
+poster_alt: "Official poster for Forging a Country"
 poster_credit: "Encode Productions"
 poster_source: "Official title card, the YouTube thumbnail of the film on the Encode Productions channel"
 synopsis: >

@@ -10,7 +10,7 @@ producers:
   - "Trezor Academy"
 studio: "Trezor"
 country: "Global / Africa-focused"
-runtime: null
+runtime: 12
 synopsis: >
   Seeding Bitcoin profiles educators, merchants, and community members across
   Sub-Saharan Africa using Bitcoin not as speculative asset but as functional

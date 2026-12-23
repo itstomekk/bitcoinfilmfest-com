@@ -50,8 +50,8 @@ tags:
   - bubble
   - trilogy
   - in-production
-poster: "/assets/images/cinema/films/the-bigger-bubble-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for The Bigger Bubble: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/the-bigger-bubble-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for The Bigger Bubble: a desert highway at sunset with a giant bubble over a distant city"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

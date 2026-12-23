@@ -52,6 +52,7 @@ tags:
   - comedy
   - series
   - adult
+list_poster: "/assets/images/cinema/films/bitcoin-and-friends-list.jpg"
 ---
 
 ## Overview

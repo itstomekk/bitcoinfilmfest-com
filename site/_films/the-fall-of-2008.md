@@ -4,7 +4,7 @@ year: 2025
 released: true
 type: Documentary
 director: Jimmy Morrison
-runtime: null
+runtime: 57
 country: United States
 language: English
 production_company: Let Us Disagree Films
@@ -93,9 +93,10 @@ contact:
   name: Jimmy Morrison
   email: Jimmy@LetUsDisagree.com
   website: https://letusdisagree.com/
-poster: "/assets/images/cinema/films/the-fall-of-2008-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for The Fall of 2008: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/the-fall-of-2008-poster.jpg"
+poster_alt: "Official poster for The Fall of 2008"
+poster_credit: "Let Us Disagree Films"
+poster_source_url: "https://anthemfilmfestival.com/films/the-fall-of-2008/"
 last_modified_at: 2026-12-09
 ---
 

@@ -49,9 +49,9 @@ sources:
     url: "https://www.simpleproof.com"
   - label: "Vimeo: Immutable History, Chapter 1"
     url: "https://vimeo.com/1061850979"
-poster: "/assets/images/cinema/films/immutable-history-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Immutable History: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/immutable-history-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Immutable History: a small county courthouse at night with one lit window"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 
 ## About the film

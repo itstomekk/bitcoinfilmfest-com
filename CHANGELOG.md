@@ -2,14 +2,45 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-12-19 — GOD BLESS BITCOIN film page: official poster, stills and full credits
+## 2026-12-23 — GOD BLESS BITCOIN film page: official poster, stills and full credits
 
-- The page now uses the film's official vertical poster (artwork by Eduardo Vilela) instead of a YouTube thumbnail, and six official 4K interview stills, the first as the hero backdrop. Stills and poster come from the filmmakers' own download pack, which they offer for use on other platforms; each carries a credit and a source link.
+- The page now uses the vertical poster directly from the filmmakers' press kit (artwork by Eduardo Vilela) and six official interview stills, the first as the hero backdrop. Stills and poster come from the filmmakers' own download pack, which they offer for use on other platforms; each carries a credit and a source link.
 - Fuller credits from the film's own team page and poster, the 38 featured participants listed by the filmmakers, a link to the New Roots Films company page, and the IMDb reference.
 - Runtime corrected from 80 to 89 minutes for the official YouTube cut (New Roots Films lists 80). The new Watch button opens the official free viewing page, with direct links to both GodBlessBitcoin.com and YouTube in Where to watch, and the page links the extended LAYER 2 edition and the filmmakers' free screening permission.
 - The Bitcoin 2024 listing used as a source no longer exists, so the premiere line now cites the filmmakers' July 2024 press release.
 - Film pages: the trailer now fits inside the visible screen instead of running under the black side bars, and is never taller than the window. The hero shows a clock before the runtime and a flag before each country (a small flags-only font, Twemoji, CC BY 4.0, makes flags show on Windows too). A film can carry a large "Watch" button (new `watch_url` and `watch_label` fields) that opens the film; GOD BLESS BITCOIN has it. Names that have a filmmaker profile now link to it in the cast and credits.
 - Added filmmaker profiles for Michal Siewierski (director), Brian Estes and Kelly Estes (writers and lead executive producers), without portraits yet.
+
+## 2026-12-22 — Films database: lighter, clearer list
+
+- `/cinema/films/` shares its own header art as the social preview image. Site-wide, a page with header art (`hero_image` or `header_image`, for example the Kinoteka and Kino Amondo company pages) now uses it as its social preview when it has no poster or explicit `image`; film pages keep their poster.
+- List posters are 20% smaller, titles are larger, and every film has a two-sentence description under its title.
+- The list loads small WebP copies of the posters (about 0.6 MB, 1.3 MB on high-density screens, instead of about 33 MB). Run `python scripts/build_film_thumbs.py` after changing a poster.
+
+## 2026-12-22 — Softer film flicker
+
+- The projector-style brightness flicker behind every page is 60% weaker and 20% slower. It was distracting, most of all next to highlighted text, which stays still while the page around it pulses. The film grain, scratches and dust are unchanged.
+
+## 2026-12-22 — Correct The Crypto Castle profile
+
+- Replaced unrelated documentary claims and a placeholder trailer with verified details and public sources for Viv Ford's comedy series.
+
+## 2026-12-22 — Films database redesign and a poster for every film
+
+- `/cinema/films/` opens with a full-width header image like the film pages, then a full-width table: poster, title and director, year, length, country and type. Posters are much larger, the year has its own column, and the status tags are gone. Films in development or production move to their own section below, "Films we are waiting for", on a dark navy band.
+- Every film now has a poster. 24 film pages that showed a plain title card, a still or nothing get the film's official poster or key art, credited to the rights holder with a source link. 17 films with no official poster yet (including every in-development title) get poster artwork made by Bitcoin FilmFest, credited as such. Wide key art gets a portrait list version so it is not cropped in the table.
+- Filled missing runtimes and countries from primary sources (festival listings, distributor pages, the films' own uploads) for 12 films. Corrected two values against primary sources: *This Machine Greens* runs 38 minutes (102 was the length of the premiere livestream), and *Banking on Africa* is a United Kingdom production (IMDb, Documinute Films Ltd).
+- Six films that showed a wide video still as their poster now show their official portrait poster (IMDb primary image): *Banking on Bitcoin*, *Finding Satoshi*, *God Bless Bitcoin*, *Life on Bitcoin*, *Money Electric* and *The 1Up Fever*. The header of `/cinema/films/` is a wall of the films' own posters.
+
+## 2026-12-20 — PoWies archive: silver awards theme
+
+- `/powies/` now uses the silver PoWies design: brushed silver hero, Olivers Barney (PoWies Display) wordmark and headings, graphite sections, silver medallions, grayscale judge portraits and sponsor logos, the POW! key art in the mission section and a restrained mint accent. The archive facts, winners, categories, judges, sponsors, 2025 terms and dates are unchanged; the page stays a public archive with no submission form, countdown or entry UI.
+- Replaces the paper-screen layout of the PoWies archive with the silver design while keeping the shared Bitcoin FilmFest navigation, seats and footer. No routes were added or removed.
+
+## 2026-12-18 — PoWies 2025 archive page
+
+- Added `/powies/`, a static archive of the first PoWies Bitcoin advertising awards at BFF’25: the original artwork and statuette, categories and prizes, winners (Mempool took Grand Prix and Visual; StreetCyber took Identity), judges, sponsors and the 2025 terms and conditions. The competition is marked closed; there is no entry form, account or backend.
+- Linked the archive from the BFF’25 PoWies section and the festivals list. Updated the route inventory: 269 generated routes, 229 public/indexable, 22 shared/core pages.
 
 ## 2026-12-18 — Email-first BFF’27 checkout
 

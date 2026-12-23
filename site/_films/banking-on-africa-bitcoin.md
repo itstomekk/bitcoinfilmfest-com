@@ -8,7 +8,7 @@ director: "Tamarin Gerriety"
 featuring:
   - "Alakanani Itireleng (SatoshiCentre, Botswana)"
   - "Lorien Gamaroff (Usizo, South Africa)"
-country: "South Africa"
+country: "United Kingdom"
 runtime: 48
 synopsis: >
   One of the first documentaries focused specifically on Bitcoin adoption in Africa, this 48-minute film follows Bitcoin pioneers building financial inclusion across the continent. Centers on Alakanani Itireleng's educational mission at Botswana's SatoshiCentre and grassroots Bitcoin communities throughout the region. Explores how Bitcoin enables leapfrogging traditional banking infrastructure and financial sovereignty in emerging markets. Produced with sponsorship from Luno, a leading cryptocurrency exchange.
@@ -33,8 +33,9 @@ sources:
     url: "https://x.com/total_tam"
 notes: >
   Film includes interviews with Riccardo "Fluffypony" Spagni (Monero creator), suggesting broader cryptocurrency coverage despite Bitcoin-centric title. Released May 2020 on Amazon Prime Video. Director Tamarin Gerriety is a South African filmmaker with 17+ years in media, studied at New York Film Academy, and founded Documinute Films Ltd (award-winning documentary production company). Available for outreach via @total_tam on X or email inquiry through production company contacts.
-poster: "/assets/images/cinema/films/banking-on-africa-bitcoin-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Banking on Africa: The Bitcoin Revolution: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/banking-on-africa-bitcoin-poster.jpg"
+poster_alt: "Official poster for Banking on Africa: The Bitcoin Revolution"
+poster_credit: "Documinute / Luno"
+poster_source_url: "https://www.imdb.com/title/tt12363788/"
 last_modified_at: 2026-12-09
 ---

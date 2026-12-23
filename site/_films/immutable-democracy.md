@@ -55,6 +55,7 @@ sources:
     url: "https://bitcoinmagazine.com/culture/documentary-bitcoin-guatemalas-presidential-elections"
   - label: "YouTube — full film and runtime"
     url: "https://www.youtube.com/watch?v=g0nnM5_Z90E"
+list_poster: "/assets/images/cinema/films/immutable-democracy-list.jpg"
 ---
 
 ## The Immutable films

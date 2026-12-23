@@ -8,10 +8,12 @@ director: "Parker Worthington"
 studio: null
 company: null
 runtime: 42
+poster_source_url: "https://blog.btcpayserver.org/btcpay-documentary-my-trust-in-you-is-broken/"
+country: "United States"
 last_modified_at: 2026-11-07
-poster: "/assets/images/cinema/films/my-trust-in-you-is-broken-title-card.jpg"
-poster_alt: "Title card for My Trust in You Is Broken: a green-tinted aerial city view with a dark silhouette of a head, the title in large yellow capitals, a 2024 Bitcoin FilmFest Audience Choice laurel, the words BTCPay Server Documentary, and a green ticket reading Admit Any Forever."
-poster_credit: "BTCPay Server"
+poster: "/assets/images/cinema/films/my-trust-in-you-is-broken-poster.jpg"
+poster_alt: "Official poster for My Trust in You Is Broken"
+poster_credit: "BTCPay Foundation / Parker Worthington"
 poster_source: "Official title card, the YouTube thumbnail of the film on the BTCPay Server channel"
 synopsis: >
   The film chronicles the origins of BTCPay Server and the role of Nicolas

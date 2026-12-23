@@ -2,11 +2,11 @@
 
 This is the builder-safe route inventory for the current Jekyll source. It replaces the older 64/66-route migration estimate, which mixed legacy source URLs with pages that now belong inside the Cinema and Reel hubs.
 
-## Current build counts (verified 2026-12-19)
+## Current build counts (verified 2026-12-23)
 
-- Generated HTML routes: 271
-- Public/indexable routes: 231
-- Shared/core pages: 21 (including this generated sitemap)
+- Generated HTML routes: 272
+- Public/indexable routes: 232
+- Shared/core pages: 22 (including this generated sitemap)
 - Compatibility redirect outputs: 37
 - Film profiles: 78
 - Company profiles: 19
@@ -18,11 +18,11 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-19; the generated `sitemap.xml` lists the 231 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-23; the generated `sitemap.xml` lists the 232 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
-### Shared core and compatibility output (21 core + 4 collection hubs + 37 redirects; press pages below)
+### Shared core and compatibility output (22 core + 4 collection hubs + 37 redirects; press pages below)
 
 | Route | Source | State |
 |---|---|---|
@@ -34,6 +34,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/26/` | `site/26.md` | implemented |
 | `/27/` | `site/27.md` | implemented |
 | `/awards/` | `site/awards.md` | implemented |
+| `/powies/` | `site/powies.md` | implemented, PoWies 2025 archive |
 | `/cinema/` | `site/cinema.md` | implemented, Cinema hub |
 | `/cinema/films/` | `site/cinema-films.md` | implemented, film hub |
 | `/cinema/companies/` | `site/cinema-companies.md` | implemented, company hub |

@@ -49,9 +49,9 @@ sources:
     url: "https://noderunners.network/en/media/documentaries/what-bitcoin-did/follow-the-money-5-lebanon-life-after-the-state/162589"
   - label: "Bitcoin FilmFest on X: the Follow the Money series (May 19, 2024)"
     url: "https://x.com/bitcoinfilmfest/status/1792243319092982119"
-poster: "/assets/images/cinema/films/follow-the-money-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Follow the Money: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/follow-the-money-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Follow the Money: a travel map with a red route between four cities"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 
 ## About the series

@@ -1,0 +1,36 @@
+{% comment %}
+  One row of the /cinema/films/ database table (2026-12 redesign).
+  Columns: poster | title + director | year | length | country | type.
+  The list poster is `list_poster` (a portrait version made for wide key art),
+  then `poster`, then the first still.
+{% endcomment %}
+{% assign row = include.entry %}
+{% assign thumb = row.list_poster | default: row.poster %}
+{% if thumb == nil and row.stills and row.stills.size > 0 %}{% assign thumb = row.stills[0].path %}{% endif %}
+{% assign rt = row.runtime | append: '' %}
+{% if thumb %}
+  {% assign stem = thumb | split: '/' | last | split: '.' | first %}
+  {% assign small_path = '/assets/images/cinema/films-db/thumbs/' | append: stem | append: '-200.webp' %}
+  {% assign small = site.static_files | where: "path", small_path | first %}
+{% else %}{% assign small = nil %}{% endif %}
+{% assign blurb = site.data.film_blurbs[row.slug] %}
+{% unless blurb %}{% if row.synopsis %}{% assign parts = row.synopsis | strip_newlines | remove: '*' | split: '. ' %}{% assign blurb = parts[0] %}{% if parts[1] %}{% assign blurb = blurb | append: '. ' | append: parts[1] %}{% endif %}{% assign last_char = blurb | slice: -1 %}{% unless last_char == '.' or last_char == '?' or last_char == '!' %}{% assign blurb = blurb | append: '.' %}{% endunless %}{% endif %}{% endunless %}
+{% assign country = row.country | default: row.countries | append: '' | replace: ' / ', ', ' | replace: 'United States', 'USA' | replace: 'United Kingdom', 'UK' %}
+{% assign director = row.director | default: row.directors %}
+{% if director.first %}{% assign director = director | join: ', ' %}{% endif %}
+<li class="films-db-row">
+  <a class="films-db-link" href="{{ row.url | relative_url }}">
+    <span class="films-db-poster">{% if small %}<img src="{{ small_path | relative_url }}" srcset="{{ small_path | relative_url }} 1x, {{ small_path | replace: '-200.webp', '-320.webp' | relative_url }} 2x" alt="" width="200" height="300" loading="lazy" decoding="async">{% elsif thumb %}<img src="{{ thumb | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}</span>
+    <span class="films-db-name">
+      <span class="films-db-title">{{ row.title }}</span>
+      {% if blurb %}<span class="films-db-blurb">{{ blurb | escape }}</span>{% endif %}
+      {% if director and director != "" %}<span class="films-db-director">{{ director }}</span>{% endif %}
+    </span>
+    <span class="films-db-facts">
+    <span class="films-db-cell films-db-year" data-label="Year">{{ row.year | default: "TBA" }}</span>
+    <span class="films-db-cell films-db-length" data-label="Length">{% if row.runtime %}{% if rt contains 'min' %}{{ rt | replace: ' per episode', ' / ep' | replace: ' (planned)', '' }}{% else %}{{ rt }} min{% endif %}{% endif %}</span>
+    <span class="films-db-cell films-db-country" data-label="Country">{% if country != "" %}{{ country }}{% endif %}</span>
+    <span class="films-db-cell films-db-type" data-label="Type">{{ row.type }}</span>
+    </span>
+  </a>
+</li>

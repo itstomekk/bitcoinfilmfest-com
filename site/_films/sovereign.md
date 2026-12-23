@@ -57,4 +57,8 @@ sources:
     url: "https://mfafilm.uga.edu/mfa-film-screens-sovereign-by-christian-swegal-and-nick-moceri"
   - label: "IMDb"
     url: "https://www.imdb.com/title/tt26843513/"
+poster: "/assets/images/cinema/films/sovereign-poster.jpg"
+poster_alt: "Official poster for Sovereign"
+poster_credit: "Briarcliff Entertainment / All Night Diner"
+poster_source_url: "https://sovereignfilm.com/"
 ---

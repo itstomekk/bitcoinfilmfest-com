@@ -30,8 +30,8 @@ sources:
     url: "https://www.youtube.com/@dcasignals"
 bff_screening: null
 featured: false
-poster: "/assets/images/cinema/films/comeback-country-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Comeback Country: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/comeback-country-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Comeback Country: a Salvadoran coastal town and volcano at sunrise"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

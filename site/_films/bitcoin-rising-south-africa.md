@@ -27,8 +27,8 @@ sources:
     url: "https://jonasnilssonen.substack.com/p/where-bitcoin-became-ordinary"
   - label: "Amazon — Parallel Order: Bitcoin and the Rise of Voluntary Systems"
     url: "https://www.amazon.com/Parallel-Order-Bitcoin-Voluntary-Systems/dp/B0GSPHJQTQ"
-poster: "/assets/images/cinema/films/bitcoin-rising-south-africa-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Bitcoin Rising: South Africa's Path to Freedom: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Bitcoin Rising: South Africa's Path to Freedom: a township street market at golden hour"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

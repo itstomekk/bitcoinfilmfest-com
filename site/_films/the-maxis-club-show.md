@@ -63,9 +63,12 @@ tags:
   - comedy
   - series
   - memes
-poster: "/assets/images/cinema/films/the-maxis-club-show-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for The Maxis Club Show: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/the-maxis-club-show-poster.jpg"
+poster_alt: "Official poster for The Maxis Club Show"
+poster_credit: "The Maxis Club"
+poster_source_url: "https://geyser.fund/project/maxisclub"
+list_poster: "/assets/images/cinema/films/the-maxis-club-show-list.jpg"
+country: "El Salvador"
 last_modified_at: 2026-12-09
 ---
 

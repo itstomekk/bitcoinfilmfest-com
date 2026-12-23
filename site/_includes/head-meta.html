@@ -18,14 +18,16 @@
 {%- assign film_meta_pending = false %}
 {%- if page.collection == 'films' and film_meta_status == 'upcoming' or page.collection == 'films' and film_meta_status == 'in-production' or page.collection == 'films' and film_meta_status == 'development' %}{% assign film_meta_pending = true %}{% endif %}
 {%- if film_meta_pending %}{% assign status_prefix = film_meta_status | replace: '-', ' ' | capitalize | append: ' — not yet released. ' %}{% assign seo_description = status_prefix | append: seo_description %}{% assign schema_description = status_prefix | append: schema_description %}{% endif %}
-{%- assign seo_image = page.poster | default: page.image | default: site.social_image %}
+{%- comment %}Social preview: the page's own art first (poster, explicit image, then its header art), the site card last.{% endcomment %}
+{%- assign seo_own_image = page.image %}{% if seo_own_image == site.social_image %}{% assign seo_own_image = nil %}{% endif %}
+{%- assign seo_image = page.poster | default: seo_own_image | default: page.hero_image | default: page.header_image | default: site.social_image %}
 {%- assign seo_image_ext = seo_image | split: '.' | last | downcase %}
 {%- if seo_image_ext == 'png' %}{% assign seo_image_type = 'image/png' %}{% else %}{% assign seo_image_type = 'image/jpeg' %}{% endif %}
 {%- comment %}
   One page, one correct Open Graph type. `article` for Reel entries, `video.movie`
   for film profiles, `website` for everything else.
 {% endcomment %}
-{%- if page.collection == 'films' %}{% assign seo_og_type = 'video.movie' %}{% elsif page.collection == 'reel' %}{% assign seo_og_type = 'article' %}{% else %}{% assign seo_og_type = 'website' %}{% endif %}
+{%- if page.collection == 'films' %}{% assign seo_og_type = page.film_og_type | default: 'video.movie' %}{% elsif page.collection == 'reel' %}{% assign seo_og_type = 'article' %}{% else %}{% assign seo_og_type = 'website' %}{% endif %}
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
 <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large' }}">
@@ -53,15 +55,15 @@
 <meta property="og:image:secure_url" content="{{ seo_image | absolute_url }}">
 <meta property="og:image:type" content="{{ seo_image_type }}">
 {% comment %}Only the default card's 1200x630 size is known; the size is claimed only when that card is the image.{% endcomment %}
-{% unless page.poster %}<meta property="og:image:width" content="1200">
+{% if seo_image == site.social_image or seo_image contains '-og.jpg' %}<meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-{% endunless %}<meta property="og:image:alt" content="{{ page.image_alt | default: page.poster_alt | default: 'Bitcoin FilmFest blue cinema artwork' }}">
+{% endif %}<meta property="og:image:alt" content="{{ page.image_alt | default: page.poster_alt | default: page.hero_alt | default: page.header_alt | default: 'Bitcoin FilmFest blue cinema artwork' }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@{{ site.twitter.username }}">
 <meta name="twitter:title" content="{{ seo_title }}">
 <meta name="twitter:description" content="{{ seo_description }}">
 <meta name="twitter:image" content="{{ seo_image | absolute_url }}">
-<meta name="twitter:image:alt" content="{{ page.image_alt | default: 'Bitcoin FilmFest blue cinema artwork' }}">
+<meta name="twitter:image:alt" content="{{ page.image_alt | default: page.poster_alt | default: page.hero_alt | default: page.header_alt | default: 'Bitcoin FilmFest blue cinema artwork' }}">
 
 <script type="application/ld+json">
 {
@@ -83,7 +85,7 @@
       "inLanguage": {{ site.lang | jsonify }}
     }{% if page.collection == 'films' %},
     {
-      "@type": "Movie",
+      "@type": {{ page.film_schema_type | default: 'Movie' | jsonify }},
       "name": {{ page.title | jsonify }},
       "url": {{ page.url | absolute_url | jsonify }},
       "description": {{ schema_description | jsonify }},

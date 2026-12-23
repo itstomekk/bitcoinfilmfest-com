@@ -41,4 +41,8 @@ sources:
   - label: "Binance Square — Channel 4 announcement (Feb 12, 2025)"
     url: "https://www.binance.com/en/square/post/02-12-2025-channel-4-unveils-documentary-on-bitcoin-creator-satoshi-nakamoto-20197280572658"
 bff_screening: null
+poster: "/assets/images/cinema/films/seeking-satoshi-poster.jpg"
+poster_alt: "Official poster for Seeking Satoshi: The Mystery Bitcoin Creator"
+poster_credit: "Channel 4 / KEO Films"
+poster_source_url: "https://www.channel4.com/programmes/mystery-of-the-bitcoin-billionaire"
 ---

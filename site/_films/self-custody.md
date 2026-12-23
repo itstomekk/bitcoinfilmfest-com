@@ -51,9 +51,10 @@ tags:
   - Indie
   - SXSW
   - Series-in-Development
-poster: "/assets/images/cinema/films/self-custody-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for Self Custody: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/self-custody-poster.jpg"
+poster_alt: "Official poster for Self Custody"
+poster_credit: "TBK Productions / Tucci & Company"
+poster_source_url: "https://www.imdb.com/title/tt36484294/"
 last_modified_at: 2026-12-09
 ---
 

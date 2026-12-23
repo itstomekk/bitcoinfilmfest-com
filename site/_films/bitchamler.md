@@ -39,9 +39,9 @@ sources:
     url: "https://stacker.news/items/1408454"
   - label: "BitChamler on the DvadesetJedan community page"
     url: "https://dvadesetjedan.com/iz-zajednice/bitchamler/"
-poster: "/assets/images/cinema/films/bitchamler-title-card.jpg"
-poster_alt: "Bitcoin FilmFest title card for BitChamler: the film title on a dark background with a large outlined bitcoin sign."
-poster_credit: "Title card by Bitcoin FilmFest (not official artwork)"
+poster: "/assets/images/cinema/films/bitchamler-bff-poster.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for BitChamler: a crew on a misty river hauling scrap metal from the water"
+poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 
 ## About the series
