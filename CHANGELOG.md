@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-22 — New posters for eleven films
+
+- New Bitcoin FilmFest poster artwork, each in its own style based on the film's real footage and the filmmakers' graphics, for *Anatomy of Bitcoin*, *BitChamler*, *Bitcoin Castle*, *Block 170*, *Build on Bitcoin: The Bulgarian Journey*, *Comeback Country*, *Follow the Money*, *Free at Sea*, *Immutable History* and *Network Effect*. *Bigger Than Bitcoin* now shows its official poster from My First Bitcoin. The poster-wall header and its social preview were rebuilt from the current posters.
+
 ## 2026-12-22 — Films database: lighter, clearer list
 
 - `/cinema/films/` shares its own header art as the social preview image. Site-wide, a page with header art (`hero_image` or `header_image`, for example the Kinoteka and Kino Amondo company pages) now uses it as its social preview when it has no poster or explicit `image`; film pages keep their poster.

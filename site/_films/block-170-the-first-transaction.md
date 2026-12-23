@@ -38,8 +38,8 @@ sources:
     url: "https://www.behance.net/gallery/127372449/BLOCK-170-The-First-Transaction"
   - label: "Bitcoin FilmFest on X: Block 170 wins at Indie Short Fest (April 20, 2023)"
     url: "https://x.com/bitcoinfilmfest/status/1649117480772595713"
-poster: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Block 170: The First Transaction: two giant stone figures in a desert passing a glowing orb"
+poster: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Block 170: The First Transaction: a black monolith in the desert splitting open, rays of orange light running across the dunes toward a lone figure"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 ---
 

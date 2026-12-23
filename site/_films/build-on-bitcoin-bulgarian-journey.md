@@ -37,8 +37,8 @@ sources:
     url: "https://castro.fm/episode/j4keqy"
   - label: "Kyle Huber on X — post-production teaser post (September 10, 2025)"
     url: "https://x.com/thekylehuber/status/1965849631570669653"
-poster: "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Build on Bitcoin: The Bulgarian Journey: a Bulgarian mountain village street with a lit workshop at sunrise"
+poster: "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Build on Bitcoin: The Bulgarian Journey: a traveller with a camera above a red-roofed Bulgarian town, the road painted white, green and red"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---
