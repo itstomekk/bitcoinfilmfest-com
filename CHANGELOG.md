@@ -2,6 +2,15 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-19 — GOD BLESS BITCOIN film page: official poster, stills and full credits
+
+- The page now uses the film's official vertical poster (artwork by Eduardo Vilela) instead of a YouTube thumbnail, and six official 4K interview stills, the first as the hero backdrop. Stills and poster come from the filmmakers' own download pack, which they offer for use on other platforms; each carries a credit and a source link.
+- Fuller credits from the film's own team page and poster, the 38 featured participants listed by the filmmakers, a link to the New Roots Films company page, and the IMDb reference.
+- Runtime corrected from 80 to 89 minutes for the official YouTube cut (New Roots Films lists 80). The new Watch button opens the official free viewing page, with direct links to both GodBlessBitcoin.com and YouTube in Where to watch, and the page links the extended LAYER 2 edition and the filmmakers' free screening permission.
+- The Bitcoin 2024 listing used as a source no longer exists, so the premiere line now cites the filmmakers' July 2024 press release.
+- Film pages: the trailer now fits inside the visible screen instead of running under the black side bars, and is never taller than the window. The hero shows a clock before the runtime and a flag before each country (a small flags-only font, Twemoji, CC BY 4.0, makes flags show on Windows too). A film can carry a large "Watch" button (new `watch_url` and `watch_label` fields) that opens the film; GOD BLESS BITCOIN has it. Names that have a filmmaker profile now link to it in the cast and credits.
+- Added filmmaker profiles for Michal Siewierski (director), Brian Estes and Kelly Estes (writers and lead executive producers), without portraits yet.
+
 ## 2026-12-18 — Email-first BFF’27 checkout
 
 - The ticket checkout now asks for the e-mail first (button “Get your pass”, “Step 1 of 2”), saves it, and only then shows quantity, npub and “Get Lightning invoice”. Saving an e-mail does not hold a pass, send reminders or add anyone to the mailing list. The first screen says “We e-mail your ticket after payment.” and links “Terms, refunds and privacy”; the ticket terms page explains what is saved and for how long. The discount-code box is hidden for now.

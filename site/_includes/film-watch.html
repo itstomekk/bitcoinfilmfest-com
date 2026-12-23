@@ -1,0 +1,8 @@
+{%- assign film_watch_url = page.watch_url | default: '' | strip -%}
+{%- if film_watch_url != '' -%}
+  <a class="cinema-watch" href="{{ film_watch_url | escape }}" target="_blank" rel="noopener noreferrer">
+    <span class="cinema-watch-icon" aria-hidden="true">📺</span>
+    <span class="cinema-watch-label">{{ page.watch_label | default: 'Watch now' | escape }}</span>
+    <span class="cinema-watch-arrow" aria-hidden="true">→</span>
+  </a>
+{%- endif -%}

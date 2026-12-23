@@ -62,6 +62,10 @@ Use `screen: blue` for homepage/edition-style content and `screen: paper` for re
 
 Create `site/_newsletters/YYYY-MM-DD-your-title.md`. The collection automatically outputs at `/newsletters/your-title/`. See `site/_newsletters/2024-06-19-summer-2024.md` for the working pattern.
 
+### Link to a film online
+
+On a film record, set `watch_url` to the verified full film or its official viewing page, not a trailer. Use `watch_label` to give the button a more specific label than "Watch now". An optional `platform_urls` map links individual platform labels in the hero and the Where to watch row; its keys must match the strings in `platform` exactly. Leave `watch_url` unset when there is no verified viewing link.
+
 ### Change menu links
 
 Edit only `_data/navigation.yml`. Festivals is the grouped menu; Cinema is one direct route containing the overview, film browser and company directory. The footer intentionally has no repeated menu links.

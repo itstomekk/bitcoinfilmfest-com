@@ -1,0 +1,12 @@
+{%- comment -%} Prints a credit string and links every name that has a profile in site.people. {%- endcomment -%}
+{%- assign people_out = include.value | default: '' -%}
+{%- assign people_json = people_out | jsonify | slice: 0, 1 -%}
+{%- if people_json == '"' -%}
+  {%- for person in site.people -%}
+    {%- if people_out contains person.title -%}
+      {%- capture people_link -%}<a href="{{ person.url | relative_url }}">{{ person.title }}</a>{%- endcapture -%}
+      {%- assign people_out = people_out | replace: person.title, people_link -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{{ people_out }}

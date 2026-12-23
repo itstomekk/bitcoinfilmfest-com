@@ -1,0 +1,10 @@
+Twemoji Country Flags (twemoji-country-flags.woff2)
+
+Flag artwork: Twemoji by Twitter, Inc. and other contributors
+Source: https://github.com/twitter/twemoji
+Artwork license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The Twemoji artwork was converted to a COLR font by Mozilla (Mozilla Foundation, 2016–2018), then subset to flag glyphs by country-flag-emoji-polyfill. BFF redistributes the subset unmodified, with a different file name.
+Mozilla project and license notices: https://github.com/mozilla/twemoji-colr/blob/master/LICENSE.md
+Packaged subset: https://github.com/talkjs/country-flag-emoji-polyfill (version 0.1.8)
