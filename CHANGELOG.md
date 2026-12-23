@@ -11,9 +11,9 @@ Short, human-readable record of public website changes. One dated entry is requi
 - Film pages: the trailer now fits inside the visible screen instead of running under the black side bars, and is never taller than the window. The hero shows a clock before the runtime and a flag before each country (a small flags-only font, Twemoji, CC BY 4.0, makes flags show on Windows too). A film can carry a large "Watch" button (new `watch_url` and `watch_label` fields) that opens the film; GOD BLESS BITCOIN has it. Names that have a filmmaker profile now link to it in the cast and credits.
 - Added filmmaker profiles for Michal Siewierski (director), Brian Estes and Kelly Estes (writers and lead executive producers), without portraits yet.
 
-## 2026-12-22 — New posters for eleven films
+## 2026-12-22 — New posters for twelve films
 
-- New Bitcoin FilmFest poster artwork, each in its own style based on the film's real footage and the filmmakers' graphics, for *Anatomy of Bitcoin*, *BitChamler*, *Bitcoin Castle*, *Block 170*, *Build on Bitcoin: The Bulgarian Journey*, *Comeback Country*, *Follow the Money*, *Free at Sea*, *Immutable History* and *Network Effect*. *Bigger Than Bitcoin* now shows its official poster from My First Bitcoin. The poster-wall header and its social preview were rebuilt from the current posters.
+- New Bitcoin FilmFest poster artwork, each in its own style based on the film's real footage and the filmmakers' graphics, for *Anatomy of Bitcoin*, *BitChamler*, *Bitcoin Rising*, *Bitcoin Castle*, *Block 170*, *Build on Bitcoin: The Bulgarian Journey*, *Comeback Country*, *Follow the Money*, *Free at Sea*, *Immutable History* and *Network Effect*. *Bigger Than Bitcoin* now shows its official poster from My First Bitcoin. The poster-wall header and its social preview were rebuilt from the current posters.
 
 ## 2026-12-22 — Films database: lighter, clearer list
 
