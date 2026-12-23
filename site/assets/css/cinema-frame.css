@@ -2632,11 +2632,15 @@ body.is-navigating {
    margin cancels the ancestors' own offset, so no padding value is hard-coded. */
 .screen-canvas { container-type: inline-size; }
 
+/* The black room frame (body::before) covers --frame-side at each window edge, so a trailer
+   as wide as the whole screen loses that much of its left and right. Size it to the visible
+   screen instead, and never taller than the window below the menu. */
 .cinema-trailer-embed,
 .breakout .cinema-trailer-embed {
-  width: 100cqw;
+  --trailer-w: min(calc(100cqw - 2 * var(--frame-side)), calc((100svh - var(--nav-height)) * 16 / 9));
+  width: var(--trailer-w);
   max-width: none;
-  margin-inline: calc(50% - 50cqw);
+  margin-inline: calc(50% - var(--trailer-w) / 2);
 }
 
 /* The Warsaw map on /26/ also runs edge to edge across the screen. */
@@ -2898,6 +2902,14 @@ body.is-navigating {
 .chip--runtime { border-color: var(--color-accent); }
 .chip--country { border-color: var(--color-screen); }
 .chip--platform { border-color: var(--color-muted); }
+a.chip--platform,
+a.chip--platform:visited {
+  color: var(--color-on-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+a.chip--platform:hover,
+a.chip--platform:focus-visible { border-color: var(--color-on-dark); }
 
 /* In the hero a long platform or country list must wrap inside the chip, not run past it. */
 .cinema-hero-chips .chip {
@@ -6789,6 +6801,87 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   margin-block: calc(-1 * var(--space-md)) var(--space-lg);
   font-size: var(--text-xs);
 }
+
+/* Film hero: clock and flag icons in the chips, and the big watch button. */
+/* Windows has no flag glyphs in its emoji font, so a flags-only web font (Twemoji, see
+   assets/fonts/twemoji-country-flags.LICENSE.txt) covers just the flag code points. */
+@font-face {
+  font-family: "BFF Flags";
+  src: url("../fonts/twemoji-country-flags.woff2") format("woff2");
+  unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E007F;
+  font-display: swap;
+}
+
+.chip-icon {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
+  letter-spacing: 0;
+}
+
+.flag {
+  font-family: "BFF Flags", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  letter-spacing: 0;
+}
+
+.cinema-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 3.5rem;
+  margin-block: 0 var(--space-md);
+  padding: var(--space-sm) var(--space-lg);
+  max-width: 100%;
+  background: var(--color-accent);
+  border: var(--rule-thin) solid var(--color-accent);
+  border-radius: var(--radius-control);
+  box-shadow: 0 8px 28px -8px color-mix(in oklch, var(--color-accent) 70%, transparent);
+  color: oklch(14% 0.01 65);
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-shadow: none;
+}
+
+.cinema-watch-icon {
+  font-size: 1.6em;
+  line-height: 1;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
+}
+
+.cinema-watch-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.cinema-watch:hover,
+.cinema-watch:focus-visible {
+  background: var(--color-on-dark);
+  border-color: var(--color-on-dark);
+  color: oklch(14% 0.01 65);
+}
+
+.cinema-watch:focus-visible {
+  outline: 3px solid var(--color-screen-bright);
+  outline-offset: 3px;
+}
+
+@media (min-width: 40rem) {
+  .cinema-watch {
+    min-height: 4rem;
+    padding-inline: var(--space-xl);
+    font-size: var(--text-lg);
+  }
+}
+
+/* Names that link to a filmmaker profile keep the surrounding text colour. */
+.cinema-cast-item a,
+.cinema-profile-meta dd a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 
 /* PoWies 2025 archive (/powies/): the restored award page on the shared paper
    screen. Fact ledger, three category panels, judge portraits on paper, and the

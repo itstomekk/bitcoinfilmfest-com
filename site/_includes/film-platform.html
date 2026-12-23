@@ -19,7 +19,15 @@
   {%- else -%}
     {%- assign platform_value = platform | strip -%}
     {%- if platform_value != '' -%}
-      {%- if include.chips -%}<span class="chip chip--platform">{{ platform_value | escape }}</span>{%- else -%}{{ platform_separator }}{{ platform_value | escape }}{%- assign platform_separator = ', ' -%}{%- endif -%}
+      {%- assign platform_url = page.platform_urls[platform_value] -%}
+      {%- unless include.chips -%}{{ platform_separator }}{%- assign platform_separator = ', ' -%}{%- endunless -%}
+      {%- if platform_url -%}
+        <a{% if include.chips %} class="chip chip--platform"{% endif %} href="{{ platform_url | escape }}" target="_blank" rel="noopener noreferrer">{{ platform_value | escape }}</a>
+      {%- elsif include.chips -%}
+        <span class="chip chip--platform">{{ platform_value | escape }}</span>
+      {%- else -%}
+        {{ platform_value | escape }}
+      {%- endif -%}
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}

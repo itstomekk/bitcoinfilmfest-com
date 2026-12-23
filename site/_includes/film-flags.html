@@ -1,0 +1,10 @@
+{%- assign flag_src = include.value | default: '' -%}
+{%- assign flag_sep = ', ' -%}
+{%- if flag_src contains ' / ' %}{% assign flag_sep = ' / ' %}{% endif -%}
+{%- assign flag_items = flag_src | split: flag_sep -%}
+{%- for flag_item in flag_items -%}
+  {%- assign flag_name = flag_item | strip -%}
+  {%- assign flag_emoji = site.data.country_flags[flag_name] -%}
+  {%- if flag_emoji -%}<span class="flag" aria-hidden="true">{{ flag_emoji }}</span> {% endif -%}
+  {{ flag_name }}{% unless forloop.last %}{{ flag_sep }}{% endunless %}
+{%- endfor -%}
