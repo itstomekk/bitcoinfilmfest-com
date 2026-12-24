@@ -49,8 +49,8 @@ sources:
     url: "mailto:hello@herecomesbitcoin.org"
   - label: "Discord community"
     url: "https://discord.gg/herecomesbitcoin"
-poster: "/assets/images/cinema/films/who-is-bitcoin-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Who Is Bitcoin?: an orange coin-shaped puppet on a small theatre stage"
+poster: "/assets/images/cinema/films/who-is-bitcoin-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Who Is Bitcoin?: the fuzzy orange puppet Bitty climbing New York subway steps while commuters ignore him"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

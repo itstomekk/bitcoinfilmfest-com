@@ -51,8 +51,8 @@ sources:
     url: "https://www.publichousepictures.com/"
   - label: "IMDb — film record and production companies"
     url: "https://www.imdb.com/title/tt36270672/"
-poster: "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for What the F*ck Is My Password?!: a graduate on a motel bed covered in sticky notes, staring at an old phone"
+poster: "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for What the F*ck Is My Password?!: a giant password field of asterisks on hot pink, a hungover graduate with a party cup squeezed into the last box"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

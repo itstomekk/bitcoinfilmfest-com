@@ -203,13 +203,13 @@
   "sha1": "17518fbf99581325f656a48ec463a5d07f67ce5b",
   "source": "/assets/images/cinema/films/no-more-inflation-poster-final.jpg"
  },
- "one-attempt-remaining-bff-poster": {
-  "sha1": "6f5d948963adbd7285213c25d843bb15a3c7aa53",
-  "source": "/assets/images/cinema/films/one-attempt-remaining-bff-poster.jpg"
+ "one-attempt-remaining-bff-poster-v2": {
+  "sha1": "134be1d656ed759b55d3905c7630963e76e0a184",
+  "source": "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg"
  },
- "parallel-space-bff-poster": {
-  "sha1": "406b888c40032b9901074f2468b8f9ade6a931c5",
-  "source": "/assets/images/cinema/films/parallel-space-bff-poster.jpg"
+ "parallel-space-bff-poster-v2": {
+  "sha1": "f2bf74f6ac496a976bed91e5452a1a84a48e21dd",
+  "source": "/assets/images/cinema/films/parallel-space-bff-poster-v2.jpg"
  },
  "revolucion-bitcoin-poster": {
   "sha1": "9ae64a08e48b642dc96d06a046444a08248e4aea",
@@ -247,9 +247,9 @@
   "sha1": "94fb5e701eaf389393fc5071a7c001c1773f2f60",
   "source": "/assets/images/cinema/films/the-1up-fever-poster-official.jpg"
  },
- "the-bigger-bubble-bff-poster": {
-  "sha1": "e5063cd61d050fde06341bee2a6da6235af436c4",
-  "source": "/assets/images/cinema/films/the-bigger-bubble-bff-poster.jpg"
+ "the-bigger-bubble-bff-poster-v2": {
+  "sha1": "ad6277f0922542a291c77c3f5b711fed67751fa9",
+  "source": "/assets/images/cinema/films/the-bigger-bubble-bff-poster-v2.jpg"
  },
  "the-crypto-castle-poster": {
   "sha1": "1cb3d4bb81e57202308288938ca1e49857cedf92",
@@ -303,12 +303,12 @@
   "sha1": "ced8176da7e2f4f85f1e91aeae7684d5981c6292",
   "source": "/assets/images/cinema/films/unbanked-poster.jpg"
  },
- "what-the-fck-is-my-password-bff-poster": {
-  "sha1": "5b294cb11991404f5a9971d9f3fe8be013abf3db",
-  "source": "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster.jpg"
+ "what-the-fck-is-my-password-bff-poster-v2": {
+  "sha1": "5a7ab8fdac3837ee2e8f7a32b7f24c585fc0f4fb",
+  "source": "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster-v2.jpg"
  },
- "who-is-bitcoin-bff-poster": {
-  "sha1": "7bdd054e0c4c0cd70e550b71868eff49c7938fa4",
-  "source": "/assets/images/cinema/films/who-is-bitcoin-bff-poster.jpg"
+ "who-is-bitcoin-bff-poster-v2": {
+  "sha1": "ee136c0e58fda9be4968224b13c8db7d8199bb19",
+  "source": "/assets/images/cinema/films/who-is-bitcoin-bff-poster-v2.jpg"
  }
 }

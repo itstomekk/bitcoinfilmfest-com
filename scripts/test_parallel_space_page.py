@@ -32,7 +32,7 @@ class ParallelSpacePageTest(unittest.TestCase):
                 self.assertNotIn(banned, text)
         # No rights-holder artwork until confirmed; Bitcoin FilmFest artwork (title card or poster) is allowed.
         for m in re.finditer(r'^poster: "([^"]*)"', text, re.M):
-            self.assertRegex(m.group(1), r'-(title-card|bff-poster)\.jpg$')
+            self.assertRegex(m.group(1), r'-(title-card|bff-poster(-v\d+)?)\.jpg$')
 
     def test_no_em_dash_and_no_released_status(self):
         # The layout's own status label ("Development — Not yet released") is shared by every

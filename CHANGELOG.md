@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-23 — New posters for five more films
+
+- New Bitcoin FilmFest poster artwork for *One Attempt Remaining*, *Parallel Space*, *The Bigger Bubble*, *What the F\*ck Is My Password?!* and *Who Is Bitcoin?*, each in its own style. The poster-wall header was rebuilt.
+
 ## 2026-12-23 — GOD BLESS BITCOIN film page: official poster, stills and full credits
 
 - The page now uses the vertical poster directly from the filmmakers' press kit (artwork by Eduardo Vilela) and six official interview stills, the first as the hero backdrop. Stills and poster come from the filmmakers' own download pack, which they offer for use on other platforms; each carries a credit and a source link.
