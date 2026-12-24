@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-24 — Hummingbird: more official videos
+
+- The Hummingbird page links the official trailer, sizzle reel and teaser hosted on the film’s own website, under the YouTube trailer.
+
 ## 2026-12-23 — New posters for five more films
 
 - New Bitcoin FilmFest poster artwork for *One Attempt Remaining*, *Parallel Space*, *The Bigger Bubble*, *What the F\*ck Is My Password?!* and *Who Is Bitcoin?*, each in its own style. The poster-wall header was rebuilt.

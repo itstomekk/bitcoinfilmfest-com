@@ -37,3 +37,12 @@ sources:
   - label: "Why Coders Can Be Shamans — inspired article"
     url: "https://www.bitcoinjungle.app/blog"
 ---
+
+<section class="cinema-profile-section">
+  <p class="section-label">More videos from the film's website</p>
+  <ul class="cinema-profile-list cinema-link-list">
+    <li><a href="https://hummingbirdfilm.com/assets/trailer_web.mp4" target="_blank" rel="noopener noreferrer">Official trailer (1:53)</a></li>
+    <li><a href="https://hummingbirdfilm.com/assets/sizzle_web.mp4" target="_blank" rel="noopener noreferrer">Sizzle reel (1:16)</a></li>
+    <li><a href="https://hummingbirdfilm.com/assets/teaser_web.mp4" target="_blank" rel="noopener noreferrer">Teaser (1:39)</a></li>
+  </ul>
+</section>
