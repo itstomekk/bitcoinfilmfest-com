@@ -57,8 +57,8 @@ sources:
     url: "https://www.youtube.com/watch?v=JJjYBDiMzDE"
   - label: "Parallel Space teaser (Vimeo, uploaded 30 April 2026)"
     url: "https://vimeo.com/1188247965"
-poster: "/assets/images/cinema/films/parallel-space-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for Parallel Space: a lone walker on a road between grey apartment blocks and a green self-built village"
+poster: "/assets/images/cinema/films/parallel-space-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for Parallel Space: a lone walker on a misty forest path that splits toward a glowing town above the trees"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---

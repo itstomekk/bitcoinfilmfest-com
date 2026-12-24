@@ -58,8 +58,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/One_Attempt_Remaining"
   - label: "Periódico Dominicano, 23 April 2026: filming at Playa El Pueblito, Puerto Plata"
     url: "https://elperiodico.com.do/2026/04/23/john-cena-y-jennifer-garner-filman-en-puerto-plata/"
-poster: "/assets/images/cinema/films/one-attempt-remaining-bff-poster.jpg"
-poster_alt: "Bitcoin FilmFest poster artwork for One Attempt Remaining: a cruise ship at sunset with a couple apart on the top deck"
+poster: "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg"
+poster_alt: "Bitcoin FilmFest poster artwork for One Attempt Remaining: a cruise ship pool seen from above, two exes pulling a lifebuoy in opposite directions"
 poster_credit: "Poster artwork by Bitcoin FilmFest"
 last_modified_at: 2026-12-09
 ---
