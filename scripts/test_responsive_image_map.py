@@ -38,7 +38,7 @@ class ResponsiveImageMap(unittest.TestCase):
         for rel, needle in (
             ("_layouts/film.html", "responsive-attrs.html path=page.poster"),
             ("_layouts/film.html", "responsive-attrs.html path=still.path"),
-            ("_includes/cinema-row.html", "responsive-attrs.html path=row.poster"),
+            ("_includes/cinema-row.html", "responsive-attrs.html path=thumb"),
             ("23.md", "responsive-attrs.html path=photo.path"),
             ("bff25.md", "responsive-attrs.html path=photo.path"),
         ):
