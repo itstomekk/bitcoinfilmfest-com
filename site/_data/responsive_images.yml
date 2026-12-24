@@ -2089,13 +2089,40 @@
   - {path: "/assets/images/brand/bff-rabbit-640w.webp", w: 640}
   - {path: "/assets/images/brand/bff-rabbit-1280w.webp", w: 1280}
   - {path: "/assets/images/brand/bff-rabbit.png", w: 5073}
+"/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/anatomy-of-bitcoin-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/banking-on-bitcoin-poster-official.jpg":
+  - {path: "/assets/images/cinema/films/banking-on-bitcoin-poster-official-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/banking-on-bitcoin-poster-official.jpg", w: 1012}
+"/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg":
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg", w: 940}
+"/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/bitchamler-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg", w: 1024}
 "/assets/images/cinema/films/bitcoin-and-friends-key-art.png":
   - {path: "/assets/images/cinema/films/bitcoin-and-friends-key-art-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-and-friends-key-art-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/bitcoin-and-friends-key-art.png", w: 3840}
+"/assets/images/cinema/films/bitcoin-castle-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-castle-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-castle-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/bitcoin-cowboys-wyoming-poster.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-cowboys-wyoming-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-cowboys-wyoming-poster.jpg", w: 1200}
+"/assets/images/cinema/films/bitcoin-digital-gold-poster.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-digital-gold-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-digital-gold-poster.jpg", w: 1200}
+"/assets/images/cinema/films/bitcoin-end-of-money-poster.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-end-of-money-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-end-of-money-poster.jpg", w: 1200}
 "/assets/images/cinema/films/bitcoin-executor-poster-final.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-executor-poster-final-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-executor-poster-final.jpg", w: 1166}
+"/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2.jpg", w: 1024}
 "/assets/images/cinema/films/bitcoin-season-poster.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-season-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-season-poster.jpg", w: 1013}
@@ -2103,9 +2130,21 @@
   - {path: "/assets/images/cinema/films/bitcoiners-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoiners-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/bitcoiners-poster.jpg", w: 1707}
+"/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/bond-to-unbind-poster.jpg":
+  - {path: "/assets/images/cinema/films/bond-to-unbind-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bond-to-unbind-poster.jpg", w: 1200}
+"/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/build-on-bitcoin-bulgarian-journey-bff-poster-v2.jpg", w: 1024}
 "/assets/images/cinema/films/coined-in-watercolor-poster.jpg":
   - {path: "/assets/images/cinema/films/coined-in-watercolor-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/coined-in-watercolor-poster.jpg", w: 1280}
+"/assets/images/cinema/films/comeback-country-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/comeback-country-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/comeback-country-bff-poster-v2.jpg", w: 1024}
 "/assets/images/cinema/films/dare-to-dream-poster.jpg":
   - {path: "/assets/images/cinema/films/dare-to-dream-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/dare-to-dream-poster-1280w.jpg", w: 1280}
@@ -2120,6 +2159,21 @@
 "/assets/images/cinema/films/everyone-is-lying-to-you-for-money-poster.webp":
   - {path: "/assets/images/cinema/films/everyone-is-lying-to-you-for-money-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/everyone-is-lying-to-you-for-money-poster.webp", w: 1080}
+"/assets/images/cinema/films/finding-satoshi-poster-official.jpg":
+  - {path: "/assets/images/cinema/films/finding-satoshi-poster-official-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/finding-satoshi-poster-official.jpg", w: 1200}
+"/assets/images/cinema/films/follow-the-money-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/follow-the-money-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/follow-the-money-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/forging-a-country-poster.jpg":
+  - {path: "/assets/images/cinema/films/forging-a-country-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/forging-a-country-poster.jpg", w: 1200}
+"/assets/images/cinema/films/free-at-sea-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/free-at-sea-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/free-at-sea-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/god-bless-bitcoin-poster-official.jpg":
+  - {path: "/assets/images/cinema/films/god-bless-bitcoin-poster-official-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/god-bless-bitcoin-poster-official.jpg", w: 1200}
 "/assets/images/cinema/films/gods-of-their-own-religion-poster.jpg":
   - {path: "/assets/images/cinema/films/gods-of-their-own-religion-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/gods-of-their-own-religion-poster-1280w.jpg", w: 1280}
@@ -2132,17 +2186,34 @@
   - {path: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art.jpg", w: 1920}
-"/assets/images/cinema/films/life-on-bitcoin-poster.jpg":
-  - {path: "/assets/images/cinema/films/life-on-bitcoin-poster-640w.jpg", w: 640}
-  - {path: "/assets/images/cinema/films/life-on-bitcoin-poster-1280w.jpg", w: 1280}
-  - {path: "/assets/images/cinema/films/life-on-bitcoin-poster.jpg", w: 1536}
+"/assets/images/cinema/films/immutable-history-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/immutable-history-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/immutable-history-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/life-on-bitcoin-poster-official.jpg":
+  - {path: "/assets/images/cinema/films/life-on-bitcoin-poster-official-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/life-on-bitcoin-poster-official.jpg", w: 1200}
+"/assets/images/cinema/films/lifehack-poster.jpg":
+  - {path: "/assets/images/cinema/films/lifehack-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/lifehack-poster.jpg", w: 1200}
 "/assets/images/cinema/films/menger-notes-on-the-margin-poster.jpg":
   - {path: "/assets/images/cinema/films/menger-notes-on-the-margin-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/menger-notes-on-the-margin-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/menger-notes-on-the-margin-poster.jpg", w: 1600}
-"/assets/images/cinema/films/money-electric-poster.jpg":
-  - {path: "/assets/images/cinema/films/money-electric-poster-640w.jpg", w: 640}
-  - {path: "/assets/images/cinema/films/money-electric-poster.jpg", w: 1250}
+"/assets/images/cinema/films/network-effect-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/network-effect-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/network-effect-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/new-money-poster.jpg":
+  - {path: "/assets/images/cinema/films/new-money-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/new-money-poster.jpg", w: 1200}
+"/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/parallel-space-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/parallel-space-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/parallel-space-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-poster.jpg":
+  - {path: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/satoshi-the-creation-of-bitcoin-poster.jpg", w: 1200}
 "/assets/images/cinema/films/searching-for-satoshi-poster.jpg":
   - {path: "/assets/images/cinema/films/searching-for-satoshi-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/searching-for-satoshi-poster-1280w.jpg", w: 1280}
@@ -2150,13 +2221,24 @@
 "/assets/images/cinema/films/seeding-bitcoin-poster.png":
   - {path: "/assets/images/cinema/films/seeding-bitcoin-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/seeding-bitcoin-poster.png", w: 1295}
-"/assets/images/cinema/films/seeking-satoshi-key-art.jpg":
-  - {path: "/assets/images/cinema/films/seeking-satoshi-key-art-640w.jpg", w: 640}
-  - {path: "/assets/images/cinema/films/seeking-satoshi-key-art-1280w.jpg", w: 1280}
-  - {path: "/assets/images/cinema/films/seeking-satoshi-key-art.jpg", w: 1920}
-"/assets/images/cinema/films/the-1up-fever-poster.jpg":
-  - {path: "/assets/images/cinema/films/the-1up-fever-poster-640w.jpg", w: 640}
-  - {path: "/assets/images/cinema/films/the-1up-fever-poster.jpg", w: 1280}
+"/assets/images/cinema/films/self-custody-poster.jpg":
+  - {path: "/assets/images/cinema/films/self-custody-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/self-custody-poster.jpg", w: 1200}
+"/assets/images/cinema/films/silk-road-poster.jpg":
+  - {path: "/assets/images/cinema/films/silk-road-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/silk-road-poster.jpg", w: 1200}
+"/assets/images/cinema/films/sovereign-poster.jpg":
+  - {path: "/assets/images/cinema/films/sovereign-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/sovereign-poster.jpg", w: 1200}
+"/assets/images/cinema/films/the-bigger-bubble-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/the-bigger-bubble-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/the-bigger-bubble-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/the-fall-of-2008-poster.jpg":
+  - {path: "/assets/images/cinema/films/the-fall-of-2008-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/the-fall-of-2008-poster.jpg", w: 1200}
+"/assets/images/cinema/films/the-gimp-and-the-hitman-poster.jpg":
+  - {path: "/assets/images/cinema/films/the-gimp-and-the-hitman-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/the-gimp-and-the-hitman-poster.jpg", w: 1200}
 "/assets/images/cinema/films/the-great-reset-and-the-rise-of-bitcoin-poster.jpg":
   - {path: "/assets/images/cinema/films/the-great-reset-and-the-rise-of-bitcoin-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/the-great-reset-and-the-rise-of-bitcoin-poster-1280w.jpg", w: 1280}
@@ -2165,7 +2247,25 @@
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster.webp", w: 2434}
+"/assets/images/cinema/films/the-satoshi-mystery-poster.jpg":
+  - {path: "/assets/images/cinema/films/the-satoshi-mystery-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/the-satoshi-mystery-poster.jpg", w: 1200}
+"/assets/images/cinema/films/this-machine-greens-poster.jpg":
+  - {path: "/assets/images/cinema/films/this-machine-greens-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/this-machine-greens-poster.jpg", w: 1000}
+"/assets/images/cinema/films/tuttle-twins-poster.jpg":
+  - {path: "/assets/images/cinema/films/tuttle-twins-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/tuttle-twins-poster.jpg", w: 1200}
 "/assets/images/cinema/films/unbankable-poster.jpg":
   - {path: "/assets/images/cinema/films/unbankable-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/unbankable-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/unbankable-poster.jpg", w: 1969}
+"/assets/images/cinema/films/unbanked-poster.jpg":
+  - {path: "/assets/images/cinema/films/unbanked-poster-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/unbanked-poster.jpg", w: 1200}
+"/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/what-the-fck-is-my-password-bff-poster-v2.jpg", w: 1024}
+"/assets/images/cinema/films/who-is-bitcoin-bff-poster-v2.jpg":
+  - {path: "/assets/images/cinema/films/who-is-bitcoin-bff-poster-v2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/who-is-bitcoin-bff-poster-v2.jpg", w: 1024}
