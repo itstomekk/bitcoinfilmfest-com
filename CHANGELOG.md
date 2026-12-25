@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-24 — Restore the films page and PoWies styling
+
+- Closed two CSS blocks in `cinema-frame.css` that lost their closing brace in the #151 and #106 merges. Browsers ignored every style after the first one, which broke the header and list on `/cinema/films/` and the whole look of `/powies/`.
+- Removed the `.cinema-row-thumb[srcset]` rule added with #106. It never took effect because of the missing brace, and it would have made the `/cinema/` list thumbnails far too large.
+
 ## 2026-12-24 — Lighter archive and cinema artwork
 
 - The BFF’23 and BFF’25 photo albums, the BFF’25 page photos, the Cinema hub film rows and the film-page posters and stills now ship smaller copies next to each original and let the browser pick the size it needs. Originals, URLs and layout are unchanged.
