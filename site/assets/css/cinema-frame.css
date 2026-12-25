@@ -6883,6 +6883,7 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.25em;
+}
 
 /* PoWies 2025 archive (/powies/): the restored award page on the shared paper
    screen. Fact ledger, three category panels, judge portraits on paper, and the
@@ -7896,9 +7897,4 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
   .films-db-type {
     display: inline;
   }
-
-/* Responsive thumbnails carry a smaller intrinsic size, so pin them to the row width they filled before. */
-.cinema-row-thumb[srcset] {
-  width: 100%;
-  height: auto;
 }
