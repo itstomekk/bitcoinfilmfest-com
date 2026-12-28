@@ -104,6 +104,16 @@ sources:
   - label: "DarkFi updates"
     url: "https://dark.fi/insights/"
 last_modified_at: 2026-12-28
+stills:
+  - path: "/assets/images/cinema/films/the-new-radical-still1.jpg"
+    alt: "A person in a Guy Fawkes mask sits in a car, holding a paper bag."
+    credit: "Still from THE NEW RADICAL (The Orchard), via Christopher Messina"
+  - path: "/assets/images/cinema/films/the-new-radical-still2.jpg"
+    alt: "Close-up of an interviewee in front of blurred bookshelves."
+    credit: "© 2017 The New Radical, via Apple TV"
+  - path: "/assets/images/cinema/films/the-new-radical-still3.jpg"
+    alt: "A speaker in a denim jacket and checked scarf stands at a microphone."
+    credit: "© 2017 The New Radical, via Fandango At Home"
 featured: true
 poster: "/assets/images/cinema/films/the-new-radical-festival-poster.webp"
 poster_alt: "Portrait film poster with a black background, glitching white, red, and blue typography, repeated The New Radical text, and credits for Adam Bhala Lough and Clint Mansell."

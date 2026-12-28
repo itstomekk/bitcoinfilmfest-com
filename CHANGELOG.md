@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-28 — The New Radical stills
+
+- Added three stills from the film, used with permission.
+
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
 - Distinguished the always-free Artist Pass and Volunteer Pass from the paid Pre-Release Pass, with separate artwork and contact links.
