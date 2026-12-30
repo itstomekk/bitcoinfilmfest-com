@@ -1684,6 +1684,11 @@ button.social-icon {
   margin: 0;
 }
 
+/* The global a:hover ink colour disappears on the dark footer. */
+.footer-meta > p:not(.footer-social) a:hover {
+  color: var(--color-accent);
+}
+
 .footer-version {
   position: absolute;
   inset-inline-end: clamp(var(--space-xl), 6vw, var(--space-3xl));

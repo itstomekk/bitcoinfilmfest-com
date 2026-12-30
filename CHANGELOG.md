@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Footer links stay visible on hover
+
+- “Bitcoin white paper” and “Site map” in the footer now turn orange on hover. Before, they turned nearly black and disappeared into the dark background.
+
 ## 2026-12-30 — Reel: one date per day
 
 - News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.
