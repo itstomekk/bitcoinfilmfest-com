@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Film frames on two film pages
+
+- `/cinema/films/bitcoin-season/` and `/cinema/films/bigger-than-bitcoin/` now show four frames each, taken from the films on YouTube, with credit and a link to the source.
+
 ## 2026-12-30 — Reel: one date per day
 
 - News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.

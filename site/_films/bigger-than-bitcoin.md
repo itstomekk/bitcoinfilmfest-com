@@ -8,7 +8,7 @@ director: "Kyle Huber"
 cast: []
 studio: "My First Bitcoin"
 company: "my-first-bitcoin"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-30
 country: "Kenya / Indonesia / USA"
 platform: "YouTube (free)"
 trailer: "https://www.youtube.com/watch?v=8_9diRs5nBc"
@@ -48,6 +48,27 @@ poster: "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg"
 poster_alt: "Official poster for Bigger Than Bitcoin"
 poster_credit: "My First Bitcoin"
 poster_source_url: "https://www.linkedin.com/posts/myfirstbitcoinorg_our-documentary-bigger-than-bitcoin-activity-7511571295201894400-59gf"
+stills:
+  - path: "/assets/images/cinema/films/bigger-than-bitcoin-still1.jpg"
+    credit: "Bigger Than Bitcoin / Kyle Huber, My First Bitcoin, frame from the series on YouTube"
+    source_url: "https://www.youtube.com/watch?v=92MBtxSNlbU"
+    alt: "Frame from Bigger Than Bitcoin, episode 2, Indonesia: a group of eight people pose together by white columns."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bigger-than-bitcoin-still2.jpg"
+    credit: "Bigger Than Bitcoin / Kyle Huber, My First Bitcoin, frame from the series on YouTube"
+    source_url: "https://www.youtube.com/watch?v=8TYV6D57CTg"
+    alt: "Frame from Bigger Than Bitcoin, episode 1, Kenya: two women laugh together in a shop with pink walls."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bigger-than-bitcoin-still3.jpg"
+    credit: "Bigger Than Bitcoin / Kyle Huber, My First Bitcoin, frame from the series on YouTube"
+    source_url: "https://www.youtube.com/watch?v=8TYV6D57CTg"
+    alt: "Frame from Bigger Than Bitcoin, episode 1, Kenya: a smiling woman in a yellow T-shirt holds up a phone with a payment confirmation."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bigger-than-bitcoin-still4.jpg"
+    credit: "Bigger Than Bitcoin / Kyle Huber, My First Bitcoin, frame from the series on YouTube"
+    source_url: "https://www.youtube.com/watch?v=92MBtxSNlbU"
+    alt: "Frame from Bigger Than Bitcoin, episode 2, Indonesia: two men walk along a path under tall trees."
+    kind: "film-frame"
 ---
 
 ## About the series
