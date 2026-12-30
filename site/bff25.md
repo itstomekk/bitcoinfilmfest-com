@@ -441,7 +441,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
     <div class="bff25-band-inner">
       <p class="bff25-section-label">06 · public acknowledgements</p>
       <h2>Patrons &amp; friends</h2>
-      <p class="bff25-band-lede">The recovered page thanked these public sponsors, media partners, venues and friends. Links below remain external and historical; the local preview stores only public logo artwork that was available offline.</p>
+      <p class="bff25-band-lede">The recovered page thanked these public sponsors, media partners, venues and friends. Links below remain external and historical; logos below link to each organisation.</p>
 
       <h3>Thanks to patrons of Bitcoin cinema</h3>
       <ul class="bff25-name-list">
@@ -484,16 +484,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
         <li><a href="https://studentsforliberty.org/europe/" target="_blank" rel="noopener">Students For Liberty Europe</a></li>
       </ul>
 
-      <div class="bff25-logo-ledger" aria-label="Selected local copies of public partner logos">
-        <a href="https://cryptosteel.com/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-cryptosteel.png' | relative_url }}" alt="Cryptosteel"></a>
-        <a href="https://www.angor.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-angor.png' | relative_url }}" alt="Angor"></a>
-        <a href="https://bitcoinvn.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-bitcoinvn.png' | relative_url }}" alt="BitcoinVN"></a>
-        <a href="https://quark.house/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-quark.png' | relative_url }}" alt="Quark"></a>
-        <a href="https://indeehub.studio/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-indeehub.png' | relative_url }}" alt="IndeeHub"></a>
-        <a href="https://kinoteka.pl/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-kinoteka.png' | relative_url }}" alt="Kinoteka"></a>
-        <a href="https://getalby.com/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-alby.png' | relative_url }}" alt="Alby"></a>
-        <a href="https://geyser.fund/?ref=bitcoinfilmfest" target="_blank" rel="noopener"><img src="{{ '/25/25-assets/partner-geyser.png' | relative_url }}" alt="Geyser"></a>
-      </div>
+      {% include patrons-friends.html edition=25 %}
 
       <div class="bff25-info-line">
         <h3>Useful historical links</h3>

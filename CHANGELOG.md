@@ -6,6 +6,17 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 - `/cinema/films/bitcoin-season/` and `/cinema/films/bigger-than-bitcoin/` now show four frames each, taken from the films on YouTube, with credit and a link to the source.
 
+## 2026-12-30 — Reel: one date per day
+
+- News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.
+
+## 2026-12-30 — Partners page, patrons on edition pages, donations and the Artist Pass form
+
+- New `/partners/` page: every sponsor, media partner, community and venue from BFF’23 to BFF’26 on one wall, with a link to the friends of each edition. `/sponsors/` forwards to it, and `/sponsor/` (Become a Friend) links to it.
+- BFF’23, BFF’24 and BFF’25 show their patrons and friends as logos, all from one file, `_data/partners.yml`.
+- `/join/` (Contribute) has a “Patrons of Culture” carousel and a Donate button: a Lightning invoice by QR code, plus an on-chain address. The dialog is in `assets/js/support.js`; nothing is stored on the site.
+- The Artist Pass on `/27/` opens its application form instead of an e-mail.
+
 ## 2026-12-29 — Reel: corrected dates and links
 
 - Corrected 34 Chronicle entries: dates now show the day of the event or article, dead and homepage links point to a page that carries the story, and a few headlines match their source. This includes 13 corrections prepared on 5 December that had not reached the site.

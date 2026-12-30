@@ -2,12 +2,12 @@
 
 This is the builder-safe route inventory for the current Jekyll source. It replaces the older 64/66-route migration estimate, which mixed legacy source URLs with pages that now belong inside the Cinema and Reel hubs.
 
-## Current build counts (verified 2026-12-29)
+## Current build counts (verified 2026-12-30)
 
-- Generated HTML routes: 276
-- Public/indexable routes: 236
-- Shared/core pages: 23 (including this generated sitemap)
-- Compatibility redirect outputs: 37
+- Generated HTML routes: 278
+- Public/indexable routes: 237
+- Shared/core pages: 24 (including this generated sitemap)
+- Compatibility redirect outputs: 38
 - Film profiles: 78
 - Company profiles: 21
 - Filmmaker profiles: 45 (`/cinema/people/`)
@@ -18,7 +18,7 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-29; the generated `sitemap.xml` lists the 236 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 38 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-23; the generated `sitemap.xml` lists the 232 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
@@ -46,6 +46,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/bitcoin-whitepaper/` | `site/bitcoin-whitepaper/index.html` | implemented |
 | `/press-and-media/` | `site/press-and-media.md` | implemented |
 | `/press-and-media/podcasts/` | `site/press-and-media/podcasts.md` | implemented |
+| `/partners/` | `site/partners.md` | implemented |
 | `/sponsor/` | `site/sponsor.md` | implemented, stub linked from the BFF’26 Friends CTAs |
 | `/festivals/` | `site/festivals.md` | implemented, full list of editions, Minis and awards |
 | `/festivals/roadshows/` | `site/festivals-roadshows.md` | implemented |
@@ -58,7 +59,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/bff23/`, `/bff24/`, `/bff25/`, `/bff26/`, `/bff2024/` | `site/*-legacy.md` | compatibility redirects to canonical edition pages |
 | 10 migrated Reel legacy routes | `site/legacy-redirects/` | noindex compatibility redirects |
 
-The 37 compatibility outputs and `/sitemap/` are listed separately so the indexable-page count remains auditable. The 151 `_chronicle/` source notes have `output: false`; they create no routes.
+The 38 compatibility outputs and `/sitemap/` are listed separately so the indexable-page count remains auditable. The 151 `_chronicle/` source notes have `output: false`; they create no routes.
 
 ### Collection routes
 
@@ -68,7 +69,7 @@ The 37 compatibility outputs and `/sitemap/` are listed separately so the indexa
 - 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
 - 1 standalone `/presskit/` branding book with 14 copied public download assets from the verified local `logos-page` source.
-- Compatibility outputs include ten legacy article routes redirecting to Reel entries, five edition aliases, and `/webmail/`; the list above shows examples, not all 37 outputs.
+- Compatibility outputs include ten legacy article routes redirecting to Reel entries, five edition aliases, and `/webmail/`; the list above shows examples, not all 38 outputs.
 
 ## Builder-only routes
 

@@ -25,5 +25,6 @@ screen: paper
     <li>In-kind partner — equipment, venue, travel, prizes, or services provided instead of cash, credited the same way.</li>
   </ul>
 
+  <p class="contribute-contact"><a href="{{ '/partners/' | relative_url }}">See everyone who has backed the festival →</a></p>
   <p class="contribute-contact"><a href="mailto:{{ site.contact_email }}">Write to {{ site.contact_email }}</a></p>
 </article>

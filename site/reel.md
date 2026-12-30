@@ -34,16 +34,29 @@ backdrop: "/assets/images/reel/backdrops/reel-index.jpg"
       link would 404. See CHANGELOG 2026-09-30.
     {% endcomment %}
     {% if chronicle_entries.size > 0 %}
+      {% comment %}
+        One block per date: news from the same day shares one date label. A date
+        with a single note keeps its link under the date; a date with several
+        notes puts each link under its own note.
+      {% endcomment %}
+      {% assign chronicle_days = chronicle_entries | group_by_exp: "entry", "entry.display_date | default: entry.date" %}
       <ol class="chronicle">
-        {% for entry in chronicle_entries %}
+        {% for day in chronicle_days %}
+          {% assign first = day.items | first %}
           <li class="chronicle-entry">
-            {% assign read_more = entry.source_url | default: entry.link %}
             <div class="chronicle-meta">
-              <time class="chronicle-date" datetime="{{ entry.date | date_to_xmlschema }}">{% if entry.display_date %}{{ entry.display_date }}{% else %}{{ entry.date | date: "%b %-d, %Y" }}{% endif %}</time>
-              {% if read_more %}<a class="chronicle-more" href="{{ read_more }}" target="_blank" rel="noopener noreferrer">Read more →</a>{% endif %}
+              <time class="chronicle-date" datetime="{{ first.date | date_to_xmlschema }}">{% if first.display_date %}{{ first.display_date }}{% else %}{{ first.date | date: "%b %-d, %Y" }}{% endif %}</time>
+              {% assign read_more = first.source_url | default: first.link %}
+              {% if day.items.size == 1 and read_more %}<a class="chronicle-more" href="{{ read_more }}" target="_blank" rel="noopener noreferrer">Read more →</a>{% endif %}
             </div>
-            <div class="chronicle-body">
-              {{ entry.content }}
+            <div class="chronicle-notes">
+              {% for entry in day.items %}
+                {% assign read_more = entry.source_url | default: entry.link %}
+                <div class="chronicle-body">
+                  {{ entry.content }}
+                  {% if day.items.size > 1 and read_more %}<a class="chronicle-more" href="{{ read_more }}" target="_blank" rel="noopener noreferrer">Read more →</a>{% endif %}
+                </div>
+              {% endfor %}
             </div>
           </li>
         {% endfor %}
