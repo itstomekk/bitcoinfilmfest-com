@@ -27,6 +27,27 @@ runtime: 83
 poster: "/assets/images/cinema/films/bitcoin-season-poster.jpg"
 poster_credit: "Bitcoin Season / Full Surrender Films"
 poster_source_url: "https://www.bitcoinseason.film/"
+stills:
+  - path: "/assets/images/cinema/films/bitcoin-season-still1.jpg"
+    credit: "Bitcoin Season / Full Surrender Films, frame from the film on YouTube"
+    source_url: "https://www.youtube.com/watch?v=vaHDsOt2Ovk"
+    alt: "Frame from Bitcoin Season: a basketball player in a white and gold jersey raises both hands on a dark court."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bitcoin-season-still2.jpg"
+    credit: "Bitcoin Season / Full Surrender Films, frame from the film on YouTube"
+    source_url: "https://www.youtube.com/watch?v=vaHDsOt2Ovk"
+    alt: "Frame from Bitcoin Season: a man in a black T-shirt talks to a woman with a microphone in a school gym."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bitcoin-season-still3.jpg"
+    credit: "Bitcoin Season / Full Surrender Films, frame from the film on YouTube"
+    source_url: "https://www.youtube.com/watch?v=vaHDsOt2Ovk"
+    alt: "Frame from Bitcoin Season: two men sit outdoors under palm trees, one of them speaking into a microphone."
+    kind: "film-frame"
+  - path: "/assets/images/cinema/films/bitcoin-season-still4.jpg"
+    credit: "Bitcoin Season / Full Surrender Films, frame from the film on YouTube"
+    source_url: "https://www.youtube.com/watch?v=vaHDsOt2Ovk"
+    alt: "Frame from Bitcoin Season: players reach for a trophy in a crowded gym."
+    kind: "film-frame"
 synopsis: >
   Bitcoin Season follows Swan Bitcoin as it builds Bitcoin-only partnerships
   inside professional basketball. With access to the Cleveland Cavaliers and
