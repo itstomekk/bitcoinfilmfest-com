@@ -35,7 +35,7 @@ Independent coverage of Bitcoin FilmFest from past editions:
 
 - [Cointelegraph — Bitcoin FilmFest hits Warsaw](https://cointelegraph.com/news/bitcoin-film-fest-bitcoin-cinema-hits-warsaw)
 - [Bitfinex — What is the Bitcoin Film Fest?](https://blog.bitfinex.com/announcements/what-is-the-bitcoin-film-fest/)
-- [BitcoinNews — BFF'25: Beyond the Frame](https://bitcoinnews.com/press-release/bitcoin-filmfest-2025-beyond-the-frame/)
+- [BitcoinNews — BFF'25: Beyond the Frame](https://web.archive.org/web/20250423143740/https://bitcoinnews.com/press-release/bitcoin-filmfest-2025-beyond-the-frame/)
 - [TheCryptoRadio — Stories no one else is telling](https://thecryptoradio.com/Bitcoin-FilmFest-2025-Stories-no-one-else-is-telling)
 - [Jeffrey Peel's Diary — Bitcoin FilmFest](https://www.jeffreypeel.com/p/bitcoin-filmfest)
 - [Bitcoin News — BFF25 Event Recap](https://bitcoinnews.com/press-release/bitcoin-filmfest-bff25-event-recap/)

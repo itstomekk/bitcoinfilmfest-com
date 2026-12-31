@@ -32,7 +32,7 @@ Bitcoin FilmFest team members have joined external podcasts, YouTube shows and X
 - **[Alana & The Bitcoin Film Festival Team](https://vimeo.com/922218066/9e860cc1c7)** — Vimeo, 12 March 2024
 - **[European Halving Party In Warsaw](https://www.youtube.com/watch?v=DiSsUa-U3Sw)** — YouTube, 9 March 2024
 - **[PCR53 - Bitcoin Film Festival & European Halving with Tomek & Pierre Corbin](https://fountain.fm/episode/GDtTY2j4A1tygJj1FFfV)** — Fountain FM, 25 March 2024
-- **[Talking with Kasia and Şelale: About European Halving Party & Bitcoin Film Festival](https://www.youtube.com/watch?v=8nEP0QtcNKE)** — YouTube, 28 March 2024
+- **Talking with Kasia and Şelale: About European Halving Party & Bitcoin Film Festival** — YouTube, 28 March 2024
 - **[Don't Be Alone This Halving](https://fountain.fm/episode/TjLC5aNO6gRoCAAynNqt)** — Fountain FM, 12 April 2024
 - **[Discover How Bitcoin Is Changing The Game For Content Consumption With Selale](https://www.youtube.com/watch?v=meLG_8UK_eg)** — Bitcoineando, YouTube, 25 June 2024
 - **[S15 E29: Tomek K on Bitcoin Film Fest 2024 & The European Halving Party](https://www.youtube.com/watch?v=79InNp3wIIQ)** — Bitcoin Takeover, YouTube, 16 April 2024

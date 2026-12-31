@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Dead external links
+
+- 22 dead links now point to an archived copy (web.archive.org), including the BFF’25 “Beyond the Frame” press release and several credit links.
+- Trezor Academy and the CBC “Searching for Satoshi” page point to their new live addresses; a misspelled Kinoteka address is fixed.
+- 9 links with no usable copy (deleted videos, a deleted post, closed pages) were removed; the text stays.
+
 ## 2026-12-30 — Small copies for newer film artwork
 
 - Film stills were skipped by the last resize (a script bug). They and other large newer artwork now ship smaller copies. Originals and layout are unchanged.

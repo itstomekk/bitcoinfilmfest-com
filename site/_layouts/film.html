@@ -201,7 +201,7 @@ layout: default
   {% if page.sources and page.sources.size > 0 %}
     <p class="section-label">Sources</p>
     <p class="cinema-sources">
-      {% for source in page.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.label }}</a>{% endfor %}
+      {% for source in page.sources %}{% if source.url %}<a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.label }}</a>{% else %}<span>{{ source.label }}</span>{% endif %}{% endfor %}
     </p>
   {% endif %}
 </article>

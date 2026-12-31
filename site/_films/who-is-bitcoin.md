@@ -40,7 +40,6 @@ sources:
   - label: "Who Is Bitcoin? — full film on YouTube"
     url: "https://youtu.be/DvHUOr8ruMw"
   - label: "Bitty charity — behind-the-scenes & origin story"
-    url: "https://bitty.charity/"
   - label: "Spiral Substack — puppet creation process (Plushie Confidential)"
     url: "https://spiralbtc.substack.com/p/plushie-confidential-2-rooting-for"
   - label: "BFF24 event page (European Halving Party)"

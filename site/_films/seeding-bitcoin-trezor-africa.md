@@ -62,5 +62,5 @@ sources:
   - label: "CryptoAdventure — Trezor Academy Releases Africa Bitcoin Documentary"
     url: "https://cryptoadventure.com/trezor-academy-releases-africa-bitcoin-documentary-as-donations-open"
   - label: "Trezor Academy — Donations & Support"
-    url: "https://trezor.io/academy/"
+    url: "https://academy.trezor.io/"
 ---

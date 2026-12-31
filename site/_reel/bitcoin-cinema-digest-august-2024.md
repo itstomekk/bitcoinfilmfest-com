@@ -16,7 +16,7 @@ backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-august-2024.jpg"
 
 **#01:** Last week, Riga was buzzing with Bitcoiners ([#BH2024](https://x.com/search?q=%23BH2024&src=typed_query)) and Nostriches ([#NostRiga](https://x.com/search?q=%23NostRiga&src=typed_query&f=top)). We were right there! CONGRATS to everyone behind those two awesome events. We also had the pleasure of supporting one of the afterparties, [#NostrPeopleConnect](https://x.com/search?q=%23NostrPeopleConnect&src=typed_query&f=top), organized by one of our founders: KUDOS to [ItsTomek](https://x.com/itsTomekK) 💜👏 If you missed all the fun, you can still catch [the broadcast video](https://x.com/getAlby/status/1827039212555645413).
 
-**#02:** While waiting for the full film, it’s worth checking out its trailer and listening to [some of the soundtrack](https://x.com/BitcoinExecutor/status/1824503656948920696) 🎞️ One thing is sure: [BITCOIN EXECUTOR](https://x.com/BitcoinExecutor) has been hard at work this summer.
+**#02:** While waiting for the full film, it’s worth checking out its trailer and listening to some of the soundtrack 🎞️ One thing is sure: [BITCOIN EXECUTOR](https://x.com/BitcoinExecutor) has been hard at work this summer.
 
 **— TRAILER —**
 
@@ -48,7 +48,7 @@ Intriguing, thought-provoking, and somewhat funny. A story that shows how enslav
 
 📽️ **21 VOICES**
 
-Do you already know the series of short films by Swan Studio made in collaboration with talented creators and a few respected faces in the Bitcoin space? Just recently they released final episodes, now covering a total of 21 topics. Head over to [their YouTube channel](https://www.youtube.com/playlist?list=PLoB1eZWSVHVYnXEMptb3ZHUpgWWp-KfZI) to watch them all.
+Do you already know the series of short films by Swan Studio made in collaboration with talented creators and a few respected faces in the Bitcoin space? Just recently they released final episodes, now covering a total of 21 topics. Head over to their YouTube channel to watch them all.
 
 📽️ **INSPIRING SHORTS**
 

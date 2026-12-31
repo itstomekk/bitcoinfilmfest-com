@@ -43,12 +43,12 @@ screenings:
   - "Bitcoin FilmFest 2025 — Kinoteka, Warsaw, May 24, 2025"
 official_links:
   - label: "Revolución Bitcoin official site"
-    url: "https://www.revolucionconb.com/en/about-us/"
+    url: "https://web.archive.org/web/20230401164025/https://www.revolucionconb.com/en/about-us/"
   - label: "Official trailer"
     url: "https://www.youtube.com/watch?v=qb4M1lfDJSA"
 sources:
   - label: "Revolución Bitcoin official site"
-    url: "https://www.revolucionconb.com/en/about-us/"
+    url: "https://web.archive.org/web/20230401164025/https://www.revolucionconb.com/en/about-us/"
   - label: "FilmAffinity — runtime, country, director and credited participants"
     url: "https://www.filmaffinity.com/us/film848711.html"
   - label: "Bitcoin FilmFest — BFF25 programme and screening time"
