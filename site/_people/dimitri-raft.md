@@ -78,7 +78,6 @@ sources:
   - label: "The North Film Festival NYC: 2026 nominations"
     url: "https://www.thenorthfilmfestnyc.com/nominations2027"
   - label: "Jack Jill Talent Agency: Dimitri Raft (London and Athens base)"
-    url: "https://jackjilltalentagency.com/model/dimitri-raft/"
   - label: "Bitcoin FilmFest: BFF'26 recap (Gimp and the Hitman among the VOD titles)"
     url: "https://bitcoinfilmfest.com/26/"
   - label: "Bitcoin FilmFest: The Gimp and the Hitman film page"

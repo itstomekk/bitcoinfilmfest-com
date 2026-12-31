@@ -77,7 +77,7 @@ For all avid fans and those who haven’t had a chance to watch **BITCOIN AND FR
 
 “Some heroes aren’t born, they are coded”, and some great video content is not only made but also drawn…
 
-[The Rise of Bitcoin and Friends](https://bitcoinnews.com/the-rise-of-bitcoin-and-friends/)
+[The Rise of Bitcoin and Friends](https://web.archive.org/web/20240116015852/https://bitcoinnews.com/the-rise-of-bitcoin-and-friends/)
 
 ## A Glimpse
 

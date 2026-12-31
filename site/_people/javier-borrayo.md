@@ -41,7 +41,7 @@ photos:
     alt: "Javier Borrayo gesturing with a phone in hand on a dark film set lit by a blue light."
     caption: "Javier Borrayo directing during the shoot of Los imaginarios"
     credit: "Photo: Piaf Producciones, via Telégrafo"
-    source_url: "https://telegrafo.gt/javier-borrayo-es-muy-de-guatemala-que-cuando-producis-te-imaginas-un-monton-pero-es-un-arte-recortar-acorde-a-tus-recursos/"
+    source_url: "https://web.archive.org/web/20260507035229/https://telegrafo.gt/javier-borrayo-es-muy-de-guatemala-que-cuando-producis-te-imaginas-un-monton-pero-es-un-arte-recortar-acorde-a-tus-recursos/"
 bitcoin_angle: >
   Javier Borrayo has made several Bitcoin documentaries through his company,
   Piaf Producciones. For Simple Proof he directed Immutable Democracy, on how

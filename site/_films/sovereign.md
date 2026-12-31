@@ -54,7 +54,7 @@ sources:
   - label: "Tribeca Film Festival"
     url: "https://tribecafilm.com/films/sovereign-2025"
   - label: "University of Georgia MFA Film — screening and Q&A"
-    url: "https://mfafilm.uga.edu/mfa-film-screens-sovereign-by-christian-swegal-and-nick-moceri"
+    url: "https://web.archive.org/web/20260812022842/https://mfafilm.uga.edu/mfa-film-screens-sovereign-by-christian-swegal-and-nick-moceri/"
   - label: "IMDb"
     url: "https://www.imdb.com/title/tt26843513/"
 poster: "/assets/images/cinema/films/sovereign-poster.jpg"
