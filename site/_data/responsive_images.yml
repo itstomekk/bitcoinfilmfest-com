@@ -2360,6 +2360,10 @@
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/the-new-radical-festival-poster.webp", w: 2434}
+"/assets/images/cinema/films/the-new-radical-still1.jpg":
+  - {path: "/assets/images/cinema/films/the-new-radical-still1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/the-new-radical-still1-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/the-new-radical-still1.jpg", w: 1500}
 "/assets/images/cinema/films/the-satoshi-mystery-poster.jpg":
   - {path: "/assets/images/cinema/films/the-satoshi-mystery-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/the-satoshi-mystery-poster.jpg", w: 1200}

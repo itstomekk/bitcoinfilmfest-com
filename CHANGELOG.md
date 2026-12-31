@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-31 — The New Radical stills
+
+- Added three stills from the film, used with permission.
+
 ## 2026-12-31 — Page share cards
 
 - Own 1200x630 link-preview card with the white logo for 15 pages (cinema, films, festivals, awards, join, filmmakers, companies, reel, press and media, press kit, gallery, credits, site map, thanks, BFF’24).
