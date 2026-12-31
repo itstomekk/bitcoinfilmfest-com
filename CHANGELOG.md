@@ -2,9 +2,62 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-12-28 — The New Radical stills
+## 2026-12-31 — The New Radical stills
 
 - Added three stills from the film, used with permission.
+
+## 2026-12-31 — Page share cards
+
+- Own 1200x630 link-preview card with the white logo for 15 pages (cinema, films, festivals, awards, join, filmmakers, companies, reel, press and media, press kit, gallery, credits, site map, thanks, BFF’24).
+- BFF’24 no longer uses its 8 MB poster as the preview.
+
+## 2026-12-30 — Dead external links
+
+- 22 dead links now point to an archived copy (web.archive.org), including the BFF’25 “Beyond the Frame” press release and several credit links.
+- Trezor Academy and the CBC “Searching for Satoshi” page point to their new live addresses; a misspelled Kinoteka address is fixed.
+- 9 links with no usable copy (deleted videos, a deleted post, closed pages) were removed; the text stays.
+
+## 2026-12-30 — Small copies for newer film artwork
+
+- Film stills were skipped by the last resize (a script bug). They and other large newer artwork now ship smaller copies. Originals and layout are unchanged.
+- `scripts/make_responsive_images.py` now remakes a small copy when its original has been replaced under the same file name.
+
+## 2026-12-30 — Film frames on two film pages
+
+- `/cinema/films/bitcoin-season/` and `/cinema/films/bigger-than-bitcoin/` now show four frames each, taken from the films on YouTube, with credit and a link to the source.
+
+## 2026-12-30 — Reel: one date per day
+
+- News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.
+
+## 2026-12-30 — Partners page, patrons on edition pages, donations and the Artist Pass form
+
+- New `/partners/` page: every sponsor, media partner, community and venue from BFF’23 to BFF’26 on one wall, with a link to the friends of each edition. `/sponsors/` forwards to it, and `/sponsor/` (Become a Friend) links to it.
+- BFF’23, BFF’24 and BFF’25 show their patrons and friends as logos, all from one file, `_data/partners.yml`.
+- `/join/` (Contribute) has a “Patrons of Culture” carousel and a Donate button: a Lightning invoice by QR code, plus an on-chain address. The dialog is in `assets/js/support.js`; nothing is stored on the site.
+- The Artist Pass on `/27/` opens its application form instead of an e-mail.
+
+## 2026-12-29 — Reel: corrected dates and links
+
+- Corrected 34 Chronicle entries: dates now show the day of the event or article, dead and homepage links point to a page that carries the story, and a few headlines match their source. This includes 13 corrections prepared on 5 December that had not reached the site.
+- Removed one duplicate notice about BFF’26. The Chronicle now has 150 entries.
+
+## 2026-12-29 — Pre-Release Pass extended by one week
+
+- The Pre-Release Pass is now on sale until 7 January 2027 (was 31 December 2026) on `/27/` and in the BFF’26 press FAQ, English and Polish. Price (55,555 sats) and the 100-ticket cap are unchanged.
+
+## 2026-12-29 — Profiles for Unknown Certainty and JD
+
+- Added a company page for Unknown Certainty, partner of BFF’25 and sponsor of The PoWies, and a profile for its founder JD, a PoWies 2025 judge. Site map counts updated: 274 generated routes, 234 public.
+
+## 2026-12-28 — Add the trailers page
+
+- New page `/cinema/trailers/`: 70 Bitcoin film trailers and teasers from the Bitcoin FilmFest YouTube playlist, with a player, a thumbnail grid and links to film pages. The Cinema page links to it.
+- Trailer players on film pages, series pages and the trailers page now fill the whole cinema screen width.
+
+## 2026-12-28 — Add the Roxom company profile
+
+- Added Roxom to the Cinema company directory, with a link to its official 2026 recap.
 
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 

@@ -7,8 +7,8 @@ permalink: /cinema/films/
 screen: paper
 hero_image: /assets/images/cinema/films-db/films-db-hero.jpg
 hero_alt: "A wall of Bitcoin film posters from the database"
-image: /assets/images/cinema/films-db/films-db-og.jpg
-image_alt: "A wall of Bitcoin film posters from the database"
+image: /assets/images/social/pages/films-og.jpg
+image_alt: "Bitcoin film posters - Bitcoin FilmFest share card"
 ---
 
 {% assign all_films = site.films | sort: "title" %}

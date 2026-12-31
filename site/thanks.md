@@ -3,6 +3,8 @@ layout: default
 title: "You’re on the list"
 permalink: /thanks/
 screen: paper
+image: /assets/images/social/pages/thanks-og.jpg
+image_alt: "You’re on the list - Bitcoin FilmFest share card"
 ---
 
 <article class="page-content">

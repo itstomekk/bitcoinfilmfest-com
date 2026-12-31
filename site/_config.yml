@@ -20,6 +20,7 @@ contact_email: "info@bitcoinfilmfest.com"
 join_filmmakers_url: "https://docs.google.com/forms/d/e/1FAIpQLSc82TqzPmlC0YO0XiUzkxPrhQZddr0NKO62fI37buGeVpShBQ/viewform"
 
 # Public contribution form; includes the festival volunteer interest option.
+artist_pass_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSc7zJB-GPe-G9K1lLw23UXxpwdAbBCLVos_Of_Erc2eT_E2yA/viewform"
 volunteer_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSe4Chgj-HY_H6d5fz8Ol8C6DmbGKiumopAMgZQKqqj_U7HQCw/viewform"
 
 # Shared menu and footer links live in _data/navigation.yml so collaborators

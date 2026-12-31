@@ -61,8 +61,6 @@ official_links:
     url: "https://docplus.com/show-details/dirty-coin"
   - label: "Watch online — IndeeHub"
     url: "https://indeehub.studio/film/dirtycoin"
-  - label: "Screening bookings — Kinema"
-    url: "https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1"
   - label: "BFF'24 official archive"
     url: "https://bitcoinfilmfest.com/24/"
 awards:
@@ -83,7 +81,7 @@ sources:
   - label: "Dirty Coin official site — runtime, credits, synopsis and watch link"
     url: "https://www.dirtycointhemovie.com/"
   - label: "Kinema — credits, availability, awards and festival history"
-    url: "https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1"
+    url: "https://web.archive.org/web/20260711142246/https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1"
   - label: "IMDb — runtime, writer, interview participants and filming location"
     url: "https://www.imdb.com/title/tt32359533/"
   - label: "Bitcoin FilmFest BFF'24 official archive — alternate title, premiere and STRANDED relationship"

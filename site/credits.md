@@ -5,6 +5,8 @@ nav_label: "Credits"
 description: "Bitcoin FilmFest crew, collaborators, production partners, and special cameos."
 permalink: /credits/
 screen: credits
+image: /assets/images/social/pages/credits-og.jpg
+image_alt: "Credits - Bitcoin FilmFest share card"
 ---
 
 <style>

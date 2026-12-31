@@ -68,7 +68,7 @@ sources:
   - label: "IMDb: full cast and crew (producer, cinematography)"
     url: "https://www.imdb.com/title/tt34094710/fullcredits"
   - label: "Palestra Society: Palestra Bureau, August 15-16, 2024, with a screening of the film"
-    url: "https://www.palestrasociety.com/bureau"
+    url: "https://web.archive.org/web/20260318142900/https://www.palestrasociety.com/bureau"
   - label: "The Blaze: review and account of the world premiere (December 14, 2024)"
     url: "https://www.theblaze.com/lifestyle/saving-el-salvador-with-the-worlds-coolest-dictator"
   - label: "Jessica Solce on X: online release and film description"

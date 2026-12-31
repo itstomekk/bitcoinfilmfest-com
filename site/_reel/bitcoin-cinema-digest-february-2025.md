@@ -22,7 +22,7 @@ See you in [Warsaw at BFF25](https://bitcoinfilmfest.com/bff25/)!
 
 — **BFF BUZZ: Orange Lens on Culture —**
 
-**#01:** Alana Mediavilla’s **[DIRTY COIN](https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1)** has been nominated for Best Feature-Length Documentary at the [Barcelona Indie Awards](https://barcelonaindieawards.com/nominee-season-2025/).
+**#01:** Alana Mediavilla’s **[DIRTY COIN](https://web.archive.org/web/20260711142246/https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1)** has been nominated for Best Feature-Length Documentary at the [Barcelona Indie Awards](https://barcelonaindieawards.com/nominee-season-2025/).
 
 **#02:** We teamed up with [SatsNFacts](https://x.com/satsandfacts) (**the first Bitcoin Technical Unconference in Asia**) to host [a mini-cinematic experience](https://x.com/bitcoinfilmfest/status/1889727343943430303), featuring 7 trailers and 10 short films.
 

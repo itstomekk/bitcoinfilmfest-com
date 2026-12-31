@@ -30,7 +30,7 @@ sources:
   - label: "CBC Documentaries — The Passionate Eye (director interview)"
     url: "https://www.cbc.ca/documentaries/the-passionate-eye/why-i-wanted-to-solve-the-mystery-of-bitcoin-s-creator-1.7017737"
   - label: "CBC — Searching for Satoshi documentary page"
-    url: "https://www.cbc.ca/documentaries/the-passionate-eye/searching-for-satoshi"
+    url: "https://www.cbc.ca/documentaries/the-passionate-eye/searching-for-satoshi-the-mysterious-disappearance-of-the-bitcoin-creator-1.7013992"
   - label: "IMDb"
     url: "https://www.imdb.com/title/tt31459884/"
 ---

@@ -53,7 +53,7 @@ sources:
   - label: "Chapter 3, Fiat-Backed Things (YouTube, 4 May 2026)"
     url: "https://www.youtube.com/watch?v=m8MNZNjB0XM"
   - label: "Geyser: The Maxis Club success story"
-    url: "https://guide.geyser.fund/geyser-docs/your-project-guides/success-stories/the-maxis-club"
+    url: "https://web.archive.org/web/20260721190320/https://guide.geyser.fund/geyser-docs/your-project-guides/success-stories/the-maxis-club"
   - label: "Bitcoin Art Magazine: Maxis Club"
     url: "https://timechainartmagazine.com/artist/maxis-club/"
 

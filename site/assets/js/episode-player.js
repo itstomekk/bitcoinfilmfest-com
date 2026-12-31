@@ -30,9 +30,9 @@
     if (!frame) return;
 
     var src = card.getAttribute('data-episode-embed');
-    if (autoplay) src += (src.indexOf('?') === -1 ? '?' : '&') + 'autoplay=2';
+    if (autoplay) src += (src.indexOf('?') === -1 ? '?' : '&') + (src.indexOf('youtube') === -1 ? 'autoplay=2' : 'autoplay=1');
     frame.setAttribute('src', src);
-    frame.setAttribute('title', (frame.getAttribute('data-episode-series') || 'Episode') + ', transmission ' +
+    frame.setAttribute('title', (frame.getAttribute('data-episode-series') || 'Episode') + ', ' + (frame.getAttribute('data-episode-word') || 'transmission') + ' ' +
       card.getAttribute('data-episode-number') + ': ' + card.getAttribute('data-episode-name'));
 
     list.forEach(function (item) { item.removeAttribute('aria-current'); });
@@ -44,8 +44,19 @@
     var host = player.querySelector('[data-episode-host]');
     if (host) host.setAttribute('href', card.getAttribute('href'));
 
+    var page = player.querySelector('[data-episode-film]');
+    if (page) {
+      var url = card.getAttribute('data-episode-page');
+      page.hidden = !url;
+      if (url) page.setAttribute('href', url);
+    }
+
     updateSteps(player, index, list.length);
-    card.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    // Only a horizontal filmstrip follows the selection; a grid must not move the page.
+    var strip = card.closest('ol');
+    if (strip && strip.scrollWidth > strip.clientWidth) {
+      card.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    }
   }
 
   function updateSteps(player, index, total) {

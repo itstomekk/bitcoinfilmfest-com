@@ -5,6 +5,8 @@ nav_label: "Festivals"
 description: "Every Bitcoin FilmFest edition, from the first Warsaw festival in 2023 to BFF’27, plus the Minis and the Golden Rabbits archive."
 permalink: /festivals/
 screen: paper
+image: /assets/images/social/pages/festivals-og.jpg
+image_alt: "Festivals - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">

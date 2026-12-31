@@ -52,7 +52,7 @@ Although the main edition of our festival took place in April, creators continue
 
 📽️ **21 VOICES**
 
-A new series of short documentaries from Swan Studio and Bitcoin News, produced by [@luke\_broyles](https://x.com/luke_broyles) + [@bevan\_waite](https://x.com/bevan_waite) is coming up in less than a week. [Check it out here](https://www.youtube.com/playlist?list=PLoB1eZWSVHVYnXEMptb3ZHUpgWWp-KfZI).
+A new series of short documentaries from Swan Studio and Bitcoin News, produced by [@luke\_broyles](https://x.com/luke_broyles) + [@bevan\_waite](https://x.com/bevan_waite) is coming up in less than a week. Check it out here.
 
 📽️ **DARE TO DREAM**
 

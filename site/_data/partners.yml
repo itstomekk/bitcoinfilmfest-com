@@ -1,0 +1,811 @@
+# Partners and sponsors of Bitcoin FilmFest. Edit this file to change the "Patrons & Friends" blocks.
+# kind: patron (sponsor) | friend (media, community, venue, partner event, film partner)
+# editions: numbers of the festival editions the organisation backed (23 = BFF'23, ...)
+# logo: file in assets/images/partners/ (empty = listed by name only)
+# look: white (white version on black) | color (original colours) | chip (original on a light chip)
+# Source: Tomek's BFF-PARTNERS-DATABASE.md (rev. 3). Unconfirmed organisations are not listed here.
+
+- slug: cryptosteel
+  name: "Cryptosteel"
+  url: "https://cryptosteel.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [23, 24, 25, 26]
+  logo: cryptosteel.png
+  look: white
+  w: 640
+  h: 137
+  s: 7
+- slug: geyser
+  name: "Geyser"
+  url: "https://geyser.fund"
+  kind: patron
+  role: "Sponsor"
+  editions: [23, 24, 25]
+  logo: geyser.png
+  look: white
+  w: 340
+  h: 108
+  s: 8
+- slug: alby
+  name: "Alby"
+  url: "https://getalby.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [23, 24, 25]
+  logo: alby.png
+  look: white
+  w: 348
+  h: 132
+  s: 9
+- slug: satsback
+  name: "Satsback"
+  url: "https://satsback.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [23, 24, 26]
+  logo: satsback.png
+  look: white
+  w: 475
+  h: 200
+  s: 9
+- slug: bitrefill
+  name: "Bitrefill"
+  url: "https://bitrefill.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24, 25, 26]
+  logo: bitrefill.png
+  look: white
+  w: 298
+  h: 200
+  s: 12
+- slug: quark
+  name: "Quark"
+  url: "https://quark.house"
+  kind: patron
+  role: "Sponsor"
+  editions: [24, 25, 26]
+  logo: quark.png
+  look: white
+  w: 640
+  h: 199
+  s: 8
+- slug: bitomat
+  name: "Bitomat"
+  url: "https://bitomat.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24, 25]
+  logo: bitomat.png
+  look: white
+  w: 192
+  h: 200
+  s: 15
+- slug: angor
+  name: "Angor"
+  url: "https://angor.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [25, 26]
+  logo: angor.png
+  look: white
+  w: 520
+  h: 200
+  s: 9
+- slug: orangefren
+  name: "Orange Fren"
+  url: "https://orangefren.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [25, 26]
+  logo: orangefren.png
+  look: chip
+  w: 205
+  h: 200
+  s: 14
+- slug: bitcoinvn
+  name: "BitcoinVN"
+  url: "https://bitcoinvn.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [25, 26]
+  logo: bitcoinvn.png
+  look: white
+  w: 640
+  h: 142
+  s: 7
+- slug: cashify
+  name: "Cashify"
+  url: "https://cashify.eu"
+  kind: patron
+  role: "Sponsor"
+  editions: [24, 26]
+  logo: cashify.png
+  look: white
+  w: 640
+  h: 168
+  s: 7
+- slug: students-for-liberty
+  name: "Students For Liberty"
+  url: "https://studentsforliberty.org"
+  kind: patron
+  role: "Sponsor"
+  editions: [25, 26]
+  logo: students-for-liberty.png
+  look: white
+  w: 218
+  h: 200
+  s: 14
+- slug: pay-with-flash
+  name: "Pay With Flash"
+  url: "https://paywithflash.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24, 25]
+  logo: pay-with-flash.png
+  look: white
+  w: 375
+  h: 71
+  s: 6
+- slug: bitbox
+  name: "BitBox"
+  url: "https://bitbox.swiss"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: bitbox.png
+  look: white
+  w: 346
+  h: 86
+  s: 7
+- slug: thndr-games
+  name: "THNDR Games"
+  url: "https://thndr.games"
+  kind: patron
+  role: "Sponsor"
+  editions: [23]
+  logo: thndr-games.png
+  look: white
+  w: 570
+  h: 160
+  s: 8
+- slug: shopinbit
+  name: "ShopinBit"
+  url: "https://shopinbit.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: shopinbit.png
+  look: white
+  w: 269
+  h: 200
+  s: 12
+- slug: btcpay-server
+  name: "BTCPay Server"
+  url: "https://btcpayserver.org"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: btcpay-server.png
+  look: color
+  w: 111
+  h: 200
+  s: 16
+- slug: vouchstar
+  name: "Vouchstar"
+  url: "https://vouchstar.info"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: vouchstar.png
+  look: white
+  w: 640
+  h: 108
+  s: 6
+- slug: cryptolists
+  name: "Cryptolists"
+  url: "https://cryptolists.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: cryptolists.png
+  look: white
+  w: 173
+  h: 40
+  s: 7
+- slug: fedi
+  name: "Fedi"
+  url: "https://fedi.xyz"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: fedi.png
+  look: white
+  w: 192
+  h: 46
+  s: 7
+- slug: bebitcoiner
+  name: "BeBitcoiner"
+  url: "https://bebitcoiner.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: bebitcoiner.png
+  look: color
+  w: 278
+  h: 72
+  s: 7
+- slug: sats4flats
+  name: "Sats4Flats"
+  url: "https://njump.me/npub1jau8ak5w4wytyf5h62jj444mfv920c9ygtdx5gp0kvkngmzc9h6slfgky8"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: sats4flats.png
+  look: white
+  w: 376
+  h: 90
+  s: 7
+- slug: liberation-travel
+  name: "Liberation Travel"
+  url: "https://liberation.travel"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: liberation-travel.png
+  look: white
+  w: 598
+  h: 200
+  s: 8
+- slug: bringin
+  name: "Bringin"
+  url: "https://bringin.xyz"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: bringin.png
+  look: white
+  w: 640
+  h: 192
+  s: 8
+- slug: silentlink
+  name: "SilentLink"
+  url: "https://silent.link"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: silentlink.png
+  look: white
+  w: 514
+  h: 200
+  s: 9
+- slug: trezor
+  name: "Trezor"
+  url: "https://trezor.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: trezor.png
+  look: white
+  w: 181
+  h: 200
+  s: 15
+- slug: ghostswap
+  name: "GhostSwap"
+  url: "https://ghostswap.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: ghostswap.png
+  look: white
+  w: 568
+  h: 181
+  s: 8
+- slug: lightning-piggy
+  name: "Lightning Piggy"
+  url: "https://lightningpiggy.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: lightning-piggy.png
+  look: color
+  w: 164
+  h: 200
+  s: 16
+- slug: bitcoin-district
+  name: "Bitcoin District"
+  url: "https://thebitcoindistrict.com"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: bitcoin-district.png
+  look: white
+  w: 169
+  h: 200
+  s: 16
+- slug: bitcoin-for-the-arts
+  name: "Bitcoin For The Arts"
+  url: "https://www.bitcoinforthearts.org"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: bitcoin-for-the-arts.png
+  look: white
+  w: 205
+  h: 200
+  s: 14
+- slug: bahama-films
+  name: "Bahama Films"
+  url: "https://bahamafilms.pl"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: bahama-films.png
+  look: white
+  w: 262
+  h: 200
+  s: 13
+- slug: bitblik
+  name: "bitblik"
+  url: "https://bitblik.app"
+  kind: patron
+  role: "Sponsor"
+  editions: [26]
+  logo: bitblik.png
+  look: white
+  w: 286
+  h: 74
+  s: 7
+- slug: bitcoinpl
+  name: "BitcoinPL"
+  url: "https://bitcoin.pl"
+  kind: friend
+  role: "Media partner"
+  editions: [23, 24, 25, 26]
+  logo: bitcoinpl.png
+  look: white
+  w: 640
+  h: 160
+  s: 7
+- slug: filmweb
+  name: "Filmweb"
+  url: "https://filmweb.pl"
+  kind: friend
+  role: "Media partner"
+  editions: [23, 24]
+  logo: filmweb.png
+  look: white
+  w: 353
+  h: 88
+  s: 7
+- slug: bitcoin-news
+  name: "Bitcoin News"
+  url: "https://bitcoinnews.com"
+  kind: friend
+  role: "Media partner"
+  editions: [24, 25]
+  logo: bitcoin-news.png
+  look: white
+  w: 352
+  h: 110
+  s: 8
+- slug: imagazine
+  name: "iMagazine"
+  url: "https://imagazine.pl"
+  kind: friend
+  role: "Media partner"
+  editions: [24]
+  logo: imagazine.png
+  look: white
+  w: 357
+  h: 58
+  s: 6
+- slug: nostr-report
+  name: "Nostr Report"
+  url: "https://nostr.report"
+  kind: friend
+  role: "Media partner"
+  editions: [24]
+  logo: nostr-report.png
+  look: white
+  w: 388
+  h: 76
+  s: 6
+- slug: cointelegraph
+  name: "Cointelegraph"
+  url: "https://cointelegraph.com"
+  kind: friend
+  role: "Media partner"
+  editions: [23]
+  logo: cointelegraph.png
+  look: white
+  w: 640
+  h: 150
+  s: 7
+- slug: comparic
+  name: "Comparic"
+  url: "https://comparic.pl"
+  kind: friend
+  role: "Media partner"
+  editions: [26]
+  logo: comparic.png
+  look: white
+  w: 640
+  h: 109
+  s: 6
+- slug: bujac
+  name: "Bujac"
+  url: "https://bujac.pl"
+  kind: friend
+  role: "Media partner"
+  editions: [26]
+  logo: bujac.png
+  look: color
+  w: 452
+  h: 200
+  s: 10
+- slug: finonity
+  name: "Finonity"
+  url: "https://web.archive.org/web/20260515052354/https://finonity.com/"
+  kind: friend
+  role: "Media partner"
+  editions: [26]
+  logo: finonity.png
+  look: white
+  w: 640
+  h: 139
+  s: 7
+- slug: lightning-news
+  name: "Lightning News"
+  url: "https://lightning.news"
+  kind: friend
+  role: "Media partner"
+  editions: [25]
+  logo: lightning-news.png
+  look: white
+  w: 520
+  h: 72
+  s: 6
+- slug: rhino-bitcoin
+  name: "Rhino Bitcoin"
+  url: "https://www.rhinobitcoin.com"
+  kind: friend
+  role: "Media partner"
+  editions: [25]
+  logo: rhino-bitcoin.png
+  look: white
+  w: 474
+  h: 94
+  s: 6
+- slug: unknown-certainty
+  name: "Unknown Certainty"
+  url: "https://unknowncertainty.com"
+  kind: friend
+  role: "Media partner"
+  editions: [25]
+  logo: unknown-certainty.png
+  look: color
+  w: 300
+  h: 162
+  s: 11
+- slug: european-bitcoiners
+  name: "European Bitcoiners"
+  url: "https://europeanbitcoiners.com"
+  kind: friend
+  role: "Community partner"
+  editions: [23, 24, 25]
+  logo: european-bitcoiners.png
+  look: color
+  w: 386
+  h: 116
+  s: 8
+- slug: polskie-stowarzyszenie-bitcoin
+  name: "Polskie Stowarzyszenie Bitcoin"
+  url: "https://bitcoin.org.pl"
+  kind: friend
+  role: "Community partner"
+  editions: [23, 24, 25, 26]
+  logo: polskie-stowarzyszenie-bitcoin.png
+  look: color
+  w: 493
+  h: 200
+  s: 9
+- slug: dwadziescia-jeden
+  name: "Dwadzieścia Jeden"
+  url: "https://dwadziesciajeden.pl"
+  kind: friend
+  role: "Community partner"
+  editions: [23, 24, 25]
+  logo: dwadziescia-jeden.png
+  look: white
+  w: 208
+  h: 200
+  s: 14
+- slug: freedom-publishing
+  name: "Freedom Publishing"
+  url: "https://wydawnictwofp.pl"
+  kind: friend
+  role: "Community partner"
+  editions: [24, 25]
+  logo: freedom-publishing.png
+  look: white
+  w: 404
+  h: 200
+  s: 10
+- slug: maxis-club
+  name: "The Maxis Club"
+  url: "https://twitter.com/MaxisClub"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: maxis-club.png
+  look: tile
+  w: 200
+  h: 200
+  s: 14
+- slug: noderunners
+  name: "Noderunners"
+  url: "https://radio.noderunners.org"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: noderunners.png
+  look: tile
+  w: 200
+  h: 200
+  s: 14
+- slug: la-bitcoineta
+  name: "La Bitcoineta"
+  url: "https://x.com/BitcoinetaEU"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: la-bitcoineta.png
+  look: white
+  w: 347
+  h: 176
+  s: 10
+- slug: love-is-bitcoin
+  name: "Love is Bitcoin"
+  url: "https://loveisbitcoin.com"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: love-is-bitcoin.png
+  look: white
+  w: 359
+  h: 51
+  s: 6
+- slug: amityage
+  name: "AmityAge"
+  url: "https://amityage.com"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: amityage.png
+  look: white
+  w: 600
+  h: 179
+  s: 8
+- slug: instytut-misesa
+  name: "Instytut Misesa"
+  url: "https://mises.pl"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: instytut-misesa.png
+  look: white
+  w: 503
+  h: 200
+  s: 9
+- slug: kinoteka
+  name: "Kinoteka"
+  url: "https://kinoteka.pl"
+  kind: friend
+  role: "Venue"
+  editions: [23, 24, 25, 26]
+  logo: kinoteka.png
+  look: white
+  w: 637
+  h: 199
+  s: 8
+- slug: kino-amondo
+  name: "Kino Amondo"
+  url: "https://kinoamondo.pl"
+  kind: friend
+  role: "Venue"
+  editions: [24, 25, 26]
+  logo: kino-amondo.png
+  look: tile
+  w: 200
+  h: 200
+  s: 14
+- slug: samocentrum
+  name: "Samocentrum"
+  url: "https://www.instagram.com/samo_centrum/"
+  kind: friend
+  role: "Venue"
+  editions: [24, 25, 26]
+  logo: samocentrum.png
+  look: color
+  w: 200
+  h: 200
+  s: 14
+- slug: kulturalna
+  name: "Cafe Kulturalna"
+  url: "https://kulturalna.pl"
+  kind: friend
+  role: "Venue"
+  editions: [24]
+  logo: kulturalna.png
+  look: white
+  w: 213
+  h: 200
+  s: 14
+- slug: btc-prague
+  name: "BTC Prague"
+  url: "https://btcprague.com"
+  kind: friend
+  role: "Partner event"
+  editions: [24]
+  logo: btc-prague.png
+  look: white
+  w: 331
+  h: 117
+  s: 9
+- slug: monerokon
+  name: "MoneroKon"
+  url: "https://monerokon.org"
+  kind: friend
+  role: "Partner event"
+  editions: [26]
+  logo: monerokon.png
+  look: white
+  w: 640
+  h: 133
+  s: 7
+- slug: freedom-fights
+  name: "Freedom Fights"
+  url: "https://freemarket-rs.com"
+  kind: friend
+  role: "Partner event"
+  editions: [24]
+  logo: freedom-fights.png
+  look: white
+  w: 248
+  h: 200
+  s: 13
+- slug: indeehub
+  name: "IndeeHub"
+  url: "https://indeehub.studio"
+  kind: friend
+  role: "Film partner"
+  editions: [24, 25, 26]
+  logo: indeehub.png
+  look: white
+  w: 308
+  h: 200
+  s: 12
+- slug: exch
+  name: "Exch"
+  url: "https://exch.cx"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+- slug: keychainx
+  name: "KeychainX"
+  url: "https://keychainx.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [24]
+  logo: keychainx.png
+  look: color
+  w: 391
+  h: 112
+  s: 8
+- slug: fixedfloat
+  name: "FixedFloat"
+  url: "https://ff.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: fixedfloat.png
+  look: color
+  w: 390
+  h: 112
+  s: 8
+- slug: stealthex
+  name: "StealthEX"
+  url: "https://stealthex.io"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: stealthex.png
+  look: color
+  w: 371
+  h: 112
+  s: 8
+- slug: kycnot-me
+  name: "KYCnot.me"
+  url: "https://kycnot.me"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: kycnot-me.png
+  look: color
+  w: 410
+  h: 112
+  s: 8
+- slug: xchange-me
+  name: "xchange.me"
+  url: "https://xchange.me"
+  kind: patron
+  role: "Sponsor"
+  editions: [25]
+  logo: xchange-me.png
+  look: color
+  w: 433
+  h: 88
+  s: 7
+- slug: arte
+  name: "Arte"
+  url: "https://www.arte.tv"
+  kind: friend
+  role: "Media partner"
+  editions: [23]
+  logo: arte.png
+  look: color
+  w: 112
+  h: 112
+  s: 14
+- slug: once-bitten
+  name: "Once Bitten"
+  url: "https://once-bitten.com"
+  kind: friend
+  role: "Media partner"
+  editions: [24]
+- slug: yakihonne
+  name: "YakiHonne"
+  url: "https://yakihonne.com"
+  kind: friend
+  role: "Media partner"
+  editions: [25]
+  logo: yakihonne.png
+  look: color
+  w: 404
+  h: 112
+  s: 8
+- slug: bitvocation
+  name: "Bitvocation"
+  url: "https://bitvocation.substack.com"
+  kind: friend
+  role: "Media partner"
+  editions: [25]
+  logo: bitvocation.png
+  look: color
+  w: 404
+  h: 101
+  s: 7
+- slug: liberty-international
+  name: "Liberty International"
+  url: "https://liberty-intl.org"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: liberty-international.png
+  look: color
+  w: 638
+  h: 112
+  s: 6
+- slug: orange-pill-app
+  name: "Orange Pill App"
+  url: "https://theorangepillapp.com"
+  kind: friend
+  role: "Community partner"
+  editions: [24]
+  logo: orange-pill-app.png
+  look: color
+  w: 527
+  h: 112
+  s: 7

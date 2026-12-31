@@ -5,6 +5,8 @@ nav_label: "Cinema"
 description: "The Bitcoin Cinema ecosystem: films, studios, and the people building Bitcoin film culture."
 permalink: /cinema/
 screen: paper
+image: /assets/images/social/pages/cinema-og.jpg
+image_alt: "Cinema - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">
@@ -45,6 +47,7 @@ screen: paper
     <a href="#films">Browse films ↓</a>
     <a href="#companies">Browse companies ↓</a>
     <a href="{{ '/cinema/people/' | relative_url }}">Filmmakers →</a>
+    <a href="{{ '/cinema/trailers/' | relative_url }}">Trailers →</a>
   </nav>
 
   {% assign featured_films = site.films | where: "featured", true | sort: "essential_rank" %}

@@ -31,7 +31,7 @@ screenings:
   - "Bitcoin FilmFest 2023 — Warsaw, Poland (March 2023)"
 official_links:
   - label: "ARTE — The Satoshi Mystery"
-    url: "https://www.arte.tv/en/videos/RC-021581/the-satoshi-mystery"
+    url: "https://web.archive.org/web/20240914051049/https://www.arte.tv/en/videos/RC-021581/the-satoshi-mystery/"
   - label: "ARTE Distribution — series details and rights"
     url: "https://distribution.arte.tv/fiche/LE_MYSTERE_SATOCHI___A_L_ORIGINE_DES_CRYPTOMONNAIES"
   - label: "ARTE Campus — series page"
@@ -40,7 +40,7 @@ sources:
   - label: "ARTE Distribution — official series details"
     url: "https://distribution.arte.tv/fiche/LE_MYSTERE_SATOCHI___A_L_ORIGINE_DES_CRYPTOMONNAIES"
   - label: "ARTE — English series page"
-    url: "https://www.arte.tv/en/videos/RC-021581/the-satoshi-mystery"
+    url: "https://web.archive.org/web/20240914051049/https://www.arte.tv/en/videos/RC-021581/the-satoshi-mystery/"
   - label: "Educ'ARTE — award listing"
     url: "https://educ.arte.tv/serie/satoshi-mystery"
   - label: "WIP Festival — credits"

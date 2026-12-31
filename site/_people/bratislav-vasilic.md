@@ -49,7 +49,6 @@ sources:
   - label: "BitChamler Ep 2 on Stacker News (posted by the BitChamler account): crew and series credits"
     url: "https://stacker.news/items/1408454"
   - label: "Bitcoin Serbia: Upoznajte BitChamler (text for the site credited to toni.ić, Nostr long-form copy, 10 Jan 2026)"
-    url: "https://nostr.eu/naddr1qqxnzde4x5engdphxuurvvfsqgst737pnc2hdhpyp7y8xa3kj5vxdppympyascarw24ulhuvc0f9wwcrqsqqqa2842flwx"
   - label: "Bitcoin Serbia: BitChamler series, Episode 2 summary (7 Jan 2026)"
     url: "https://bitcoin-serbia.npub.pro/post/lrrbg526rzebjzqwu28xp/"
   - label: "Faculty of Dramatic Arts, Belgrade: Day of the University of Arts, honoured individuals (23 Dec 2024)"

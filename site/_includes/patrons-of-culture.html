@@ -1,0 +1,22 @@
+{%- comment -%}
+  Patrons of Culture carousel (Contribute page): every sponsor, plus partners who stayed for three or more editions.
+  Pure CSS marquee: pauses on hover and focus, static wrapped grid under reduced motion. The second copy is decoration only.
+{%- endcomment -%}
+{%- assign poc_patrons = site.data.partners | where: "kind", "patron" -%}
+{%- assign poc_friends = site.data.partners | where: "kind", "friend" -%}
+<div class="poc-marquee" role="group" aria-label="Sponsors and partners from 2023 to 2026">
+  <ul class="poc-track">
+    {%- for p in poc_patrons -%}{%- if p.logo -%}
+    <li class="pf-item pf-item--{{ p.look }}"><a href="{{ p.url }}" target="_blank" rel="noopener" title="{{ p.name }}"><img src="{{ '/assets/images/partners/' | append: p.logo | relative_url }}" alt="{{ p.name }}" class="pf-s{{ p.s }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async"></a></li>
+    {%- endif -%}{%- endfor -%}
+    {%- for p in poc_friends -%}{%- if p.logo -%}{%- if p.editions.size >= 3 -%}
+    <li class="pf-item pf-item--{{ p.look }}"><a href="{{ p.url }}" target="_blank" rel="noopener" title="{{ p.name }}"><img src="{{ '/assets/images/partners/' | append: p.logo | relative_url }}" alt="{{ p.name }}" class="pf-s{{ p.s }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async"></a></li>
+    {%- endif -%}{%- endif -%}{%- endfor -%}
+    {%- for p in poc_patrons -%}{%- if p.logo -%}
+    <li class="pf-item pf-item--{{ p.look }} poc-dup" aria-hidden="true"><a href="{{ p.url }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ '/assets/images/partners/' | append: p.logo | relative_url }}" alt="" class="pf-s{{ p.s }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async"></a></li>
+    {%- endif -%}{%- endfor -%}
+    {%- for p in poc_friends -%}{%- if p.logo -%}{%- if p.editions.size >= 3 -%}
+    <li class="pf-item pf-item--{{ p.look }} poc-dup" aria-hidden="true"><a href="{{ p.url }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ '/assets/images/partners/' | append: p.logo | relative_url }}" alt="" class="pf-s{{ p.s }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async"></a></li>
+    {%- endif -%}{%- endif -%}{%- endfor -%}
+  </ul>
+</div>

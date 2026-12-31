@@ -18,7 +18,7 @@ backdrop: "/assets/images/reel/backdrops/bitcoin-cinema-digest-november-2024.jpg
 
 **— TRAILER —**
 
-**#02:** For private rentals or group screenings, check out the award-winning production DIRTY COIN by Alana Mediavilla, which debunks myths about Bitcoin mining. [Here’s one of the first platforms](https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1) to offer multiple viewing options.
+**#02:** For private rentals or group screenings, check out the award-winning production DIRTY COIN by Alana Mediavilla, which debunks myths about Bitcoin mining. [Here’s one of the first platforms](https://web.archive.org/web/20260711142246/https://kinema.com/films/dirty-coin-the-bitcoin-mining-documentary-46arp1) to offer multiple viewing options.
 
 **#03:** [Bitcoin Shooter](https://x.com/BitcoinShooter)’s latest production, NO MORE INFLATION, is now LIVE! Teased at various conferences earlier this year, the film was finalized just a few days ago and is now [available to watch online](https://nomoreinflation.com/) for a small fee ($9.99).
 

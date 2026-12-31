@@ -1,0 +1,14 @@
+{%- comment -%}
+  Patrons and friends of one edition: logos from _data/partners.yml.
+  Usage: {% include patrons-friends.html edition=24 %}  (renders nothing if no partner lists that edition)
+{%- endcomment -%}
+{%- assign ed = include.edition -%}
+{%- assign in_edition = site.data.partners | where_exp: "p", "p.editions contains ed" -%}
+{%- assign pf_patrons = in_edition | where: "kind", "patron" -%}
+{%- assign pf_friends = in_edition | where: "kind", "friend" -%}
+{%- if in_edition.size > 0 -%}
+<div class="pf-block" data-edition="{{ ed }}">
+  {%- include pf-list.html items=pf_patrons title="Patrons" class="pf-patrons" -%}
+  {%- include pf-list.html items=pf_friends title="Friends" class="pf-friends" -%}
+</div>
+{%- endif -%}

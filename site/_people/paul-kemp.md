@@ -75,7 +75,6 @@ sources:
   - label: "Cinemorata: Searching for Satoshi, interview with Paul Kemp (30 Nov 2023)"
     url: "https://www.cinemorata.com/searching-for-satoshi-paul-kemp/"
   - label: "Bushwick Film Festival: Filmmaker profile, Searching for Satoshi by Paul Kemp (Oct 2024)"
-    url: "https://www.bushwickfilmfestival.com/blogpost/2024/10/11/filmmaker-profile-bitcoin-by-paul-kemp"
   - label: "IMDb: Searching for Satoshi: the Mysterious Disappearance of the Bitcoin Creator (TV Special 2023)"
     url: "https://www.imdb.com/title/tt31459884"
   - label: "IMDb: Paul Kemp (XIV)"

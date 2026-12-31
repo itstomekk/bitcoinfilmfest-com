@@ -1,0 +1,261 @@
+# Trailers shown on /cinema/trailers/, in the order of the YouTube TRAILERS playlist:
+# https://www.youtube.com/playlist?list=PLN05RiEf5H1Tu5Pb7rA01TYogrSPmSJFu
+# id = YouTube video id. film = slug in _films/ (leave out if there is no film page).
+- id: "JJjYBDiMzDE"
+  title: "PARALLEL SPACE"
+  kind: "Teaser, 2024 cut"
+  film: parallel-space
+- id: "sqXGOsc0-QA"
+  title: "MONEY ELECTRIC: THE BITCOIN MYSTERY"
+  kind: "Trailer"
+  film: money-electric-the-bitcoin-mystery
+- id: "RSk5bsLyKMQ"
+  title: "FINDING SATOSHI"
+  kind: "Trailer"
+  film: finding-satoshi
+- id: "S0DcH3e2nhA"
+  title: "BITCOIN SEASON"
+  kind: "Official trailer 2"
+  film: bitcoin-season
+- id: "kg-zrDxRoH8"
+  title: "REVOLUCIÓN BITCOIN"
+  kind: "Official trailer"
+  film: revolucion-bitcoin
+- id: "8ywHizrZfAo"
+  title: "MY TRUST IN YOU IS BROKEN"
+  kind: "Trailer"
+  film: my-trust-in-you-is-broken
+- id: "Rv668hG9UnY"
+  title: "COLD WALLET"
+  kind: "Official trailer"
+  film: cold-wallet
+- id: "UnBtSCAGmWs"
+  title: "SATOSHI: THE MOVIE"
+  kind: "Teaser"
+- id: "jTLnUzpwFsQ"
+  title: "ROGER9000"
+  kind: "Synopsis"
+- id: "3AXuNaT6-Jk"
+  title: "DEATH ATHLETIC"
+  kind: "Trailer"
+  film: death-athletic
+- id: "hurt2M2oIL4"
+  title: "THE FALL OF 2008"
+  kind: "Teaser"
+  film: the-fall-of-2008
+- id: "SnFbtMhI0gs"
+  title: "ALL-IN THE BITCOIN FAMILY"
+  kind: "Official trailer"
+- id: "0gP29v43b5M"
+  title: "THE JONES PLANTATION"
+  kind: "Official trailer"
+- id: "F-Us3DeNZLM"
+  title: "THE NEW RADICAL"
+  kind: "Trailer"
+  film: the-new-radical
+- id: "MHjES5HMRiM"
+  title: "THE BIGGER BUBBLE"
+  kind: "Teaser"
+  film: the-bigger-bubble
+- id: "strEm9amZuo"
+  title: "DOPE"
+  kind: "Official trailer"
+- id: "LDpcNASR_Wk"
+  title: "NEW MONEY (UUS RAHA)"
+  kind: "Trailer"
+  film: new-money
+- id: "YH6zkQTu1DA"
+  title: "THE GIMP AND THE HITMAN"
+  kind: "Trailer"
+  film: the-gimp-and-the-hitman
+- id: "BvC9oDlT8mM"
+  title: "DEEP WEB"
+  kind: "Official trailer"
+- id: "6zD9SBUjIEE"
+  title: "DIRTY COIN"
+  kind: "Vertical trailer"
+  film: dirty-coin
+- id: "KWhf7RxpOcU"
+  title: "TUTTLE TWINS: A BITCOIN BASH & CORRUPTED CASH"
+  kind: "Episode trailer"
+  film: tuttle-twins
+- id: "PYLM5tRUEVg"
+  title: "BITCOIN & FRIENDS"
+  kind: "Series trailer"
+  film: bitcoin-and-friends
+- id: "gcwnpvODd-8"
+  title: "THE RISE AND RISE OF BITCOIN"
+  kind: "Official trailer"
+  film: the-rise-and-rise-of-bitcoin
+- id: "tmxqlSevtkQ"
+  title: "BANKING ON BITCOIN"
+  kind: "Trailer"
+  film: banking-on-bitcoin
+- id: "4yzcg2rtMnI"
+  title: "BIGGEST HEIST EVER"
+  kind: "Official trailer"
+- id: "iEvSScm3BmE"
+  title: "GOD BLESS BITCOIN"
+  kind: "Official trailer"
+  film: god-bless-bitcoin
+- id: "vmGDcDmu6ak"
+  title: "LIFE ON BITCOIN"
+  kind: "Official trailer"
+  film: life-on-bitcoin
+- id: "lUF6klWuB38"
+  title: "BITCOIN: THE END OF MONEY AS WE KNOW IT"
+  kind: "Trailer"
+  film: bitcoin-end-of-money
+- id: "0hOv72WLlA8"
+  title: "COMEBACK COUNTRY"
+  kind: "Trailer"
+  film: comeback-country
+- id: "PwUpIufKqys"
+  title: "THE GREAT RESET AND THE RISE OF BITCOIN"
+  kind: "Trailer"
+  film: the-great-reset-and-the-rise-of-bitcoin
+- id: "dgjwepAeRu4"
+  title: "CRYPTOPIA"
+  kind: "Launch trailer, Australia and New Zealand"
+  film: cryptopia-bitcoin-future
+- id: "G3sxMbRM-ZE"
+  title: "HUMMINGBIRD: THE BITCOIN JUNGLE STORY"
+  kind: "Official trailer"
+  film: hummingbird-bitcoin-jungle
+- id: "J9NtkrttqKs"
+  title: "BANKING ON AFRICA: THE BITCOIN REVOLUTION"
+  kind: "Full trailer"
+  film: banking-on-africa-bitcoin
+- id: "cm2Mb-_qAKY"
+  title: "MONEY DISRUPTED: END THE FED"
+  kind: "Official trailer"
+- id: "hEXxAOFqv4U"
+  title: "EVERYONE IS LYING TO YOU FOR MONEY"
+  kind: "Official trailer"
+  film: everyone-is-lying-to-you-for-money
+- id: "SHXnHmKEQsE"
+  title: "THE FIGHT FOR THE US DOLLAR"
+  kind: "Official trailer"
+- id: "dUIWK0sMJDA"
+  title: "BITCOIN SEASON"
+  kind: "Official trailer"
+  film: bitcoin-season
+- id: "oQ781rBlz_M"
+  title: "ROGER9000"
+  kind: "Teaser"
+- id: "mgtjYmiTdxo"
+  title: "HOTEL BITCOIN"
+  kind: "Official trailer"
+  film: hotel-bitcoin
+- id: "uqYPZi1u-XM"
+  title: "BITCOIN HEIST"
+  kind: "Official trailer"
+  film: bitcoin-heist
+- id: "Z-sFuqEWxmg"
+  title: "CRYPTO HEADS THE MOVIE"
+  kind: "Trailer"
+- id: "uP1TNSCbTQI"
+  title: "NO POSTAGE NECESSARY"
+  kind: "Official trailer"
+- id: "vNTSCTskei4"
+  title: "MOSQUITO: A FISTFUL OF BITCOINS"
+  kind: "Trailer"
+- id: "LBOBuqBzn7w"
+  title: "SILK ROAD"
+  kind: "Official trailer"
+  film: silk-road
+- id: "GSnQvmClLa0"
+  title: "BITCOIN FILM FEST"
+  kind: "Trailer by The Great Reset Films"
+- id: "912eCr8Yjmo"
+  title: "DARE TO DREAM: A STORY FROM EL SALVADOR"
+  kind: "Trailer"
+  film: dare-to-dream-el-salvador
+- id: "GV74m1T_bLI"
+  title: "THE RISE AND RISE OF BITCOIN"
+  kind: "Tribeca 2014 trailer"
+  film: the-rise-and-rise-of-bitcoin
+- id: "PFKfnQXqmIE"
+  title: "IMMUTABLE DEMOCRACY"
+  kind: "Trailer"
+  film: immutable-democracy
+- id: "ulIRSTGFlf0"
+  title: "THE BITCOIN EXECUTOR"
+  kind: "Trailer"
+  film: the-bitcoin-executor
+- id: "Cfu8j0xCTYw"
+  title: "THE FACELESS KING"
+  kind: "Fundraising pitch"
+- id: "gVxAwomug08"
+  title: "FINDING SATOSHI"
+  kind: "Official trailer"
+  film: finding-satoshi
+- id: "LaPYNycHfcs"
+  title: "UNBANKED"
+  kind: "Trailer"
+  film: unbanked
+- id: "vo6yEr00cXk"
+  title: "SELF CUSTODY"
+  kind: "Official trailer"
+  film: self-custody
+- id: "FBS1khHwpXw"
+  title: "BUILD ON BITCOIN: THE BULGARIAN JOURNEY"
+  kind: "Announcement"
+- id: "TxxUGasZUNo"
+  title: "LIFEHACK"
+  kind: "Official trailer"
+  film: lifehack
+- id: "1nxpWrSR6ZM"
+  title: "COIN LORDS"
+  kind: "Teaser"
+- id: "YvdEFP3zxHs"
+  title: "COLD WALLET"
+  kind: "Trailer 1"
+  film: cold-wallet
+- id: "7mKJx_-yMq8"
+  title: "AFTER IT'S SAID"
+  kind: "Teaser"
+- id: "bNyi7RV0sfA"
+  title: "RE₿EL"
+  kind: "First teaser"
+- id: "iSF0KGsFuI8"
+  title: "MONEY ELECTRIC: THE BITCOIN MYSTERY"
+  kind: "Official HBO trailer"
+  film: money-electric-the-bitcoin-mystery
+- id: "9RHbzH5SrWQ"
+  title: "NO MORE INFLATION"
+  kind: "Trailer: Inflation Is War"
+  film: no-more-inflation
+- id: "vIQ41B8jFPI"
+  title: "21 FUTURES"
+  kind: "Book trailer"
+- id: "eXKmxiK0qn8"
+  title: "THE BUSHIDO OF BITCOIN"
+  kind: "Book trailer"
+- id: "vA52axU5LZk"
+  title: "STRANGE CURRENCIES"
+  kind: "BFF'25 Official Selection"
+- id: "Ej-FhNIMycI"
+  title: "UNBANKABLE"
+  kind: "BFF'25 Official Selection"
+  film: unbankable
+- id: "WzC6nplqvmo"
+  title: "REVOLUCIÓN BITCOIN"
+  kind: "BFF'25 Official Selection"
+  film: revolucion-bitcoin
+- id: "227Kw0Ave4o"
+  title: "SEARCHING FOR SATOSHI"
+  kind: "BFF'24 Official Selection"
+  film: searching-for-satoshi
+- id: "OLi0gLiRoQw"
+  title: "BITCOINERS"
+  kind: "BFF'24 Official Selection"
+  film: bitcoiners
+- id: "CjpfAZdFbOw"
+  title: "MY TRUST IN YOU IS BROKEN"
+  kind: "Trailer 1, BFF'24"
+  film: my-trust-in-you-is-broken
+- id: "o5a_azPGI7k"
+  title: "GODS OF THEIR OWN RELIGION"
+  kind: "Trailer made for BFF'24"
+  film: gods-of-their-own-religion
