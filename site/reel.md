@@ -6,6 +6,8 @@ description: "Bitcoin FilmFest press, blog stories, and the Bitcoin Cinema Chron
 permalink: /reel/
 screen: paper
 backdrop: "/assets/images/reel/backdrops/reel-index.jpg"
+image: /assets/images/social/pages/reel-og.jpg
+image_alt: "Reel - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">

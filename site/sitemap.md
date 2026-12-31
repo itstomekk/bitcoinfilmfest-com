@@ -5,6 +5,8 @@ nav_label: ""
 description: "Browse every public Bitcoin FilmFest page, film, company, Reel story and press-room article, plus the status of legacy routes."
 permalink: /sitemap/
 screen: paper
+image: /assets/images/social/pages/sitemap-og.jpg
+image_alt: "Site map - Bitcoin FilmFest share card"
 ---
 
 {% comment %}

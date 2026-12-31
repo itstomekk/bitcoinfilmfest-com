@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-31 — Page share cards
+
+- Own 1200x630 link-preview card with the white logo for 15 pages (cinema, films, festivals, awards, join, filmmakers, companies, reel, press and media, press kit, gallery, credits, site map, thanks, BFF’24).
+- BFF’24 no longer uses its 8 MB poster as the preview.
+
 ## 2026-12-30 — Dead external links
 
 - 22 dead links now point to an archived copy (web.archive.org), including the BFF’25 “Beyond the Frame” press release and several credit links.

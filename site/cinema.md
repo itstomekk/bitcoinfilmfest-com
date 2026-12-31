@@ -5,6 +5,8 @@ nav_label: "Cinema"
 description: "The Bitcoin Cinema ecosystem: films, studios, and the people building Bitcoin film culture."
 permalink: /cinema/
 screen: paper
+image: /assets/images/social/pages/cinema-og.jpg
+image_alt: "Cinema - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">

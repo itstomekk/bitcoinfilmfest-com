@@ -5,6 +5,8 @@ nav_label: "Golden Rabbits"
 description: "The Golden Rabbits are the Bitcoin FilmFest awards. What they are, every winner from 2023 to 2026, and links to the films, filmmakers and editions."
 permalink: /awards/
 screen: paper
+image: /assets/images/social/pages/awards-og.jpg
+image_alt: "Golden Rabbits Awards - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page rabbits-page">

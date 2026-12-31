@@ -5,6 +5,8 @@ nav_label: "Companies"
 description: "The Bitcoin Cinema ecosystem — studios, production companies, distribution platforms, and venues building Bitcoin film."
 permalink: /cinema/companies/
 screen: paper
+image: /assets/images/social/pages/companies-og.jpg
+image_alt: "Companies - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">
