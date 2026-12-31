@@ -2098,6 +2098,22 @@
 "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg":
   - {path: "/assets/images/cinema/films/bigger-than-bitcoin-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bigger-than-bitcoin-poster.jpg", w: 940}
+"/assets/images/cinema/films/bigger-than-bitcoin-still1.jpg":
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still1-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still1.jpg", w: 1600}
+"/assets/images/cinema/films/bigger-than-bitcoin-still2.jpg":
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still2-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still2.jpg", w: 1600}
+"/assets/images/cinema/films/bigger-than-bitcoin-still3.jpg":
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still3-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still3.jpg", w: 1600}
+"/assets/images/cinema/films/bigger-than-bitcoin-still4.jpg":
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still4-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still4-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bigger-than-bitcoin-still4.jpg", w: 1600}
 "/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg":
   - {path: "/assets/images/cinema/films/bitchamler-bff-poster-v2-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitchamler-bff-poster-v2.jpg", w: 1024}
@@ -2117,19 +2133,73 @@
 "/assets/images/cinema/films/bitcoin-end-of-money-poster.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-end-of-money-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-end-of-money-poster.jpg", w: 1200}
+"/assets/images/cinema/films/bitcoin-end-of-money-title-plate.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-end-of-money-title-plate-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-end-of-money-title-plate.jpg", w: 1024}
 "/assets/images/cinema/films/bitcoin-executor-poster-final.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-executor-poster-final-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-executor-poster-final.jpg", w: 1166}
+"/assets/images/cinema/films/bitcoin-executor-still1.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still1-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still1.jpg", w: 2048}
+"/assets/images/cinema/films/bitcoin-executor-still2.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still2-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still2.jpg", w: 2048}
+"/assets/images/cinema/films/bitcoin-executor-still3.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still3-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still3.jpg", w: 2048}
+"/assets/images/cinema/films/bitcoin-executor-still4.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still4-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still4-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-executor-still4.jpg", w: 2048}
+"/assets/images/cinema/films/bitcoin-heist-still1.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-heist-still1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-heist-still1.jpg", w: 1340}
 "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-rising-south-africa-bff-poster-v2.jpg", w: 1024}
 "/assets/images/cinema/films/bitcoin-season-poster.jpg":
   - {path: "/assets/images/cinema/films/bitcoin-season-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoin-season-poster.jpg", w: 1013}
+"/assets/images/cinema/films/bitcoin-season-still2.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-season-still2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still2-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still2.jpg", w: 1600}
+"/assets/images/cinema/films/bitcoin-season-still3.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-season-still3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still3-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still3.jpg", w: 1600}
+"/assets/images/cinema/films/bitcoin-season-still4.jpg":
+  - {path: "/assets/images/cinema/films/bitcoin-season-still4-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still4-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bitcoin-season-still4.jpg", w: 1600}
 "/assets/images/cinema/films/bitcoiners-poster.jpg":
   - {path: "/assets/images/cinema/films/bitcoiners-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/bitcoiners-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/bitcoiners-poster.jpg", w: 1707}
+"/assets/images/cinema/films/bleep-still-1.jpg":
+  - {path: "/assets/images/cinema/films/bleep-still-1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bleep-still-1-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bleep-still-1.jpg", w: 1600}
+"/assets/images/cinema/films/bleep-still-3.jpg":
+  - {path: "/assets/images/cinema/films/bleep-still-3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bleep-still-3-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bleep-still-3.jpg", w: 1600}
+"/assets/images/cinema/films/bleep-still-6.jpg":
+  - {path: "/assets/images/cinema/films/bleep-still-6-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bleep-still-6-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bleep-still-6.jpg", w: 1600}
+"/assets/images/cinema/films/bleep-still-7.jpg":
+  - {path: "/assets/images/cinema/films/bleep-still-7-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bleep-still-7-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bleep-still-7.jpg", w: 1600}
+"/assets/images/cinema/films/bleep-still-8.jpg":
+  - {path: "/assets/images/cinema/films/bleep-still-8-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/bleep-still-8-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/bleep-still-8.jpg", w: 1600}
 "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg":
   - {path: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/block-170-the-first-transaction-bff-poster-v2.jpg", w: 1024}
@@ -2142,6 +2212,18 @@
 "/assets/images/cinema/films/coined-in-watercolor-poster.jpg":
   - {path: "/assets/images/cinema/films/coined-in-watercolor-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/coined-in-watercolor-poster.jpg", w: 1280}
+"/assets/images/cinema/films/cold-wallet-still1.jpg":
+  - {path: "/assets/images/cinema/films/cold-wallet-still1-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/cold-wallet-still1.jpg", w: 1340}
+"/assets/images/cinema/films/cold-wallet-still2.jpg":
+  - {path: "/assets/images/cinema/films/cold-wallet-still2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/cold-wallet-still2.jpg", w: 1340}
+"/assets/images/cinema/films/cold-wallet-still3.jpg":
+  - {path: "/assets/images/cinema/films/cold-wallet-still3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/cold-wallet-still3.jpg", w: 1340}
+"/assets/images/cinema/films/cold-wallet-still4.jpg":
+  - {path: "/assets/images/cinema/films/cold-wallet-still4-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/cold-wallet-still4.jpg", w: 1340}
 "/assets/images/cinema/films/comeback-country-bff-poster-v2.jpg":
   - {path: "/assets/images/cinema/films/comeback-country-bff-poster-v2-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/comeback-country-bff-poster-v2.jpg", w: 1024}
@@ -2153,6 +2235,10 @@
   - {path: "/assets/images/cinema/films/death-athletic-official-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/death-athletic-official-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/death-athletic-official-poster.jpg", w: 1536}
+"/assets/images/cinema/films/dirty-coin-mining-still.jpg":
+  - {path: "/assets/images/cinema/films/dirty-coin-mining-still-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/dirty-coin-mining-still-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/dirty-coin-mining-still.jpg", w: 2560}
 "/assets/images/cinema/films/dirty-coin-official-poster.jpg":
   - {path: "/assets/images/cinema/films/dirty-coin-official-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/dirty-coin-official-poster.jpg", w: 1288}
@@ -2182,6 +2268,18 @@
   - {path: "/assets/images/cinema/films/hotel-bitcoin-official-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/hotel-bitcoin-official-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/hotel-bitcoin-official-poster.jpg", w: 1750}
+"/assets/images/cinema/films/hotel-bitcoin-still-01.jpg":
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-01-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-01-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-01.jpg", w: 1920}
+"/assets/images/cinema/films/hotel-bitcoin-still-02.jpg":
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-02-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-02-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-02.jpg", w: 1920}
+"/assets/images/cinema/films/hotel-bitcoin-still-03.jpg":
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-03-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-03-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/hotel-bitcoin-still-03.jpg", w: 1920}
 "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art.jpg":
   - {path: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/hummingbird-bitcoin-jungle-key-art-1280w.jpg", w: 1280}
@@ -2205,6 +2303,18 @@
 "/assets/images/cinema/films/new-money-poster.jpg":
   - {path: "/assets/images/cinema/films/new-money-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/new-money-poster.jpg", w: 1200}
+"/assets/images/cinema/films/no-more-inflation-still2.jpg":
+  - {path: "/assets/images/cinema/films/no-more-inflation-still2-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still2-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still2.jpg", w: 1695}
+"/assets/images/cinema/films/no-more-inflation-still3.jpg":
+  - {path: "/assets/images/cinema/films/no-more-inflation-still3-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still3-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still3.jpg", w: 2048}
+"/assets/images/cinema/films/no-more-inflation-still6.jpg":
+  - {path: "/assets/images/cinema/films/no-more-inflation-still6-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still6-1280w.jpg", w: 1280}
+  - {path: "/assets/images/cinema/films/no-more-inflation-still6.jpg", w: 1557}
 "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg":
   - {path: "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/one-attempt-remaining-bff-poster-v2.jpg", w: 1024}
@@ -2227,6 +2337,9 @@
 "/assets/images/cinema/films/silk-road-poster.jpg":
   - {path: "/assets/images/cinema/films/silk-road-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/silk-road-poster.jpg", w: 1200}
+"/assets/images/cinema/films/sovereign-official-trailer-still.jpg":
+  - {path: "/assets/images/cinema/films/sovereign-official-trailer-still-640w.jpg", w: 640}
+  - {path: "/assets/images/cinema/films/sovereign-official-trailer-still.jpg", w: 1280}
 "/assets/images/cinema/films/sovereign-poster.jpg":
   - {path: "/assets/images/cinema/films/sovereign-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/sovereign-poster.jpg", w: 1200}
