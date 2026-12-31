@@ -5,6 +5,8 @@ nav_label: "Contribute"
 description: "Bring your film, time, skills, or support to Bitcoin FilmFest. Donate sats over Lightning or on-chain, and meet the patrons of culture who back the festival."
 permalink: /join/
 screen: paper
+image: /assets/images/social/pages/join-og.jpg
+image_alt: "Join us - Bitcoin FilmFest share card"
 ---
 
 <article class="contribute-page">

@@ -5,6 +5,8 @@ nav_label: "Press & Media"
 description: "Bitcoin FilmFest press contact, the BFF'26 press room, downloadable branding assets, and past media coverage in one place."
 permalink: /press-and-media/
 screen: paper
+image: /assets/images/social/pages/press-og.jpg
+image_alt: "Press and Media - Bitcoin FilmFest share card"
 ---
 
 <article data-reveal markdown="1">

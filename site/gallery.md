@@ -5,6 +5,8 @@ nav_label: "Gallery"
 description: "Bitcoin FilmFest in photos — scenes from the BFF'23, BFF'24 and BFF'25 editions in Warsaw."
 permalink: /gallery/
 screen: paper
+image: /assets/images/social/pages/gallery-og.jpg
+image_alt: "Photo gallery - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">

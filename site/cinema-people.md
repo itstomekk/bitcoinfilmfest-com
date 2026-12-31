@@ -5,6 +5,8 @@ nav_label: "Filmmakers"
 description: "Filmmakers and creators building Bitcoin cinema: who they are, what they have made and where to find their work."
 permalink: /cinema/people/
 screen: paper
+image: /assets/images/social/pages/people-og.jpg
+image_alt: "Filmmakers - Bitcoin FilmFest share card"
 ---
 
 <article class="reel-page">
