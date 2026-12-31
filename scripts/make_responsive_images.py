@@ -9,13 +9,14 @@ changed or removed. Each variant is a smaller copy next to its original
 (<name>-640w.jpg, <name>-1280w.jpg; WebP when the original has transparency).
 The data file maps an original path to its srcset candidates (variants plus the
 original at its natural width), and the templates read it. Re-running is safe:
-existing, up-to-date variants are kept.
+a variant is kept only while it still shows
+the same picture as its original.
 """
 import re
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -25,7 +26,7 @@ WIDTHS = (640, 1280)
 GALLERY = set()          # thumbnails only: the repo does not need a second copy of every photo
 STATIC_PAGES = ("23.md", "24.md", "bff25.md", "cinema.md")
 IMG_RE = re.compile(r"""<img\s+[^>]*?src="\{\{\s*'(/[^']+)'\s*\|\s*relative_url\s*\}\}\"""")
-FILM_RE = re.compile(r"""^\s*(?:poster|path):\s*["']?(/assets/images/cinema/[^"'\s]+)""", re.M)
+FILM_RE = re.compile(r"""^\s*(?:-\s*)?(?:poster|path):\s*["']?(/assets/images/cinema/[^"'\s]+)""", re.M)
 
 
 def collect():
@@ -58,6 +59,14 @@ def has_alpha(im):
     return False
 
 
+def shows_same_picture(copy, base):
+    """False when the original was replaced under the same name after the copy was made."""
+    with Image.open(copy) as im:
+        a = im.convert("RGB").resize((32, 32), Image.BOX)
+    b = base.convert("RGB").resize((32, 32), Image.BOX)
+    return sum(ImageStat.Stat(ImageChops.difference(a, b)).mean) / 3 < 8
+
+
 def build(path):
     src = SITE / path.lstrip("/")
     if not src.is_file() or src.stat().st_size < MIN_BYTES:
@@ -75,7 +84,7 @@ def build(path):
         if w >= W * 0.9:      # no upscaling, and no near-duplicate of the original
             continue
         out = src.with_name(f"{src.stem}-{w}w{ext}")
-        if not out.exists():
+        if not out.exists() or not shows_same_picture(out, base):
             h = round(H * w / W)
             small = base.resize((w, h), Image.LANCZOS)
             if alpha:

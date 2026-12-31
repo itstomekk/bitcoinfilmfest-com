@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Small copies for newer film artwork
+
+- Film stills were skipped by the last resize (a script bug). They and other large newer artwork now ship smaller copies. Originals and layout are unchanged.
+- `scripts/make_responsive_images.py` now remakes a small copy when its original has been replaced under the same file name.
+
 ## 2026-12-30 — Film frames on two film pages
 
 - `/cinema/films/bitcoin-season/` and `/cinema/films/bigger-than-bitcoin/` now show four frames each, taken from the films on YouTube, with credit and a link to the source.
