@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Bitcoin Video Magazine: Issue #3
+
+- Added Issue #3 (Beans & Rice) with its YouTube link, chapters and source to the film page.
+
 ## 2026-12-31 — The New Radical stills
 
 - Added three stills from the film, used with permission.
