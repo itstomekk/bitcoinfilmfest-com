@@ -4,7 +4,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 
 ## 2027-01-01 — Thank-you page section backgrounds
 
-- `/sponsors/thank-you/`: sections alternate blue, paper and dark; partner logos sit on a full dark section.
+- `/sponsors/thank-you/`: section surfaces from the site palette, rabbit in the blue hero, partner logos on a full dark section, perforation dots removed.
 
 ## 2027-01-01 — Thank-you page for past partners and sponsors
 
