@@ -9,7 +9,7 @@ studio: "Bitcoin Video Magazine"
 company: null
 list_poster: "/assets/images/cinema/films/bitcoin-video-magazine-list.jpg"
 country: "United States"
-last_modified_at: 2026-11-07
+last_modified_at: 2027-01-01
 poster: "/assets/images/cinema/films/bitcoin-video-magazine-logo.jpg"
 poster_alt: "Bitcoin Video Magazine logo: a vintage television showing blue and purple static on a black background, with an orange frame, the orange Bitcoin symbol and the words bitcoin video magazine and www.BitcoinVideoMagazine.com."
 poster_credit: "Bitcoin Video Magazine"
@@ -37,6 +37,8 @@ official_links:
     url: "https://www.youtube.com/watch?v=ylzQRP1QWr0"
   - label: "Issue #2, Future Primitive, on YouTube (re-edit)"
     url: "https://www.youtube.com/watch?v=tgXR7auFX4s"
+  - label: "Issue #3, Beans & Rice, on YouTube"
+    url: "https://www.youtube.com/watch?v=wkOLBUg3Cck"
   - label: "Festival segment made for Bitcoin FilmFest 2026, on YouTube"
     url: "https://www.youtube.com/watch?v=Jv4QECI6cSA"
   - label: "Promotional trailer on YouTube (60 seconds, vertical)"
@@ -58,6 +60,8 @@ sources:
     url: "https://www.youtube.com/watch?v=ylzQRP1QWr0"
   - label: "YouTube: Issue #2, Future Primitive (re-imagined re-edit, uploaded May 16, 2026, chapter list with timestamps)"
     url: "https://www.youtube.com/watch?v=tgXR7auFX4s"
+  - label: "YouTube: Issue #3, Beans & Rice (December 12, 2026, chapter list)"
+    url: "https://www.youtube.com/watch?v=wkOLBUg3Cck"
   - label: "YouTube: the segment made for Bitcoin FilmFest 2026 (uploaded June 8, 2026): an intro made for the festival plus Chapter 4 of Issue #2"
     url: "https://www.youtube.com/watch?v=Jv4QECI6cSA"
   - label: "YouTube: promotional trailer (60 seconds, February 6, 2026)"
@@ -76,8 +80,8 @@ Each episode is an Issue of about 60 minutes by the official site's spec; on You
 ## Issues
 
 - **Issue #1, "The Genesis Issue"** premiered on YouTube on January 3, 2026.
-- **Issue #2, "Future Primitive"** is listed on the official site as the latest issue. The YouTube upload is labelled a re-imagined re-edit and is dated May 16, 2026; an earlier release date for the first cut was not found.
-- **Issue #3** was announced as coming soon in a YouTube Short on August 20, 2026. No release is listed yet.
+- **Issue #2, "Future Primitive"** is also on the official site. The YouTube upload is labelled a re-imagined re-edit and is dated May 16, 2026; an earlier release date for the first cut was not found.
+- **Issue #3, "Beans & Rice"** premiered on YouTube on December 12, 2026 and runs 83 minutes. Its chapters include Coldcard security lessons, a solo mining app, the Byzantine Generals problem, BitDevs in Mexico City and "The Mexican Magician", a profile of Josh. [Watch Issue #3](https://www.youtube.com/watch?v=wkOLBUg3Cck).
 
 ## The Bitcoin Motorcycle Diaries
 
