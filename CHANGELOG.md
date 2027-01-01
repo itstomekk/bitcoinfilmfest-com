@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Thank-you page for past partners and sponsors
+
+- New unlisted page `/sponsors/thank-you/` (noindex, not in the sitemap): four editions, 2026 highlights, partner wall.
+
 ## 2027-01-01 — Bitcoin Video Magazine: Issue #3
 
 - Added Issue #3 (Beans & Rice) with its YouTube link, chapters and source to the film page.
