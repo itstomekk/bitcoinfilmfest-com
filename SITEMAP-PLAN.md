@@ -2,23 +2,24 @@
 
 This is the builder-safe route inventory for the current Jekyll source. It replaces the older 64/66-route migration estimate, which mixed legacy source URLs with pages that now belong inside the Cinema and Reel hubs.
 
-## Current build counts (verified 2026-12-30)
+## Current build counts (verified 2027-01-01)
 
-- Generated HTML routes: 278
-- Public/indexable routes: 237
+- Generated HTML routes: 280
+- Public/indexable routes: 238
 - Shared/core pages: 24 (including this generated sitemap)
 - Compatibility redirect outputs: 38
 - Film profiles: 78
 - Company profiles: 21
 - Filmmaker profiles: 45 (`/cinema/people/`)
 - Newsletter detail pages: 0
-- Reel detail pages: 30
+- Reel detail pages: 31
 - Press room pages: 34 (`/26/press/`, EN/PL hub, info-base and article pages)
 - Press kit page: 1 (`/presskit/`)
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
+- Unlisted noindex pages: 1 (`/sponsors/thank-you/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 38 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-23; the generated `sitemap.xml` lists the 232 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 38 compatibility redirects, both noindex builder/lab pages, the unlisted thank-you page, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2027-01-01; the generated `sitemap.xml` lists the 238 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
@@ -66,7 +67,7 @@ The 38 compatibility outputs and `/sitemap/` are listed separately so the indexa
 - 78 film details under `/cinema/films/<slug>/`, from `site/_films/`.
 - 21 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
 - 45 filmmaker details under `/cinema/people/<slug>/`, from `site/_people/`.
-- 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
+- 31 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
 - 1 standalone `/presskit/` branding book with 14 copied public download assets from the verified local `logos-page` source.
 - Compatibility outputs include ten legacy article routes redirecting to Reel entries, five edition aliases, and `/webmail/`; the list above shows examples, not all 38 outputs.

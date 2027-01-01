@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Article: Bitcoin cinema in 2026
+
+- New article `/reel/bitcoin-cinema-2026/`: the year in Bitcoin films, with film-industry numbers from Stephen Follows and Stat Significant, two charts and its own share card.
+
 ## 2027-01-01 — Thank-you page section backgrounds
 
 - `/sponsors/thank-you/`: section surfaces from the site palette, rabbit in the blue hero, partner logos on a full dark section, perforation dots removed.
