@@ -83,7 +83,7 @@
       "name": "Reel and newsletters",
       "status": "current",
       "pages": [
-        {"route": "/reel/<slug>/", "title": "30 public Reel entries", "source": "site/_reel/", "status": "implemented", "count": 30}
+        {"route": "/reel/<slug>/", "title": "31 public Reel entries", "source": "site/_reel/", "status": "implemented", "count": 31}
       ]
     },
     {
