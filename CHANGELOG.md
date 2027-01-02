@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Film page: THE BITCOIN FARMER
+
+- New film page for the Cointelegraph documentary screened at BFF 2023.
+
 ## 2027-01-01 — Bitcoin Video Magazine: all issues linked
 
 - Added Issue #2.5 and linked every issue title to its YouTube upload.
