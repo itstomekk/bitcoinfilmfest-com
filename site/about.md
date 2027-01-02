@@ -15,14 +15,14 @@ An independent project dedicated to film and culture that in addition to various
 
 <p class="section-label">Mission &amp; Goals</p>
 
-Thanks to the small yet dynamic team, along with the support of partners and friends, the journey has thrived for nearly three years. BFF's goal is to promote sound money and independent art while connecting, educating, and entertaining people. Serving as a networking hub, a series of events, and potentially providing direct support for funding and distribution, Bitcoin FilmFest aims to become the core of cinematic transformation — guided by the motto *"Unfiat the Culture."*
+Thanks to the small yet dynamic team, along with the support of partners and friends, the journey has thrived since 2022. BFF's goal is to promote sound money and independent art while connecting, educating, and entertaining people. Serving as a networking hub, a series of events, and potentially providing direct support for funding and distribution, Bitcoin FilmFest aims to become the core of cinematic transformation — guided by the motto *"Unfiat the Culture."*
 
 <p class="section-label">Press &amp; brand assets</p>
 
 For journalists, filmmakers and partners: [open the Bitcoin FilmFest press kit]({{ '/presskit/' | relative_url }}) for the official logos, rabbit mark, posters, laurels, colours and type specimens.
 
-- Three years of industry research and networking
-- Eight events (main editions and roadshows)
+- Industry research and networking since 2022
+- Main editions and roadshows
 - Cinema hub with extensive network of films and people
 - Support for independent creators and inspiration for movie buffs
 

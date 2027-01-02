@@ -53,7 +53,6 @@ sources:
   - label: "eCartelera: Revolución Bitcoin (release, shooting locations)"
     url: "https://www.ecartelera.com/peliculas/revolucion-bitcoin"
   - label: "TheCryptoRadio: The Spanish-speaking revolution of Bitcoin"
-    url: "https://thecryptoradio.com/The-Spanish-speaking-revolution-of-Bitcoin"
   - label: "Juan Pablo Mejía Caicedo on LinkedIn"
     url: "https://www.linkedin.com/in/jpmejiacaicedo"
   - label: "Juan Pablo Mejía on X"

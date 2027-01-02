@@ -24,7 +24,9 @@ layout: default
     {% if page.stills and page.stills.size > 0 %}
       {% assign hero_image = page.stills[0].path %}
     {% endif %}
-    <header class="cinema-hero" style="{% if hero_image %}background-image: url('{{ hero_image | relative_url }}');{% endif %}">
+    {% assign hero_background = hero_image %}
+    {% for variant in site.data.responsive_images[hero_image] %}{% if variant.w == 1280 %}{% assign hero_background = variant.path %}{% endif %}{% endfor %}
+    <header class="cinema-hero" style="{% if hero_image %}background-image: url('{{ hero_background | relative_url }}');{% endif %}">
       <div class="cinema-hero-gradient"></div>
       <a class="cinema-hero-back" href="{{ '/cinema/films/' | relative_url }}">← all films</a>
       <div class="cinema-hero-inner">

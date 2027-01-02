@@ -40,7 +40,7 @@ Bitcoin FilmFest team members have joined external podcasts, YouTube shows and X
 <p class="section-label">2025</p>
 
 - **[Bitcoin & Film Collide: What's Coming at Bitcoin FilmFest 2025?](https://www.youtube.com/live/RERiwi2sC90)** — YouTube Live, 10 February 2025
-- **[Lights, camera, Bitcoin: Behind Bitcoin FilmFest](https://thecryptoradio.com/Podcasts?title=bitcoin-filmfest-full-episode.mp3)** — Guardians of Bitcoin / The Crypto Radio, 14 April 2025
+- **Lights, camera, Bitcoin: Behind Bitcoin FilmFest** — Guardians of Bitcoin / The Crypto Radio, 14 April 2025
 - **[PCR111 - Bitcoin Is Reel Life with Tomek & AZA](https://open.spotify.com/episode/31sty7DwOZwB9JMoriW9XK)** — Spotify, 10 May 2025
 - **[Bitcoin Film Festival lucky draw](https://x.com/thecryptoradiox/status/1919374286239785306)** — The Crypto Radio, X Spaces, 5 May 2025
 - **[AOF 51 with Mr. Rabbit from Bitcoin Film Fest](https://x.com/rebelmoneyart/status/1904266129972793360)** — AOF, X Spaces, 24 March 2025

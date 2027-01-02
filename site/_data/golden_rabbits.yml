@@ -87,8 +87,6 @@
   sources:
     - label: "Bitcoin News BFF’25 recap"
       url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
-    - label: "TheCryptoRadio BFF’25 coverage"
-      url: "https://thecryptoradio.com/Bitcoin-FilmFest-2025-Stories-no-one-else-is-telling"
 
 - label: "BFF’26"
   year: 2026

@@ -60,9 +60,8 @@ sources:
   - label: "Bitcoin FilmFest: BFF'25 archive page (programme, Pitching Rabbits)"
     url: "https://bitcoinfilmfest.com/25/"
   - label: "The Crypto Radio: Bitcoin's untold stories earn top film fest prize"
-    url: "https://thecryptoradio.com/Bitcoin-s-untold-stories-earn-top-film-fest-prize"
-  - label: "The Crypto Radio: Bitcoin FilmFest 2025, stories no one else is telling"
-    url: "https://thecryptoradio.com/Bitcoin-FilmFest-2025-Stories-no-one-else-is-telling"
+  - label: "Bitcoin News: BFF25 Event Recap"
+    url: "https://bitcoinnews.com/p/bitcoin-filmfest-bff25-event-recap"
   - label: "Bitcoin FilmFest: Network Effect film page"
     url: "https://bitcoinfilmfest.com/cinema/films/network-effect/"
 ---

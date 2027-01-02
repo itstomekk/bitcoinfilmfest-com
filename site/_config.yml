@@ -120,6 +120,15 @@ markdown: kramdown
 kramdown:
   input: GFM
 
+# /feed.xml lists the Reel collection. The site has no _posts, so the plugin's
+# mandatory posts feed is moved out of the way.
+feed:
+  path: "feed/posts.xml"
+  posts_limit: 100
+  collections:
+    reel:
+      path: "/feed.xml"
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

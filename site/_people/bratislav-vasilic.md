@@ -50,7 +50,6 @@ sources:
     url: "https://stacker.news/items/1408454"
   - label: "Bitcoin Serbia: Upoznajte BitChamler (text for the site credited to toni.ić, Nostr long-form copy, 10 Jan 2026)"
   - label: "Bitcoin Serbia: BitChamler series, Episode 2 summary (7 Jan 2026)"
-    url: "https://bitcoin-serbia.npub.pro/post/lrrbg526rzebjzqwu28xp/"
   - label: "Faculty of Dramatic Arts, Belgrade: Day of the University of Arts, honoured individuals (23 Dec 2024)"
     url: "https://fdu.bg.ac.rs/sr-lat/vesti/2024/12/odrzan-dan-univerziteta-umetnosti-nagradjeni-istaknuti-pojedinci"
   - label: "Kontakt Showcase & Conference Belgrade: delegate profile (2024)"

@@ -73,7 +73,7 @@ sources:
   - label: "Academy.ca: 2025 Canadian Screen Awards nominee, Best History Documentary Program or Series"
     url: "https://www.academy.ca/2025/searching-for-satoshi-the-mysterious-disappearance-of-the-bitcoin-creator"
   - label: "Cinemorata: Searching for Satoshi, interview with Paul Kemp (30 Nov 2023)"
-    url: "https://www.cinemorata.com/searching-for-satoshi-paul-kemp/"
+    url: "https://web.archive.org/web/20260213063629/https://www.cinemorata.com/searching-for-satoshi-paul-kemp/"
   - label: "Bushwick Film Festival: Filmmaker profile, Searching for Satoshi by Paul Kemp (Oct 2024)"
   - label: "IMDb: Searching for Satoshi: the Mysterious Disappearance of the Bitcoin Creator (TV Special 2023)"
     url: "https://www.imdb.com/title/tt31459884"

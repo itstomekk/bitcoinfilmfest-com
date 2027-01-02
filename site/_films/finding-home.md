@@ -35,8 +35,6 @@ official_links:
     url: "https://indeehub.studio/film/finding-home"
   - label: "Series trailer on IndeeHub"
     url: "https://indeehub.studio/watch/trailer/7f4395ae-b380-4797-a573-0e25283e16ca"
-  - label: "Finding Home: official site (Casanostra Ink)"
-    url: "https://findinghome.casanostra.ink/"
 sources:
   - label: "IndeeHub: series page, season 1 and episode synopses, runtimes"
     url: "https://indeehub.studio/film/finding-home"
@@ -45,7 +43,6 @@ sources:
   - label: "IndeeHub: official episode posters with credits (episodes 1 to 4)"
     url: "https://indeehub.studio/film/finding-home"
   - label: "Finding Home: official site"
-    url: "https://findinghome.casanostra.ink/"
   - label: "Avi Burra on Nostr: series announcement and pilot (July 2025)"
     url: "https://njump.me/nevent1qqsz8ax25yjn3wzeey2lt40tsgtweapz52m8qtpm3xcqe9rj6rzza9czyzur529hunjayz7evrzl46mxyhu422gkdw9akpzagf355te4jx29q0lq6jw"
   - label: "Avi Burra on Nostr: episode 4 release (April 2026)"

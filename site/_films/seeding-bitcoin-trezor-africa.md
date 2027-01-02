@@ -43,7 +43,7 @@ bitcoin_angle: >
   by real economic necessity, not speculation.
 platform: "YouTube (free)"
 trailer: "https://www.youtube.com/watch?v=1REqqazVMDY"
-poster: "/assets/images/cinema/films/seeding-bitcoin-poster.png"
+poster: "/assets/images/cinema/films/seeding-bitcoin-poster.jpg"
 poster_alt: "Vertical Seeding Bitcoin documentary poster showing an aerial view of a densely built African settlement, with a large orange profile silhouette over the scene and white title text."
 poster_credit: "Courtesy of Trezor Academy / SatoshiLabs"
 poster_source: "Poster published in Bitcoin FilmFest's official Seeding Bitcoin announcement"

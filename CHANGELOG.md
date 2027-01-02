@@ -2,6 +2,17 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Audit fixes: venue and hotel on /27/, footer links, feed, dead links, speed
+
+- `/27/`: venue address with an OpenStreetMap map and Google Maps link, recommended hotel (Mercure Warszawa Centrum), a short code of conduct and press material links.
+- eXch removed from partners, `/partners/`, `/24/` and the thank-you page.
+- Dead links replaced, archived or unlinked (The Crypto Radio domain is for sale). Closed restaurant Różana removed from `/26/`.
+- Footer: Press, Press kit, Partners, Become a Friend, Gallery, Trailers, Contact.
+- `/feed.xml` now lists the Reel and is linked from the page head. `llms.txt` updated.
+- Builder notes and outdated copy removed from `/23/`, `/25/`, `/about/`, `/press-and-media/` and `/sitemap/`.
+- `/thanks/` is noindex and out of the XML sitemap.
+- Speed: trailer player loads on click; smaller film hero backgrounds; WebP or JPEG copies of the heaviest artwork; 640px gallery copies.
+
 ## 2027-01-01 — Film page: THE BITCOIN FARMER
 
 - New film page for the Cointelegraph documentary screened at BFF 2023.

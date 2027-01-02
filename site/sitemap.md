@@ -12,7 +12,7 @@ image_alt: "Site map - Bitcoin FilmFest share card"
 {% comment %}
   Generated index, not a hand-maintained URL list: current routes come from Jekyll pages
   and collections, so reviewed content is added automatically. Redirects are listed
-  separately; migration rows come from _data/sitemap.json, the reconciliation source.
+  separately.
   Keep /sitemap/ out of the primary nav; the shared footer links here.
 {% endcomment %}
 <article class="reel-page sitemap-page">
@@ -25,7 +25,6 @@ image_alt: "Site map - Bitcoin FilmFest share card"
   <div class="route-key" aria-label="Route status key">
     <span><i class="route-dot route-dot--live" aria-hidden="true"></i>Live page</span>
     <span><i class="route-dot route-dot--redirect" aria-hidden="true"></i>Redirect</span>
-    <span><i class="route-dot" aria-hidden="true"></i>Migration plan</span>
   </div>
   <div class="sitemap-index">
     <section class="sitemap-group" aria-labelledby="sitemap-pages-heading">
@@ -104,8 +103,8 @@ image_alt: "Site map - Bitcoin FilmFest share card"
     </section>
   </div>
   <section class="sitemap-exclusions" aria-labelledby="sitemap-legacy-heading">
-    <h2 id="sitemap-legacy-heading">Legacy routes &amp; migration</h2>
-    <p>Old public URLs are preserved where a redirect is in place. Other historic routes are mapped to the current page or collection; private source material is not listed.</p>
+    <h2 id="sitemap-legacy-heading">Legacy routes</h2>
+    <p>Old public URLs are preserved where a redirect is in place.</p>
     {% assign redirect_pages = site.pages | sort: 'url' %}
     <h3>Redirects</h3>
     <ol class="sitemap-redirects">
@@ -115,18 +114,5 @@ image_alt: "Site map - Bitcoin FilmFest share card"
         {% endif %}
       {% endfor %}
     </ol>
-    <h3>Folded into current pages</h3>
-    <ol class="sitemap-planned">
-      {% for item in site.data.sitemap.legacy_reconciliation.fold_into_existing_hubs_or_editions %}
-        <li><span class="route-planned"><span>{{ item.routes | join: ', ' | escape }}</span></span><span class="route-state">{{ item.action | escape }}</span><span class="sitemap-destination">{{ item.destination | escape }}</span></li>
-      {% endfor %}
-    </ol>
-    <h3>Still to review</h3>
-    <ol class="sitemap-planned">
-      {% for item in site.data.sitemap.legacy_reconciliation.separate_pages_worth_migrating %}
-        <li><span class="route-planned"><span>{{ item.routes | join: ', ' | escape }}</span></span><span class="route-state">{{ item.action | escape }}</span><span class="sitemap-destination">{{ item.destination | escape }}</span></li>
-      {% endfor %}
-    </ol>
-    <p class="sitemap-source-note">Route inventory: <a href="https://github.com/itstomekk/bitcoinfilmfest-com/blob/main/SITEMAP-PLAN.md">SITEMAP-PLAN.md</a>. This page lists generated public content, not private working notes or builder tools.</p>
   </section>
 </article>

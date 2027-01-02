@@ -54,7 +54,7 @@ FINANCIAL FALLOUT: The next anthology from [21 Futures](https://21futures.com/) 
 
 1. 🎧 GG (host of [Your Bitcoin Story](https://x.com/YourBTCStory)) with WebWorthy, “[Behind the Lens: Filming Bitcoin’s Untold Stories](https://www.youtube.com/watch?v=OjvZ3un6aPM)”
 2. 🎧 Zack Mahoney ([IndeeHub Studio](https://x.com/indeehub)) in Robin Seyr’s Podcast “[BTC will trigger the BIGGEST Economic Boom EVER](https://www.youtube.com/watch?v=IOl_zS-bfKw)”
-3. 🎧 Alana Mediavialla in The Crypto Radio, “[Dirty Coin: Bitcoin Mining Is Not The Villain—It’s The Fix](https://thecryptoradio.com/Dirty-Coin-Bitcoin-mining-is-not-the-villain-it-s-the-fix)”
+3. 🎧 Alana Mediavialla in The Crypto Radio, “[Dirty Coin: Bitcoin Mining Is Not The Villain—It’s The Fix](https://web.archive.org/web/20250218070009/https://thecryptoradio.com/Dirty-Coin-Bitcoin-mining-is-not-the-villain-it-s-the-fix)”
 
 — **Rediscover: Classics for freedom fighters** —
 
