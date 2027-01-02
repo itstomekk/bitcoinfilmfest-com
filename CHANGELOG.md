@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Bitcoin Video Magazine: all issues linked
+
+- Added Issue #2.5 and linked every issue title to its YouTube upload.
+
 ## 2027-01-01 — Article: Bitcoin cinema in 2026
 
 - New article `/reel/bitcoin-cinema-2026/`: the year in Bitcoin films, with film-industry numbers from Stephen Follows and Stat Significant, two charts and its own share card.
