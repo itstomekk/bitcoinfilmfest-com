@@ -2,6 +2,12 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2027-01-01 — Venue block with map and logo, film submissions open, one contact e-mail
+
+- `/27/`: Kinoteka logo, smaller address, full-width map in site colours.
+- Film submissions shown as open on a rolling basis (form or e-mail) on `/27/`, the press FAQ and `llms.txt`.
+- Public contact address is hello@bitcoinfilmfest.com.
+
 ## 2027-01-01 — Audit fixes: venue and hotel on /27/, footer links, feed, dead links, speed
 
 - `/27/`: venue address with an OpenStreetMap map and Google Maps link, recommended hotel (Mercure Warszawa Centrum), a short code of conduct and press material links.

@@ -14,7 +14,7 @@ logo: "/assets/images/brand/bff-logo-mark-white.png"
 twitter:
   username: "bitcoinfilmfest"
 
-contact_email: "info@bitcoinfilmfest.com"
+contact_email: "hello@bitcoinfilmfest.com"
 # Home page "Join filmmakers" button: the public Google Form "Artists' submissions".
 # If this is emptied the button falls back to /join/.
 join_filmmakers_url: "https://docs.google.com/forms/d/e/1FAIpQLSc82TqzPmlC0YO0XiUzkxPrhQZddr0NKO62fI37buGeVpShBQ/viewform"

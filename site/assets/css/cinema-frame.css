@@ -8166,9 +8166,13 @@ html.sup-open { overflow: hidden; }
 /* ===== BFF'27 venue, map and press list ===== */
 .bff27-venue { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(var(--space-xl), 6vw, var(--space-4xl)); align-items: start; }
 .bff27-address { font-style: normal; font-size: var(--text-lg); margin-block-end: var(--space-md); }
-.bff27-venue .bff27-subhead { margin-block-start: var(--space-2xl); }
-.bff27-map { min-width: 0; }
-.bff27-map iframe { display: block; width: 100%; aspect-ratio: 4 / 3; border: 0; background: var(--color-paper); }
+.bff27-venue .bff27-subhead { margin-block-start: 0; }
+.bff27-map { margin-block-start: var(--space-2xl); background: var(--color-paper); isolation: isolate; position: relative; }
+/* OpenStreetMap tinted to the cinema navy and orange. */
+.bff27-map iframe { display: block; width: 100%; height: clamp(320px, 46vw, 560px); border: 0; filter: grayscale(1) invert(0.92) sepia(0.55) hue-rotate(182deg) saturate(2.6) brightness(0.95) contrast(1.05); }
+.bff27-map::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(247, 147, 26, 0.16), rgba(20, 40, 120, 0.12)); pointer-events: none; }
+.bff27-venue-logo { display: block; width: min(220px, 70%); height: auto; margin: 0 0 var(--space-lg); }
+.bff27-venue .bff27-address { font-size: 0.875rem; line-height: 1.6; }
 .bff27-press li { margin-block-end: var(--space-xs); }
 @media (max-width: 820px) { .bff27-venue { grid-template-columns: minmax(0, 1fr); } }
 
@@ -8183,3 +8187,5 @@ html.sup-open { overflow: hidden; }
 .trailer-facade span { position: absolute; top: 35%; left: 50%; translate: -50% -50%; padding: var(--space-sm) var(--space-lg); background: rgb(0 0 0 / 0.78); color: #fff; font-family: var(--font-display); font-size: var(--text-md); white-space: nowrap; }
 .trailer-facade:hover span, .trailer-facade:focus-visible span { background: var(--color-accent); color: #000; }
 .cinema-episodes-screen iframe[hidden] { display: none; }
+/* The map spans the whole visible screen, like the trailers. */
+.bff27-band .bff27-map { margin-inline: calc(50% - 50vw + var(--frame-side)); }
