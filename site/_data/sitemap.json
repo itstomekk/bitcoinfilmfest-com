@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2027-01-01",
   "summary": {
-    "generated_routes": 276,
-    "public_indexable_routes": 236,
+    "generated_routes": 281,
+    "public_indexable_routes": 238,
     "shared_core_pages": 23,
-    "film_profiles": 78,
+    "film_profiles": 79,
     "company_profiles": 21,
     "people_profiles": 45,
     "newsletter_pages": 0,
-    "reel_pages": 30,
+    "reel_pages": 31,
     "press_room_pages": 34,
     "presskit_pages": 1,
-    "compatibility_redirects": 37,
+    "compatibility_redirects": 38,
     "builder_only_routes": 2,
     "legacy_planned_rows": 48,
     "legacy_redirect_candidates": 0,
     "excluded_or_separate": 4
   },
   "count_notes": [
-    "Generated routes = 23 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 21 company profiles + 45 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 276.",
-    "Public/indexable routes = 236; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 236 pages plus 2 PDFs (238 entries).",
-    "The 150 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-29 production-config build."
+    "Generated routes = 23 shared/core pages (including this site map) + 38 compatibility redirects + 79 film profiles + 21 company profiles + 45 filmmaker profiles + 31 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 2 unlisted noindex thank-you pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 281.",
+    "Public/indexable routes = 238; excludes 38 noindex compatibility redirects, /effect-lab/, /lab/seats/, /thanks/, /sponsors/thank-you/, and the generated /404.html error page. The generated sitemap.xml lists these 238 pages plus 2 PDFs (240 entries).",
+    "The _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2027-01-01 production-config build."
   ],
   "categories": [
     {
@@ -53,7 +53,7 @@
         {"route": "/reel/", "title": "Reel", "source": "site/reel.md", "status": "implemented"},
         {"route": "/partners/", "title": "Partners", "source": "site/partners.md", "status": "implemented"},
         {"route": "/sponsor/", "title": "Become a Friend", "source": "site/sponsor.md", "status": "implemented", "note": "Stub page; linked only from existing /26/ Friends CTAs, not from primary nav."},
-        {"route": "/thanks/", "title": "Thanks", "source": "site/thanks.md", "status": "implemented"},
+        {"route": "/thanks/", "title": "Thanks", "source": "site/thanks.md", "status": "implemented", "note": "noindex, not in sitemap.xml."},
         {"route": "/sitemap/", "title": "Site map", "source": "site/sitemap.md", "status": "implemented", "note": "Generated from Jekyll pages and collections; linked only from the footer."}
       ]
     },
@@ -74,7 +74,7 @@
       "name": "Cinema profiles",
       "status": "current",
       "pages": [
-        {"route": "/cinema/films/<slug>/", "title": "78 film profiles", "source": "site/_films/", "status": "implemented", "count": 78},
+        {"route": "/cinema/films/<slug>/", "title": "79 film profiles", "source": "site/_films/", "status": "implemented", "count": 79},
         {"route": "/cinema/companies/<slug>/", "title": "21 company profiles", "source": "site/_companies/", "status": "implemented", "count": 21},
         {"route": "/cinema/people/<slug>/", "title": "45 filmmaker profiles", "source": "site/_people/", "status": "implemented", "count": 45}
       ]

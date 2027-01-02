@@ -24,7 +24,7 @@ MIN_BYTES = 120_000      # smaller originals are not worth a variant
 MIN_WIDTH = 900          # nor are originals this narrow
 WIDTHS = (640, 1280)
 GALLERY = set()          # thumbnails only: the repo does not need a second copy of every photo
-STATIC_PAGES = ("23.md", "24.md", "bff25.md", "cinema.md")
+STATIC_PAGES = ("23.md", "24.md", "bff25.md", "cinema.md", "gallery.md")
 IMG_RE = re.compile(r"""<img\s+[^>]*?src="\{\{\s*'(/[^']+)'\s*\|\s*relative_url\s*\}\}\"""")
 FILM_RE = re.compile(r"""^\s*(?:-\s*)?(?:poster|path):\s*["']?(/assets/images/cinema/[^"'\s]+)""", re.M)
 
@@ -48,7 +48,7 @@ def collect():
     for page in STATIC_PAGES:
         text = (SITE / page).read_text(encoding="utf-8")
         for m in IMG_RE.finditer(text):
-            add(m.group(1))
+            add(m.group(1), gallery=page == "gallery.md")
     return paths
 
 

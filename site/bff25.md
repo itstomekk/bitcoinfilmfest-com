@@ -17,7 +17,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
       <p class="bff25-title-line">Beyond the Frame</p>
       <p class="bff25-date">22–25 May 2025 · Kinoteka · Warsaw</p>
       <p class="bff25-lede">The third Bitcoin FilmFest brought films, open stages, workshops, pitching, music, parties and Golden Rabbits together in the Palace of Culture and Science.</p>
-      <p class="bff25-archive-note"><strong>Historical page.</strong> This is a local preview assembled from recovered public copy, offline BFF25 material and Wayback references. The festival has already happened; no ticket or VOD sale is active here.</p>
+      <p class="bff25-archive-note"><strong>Historical page.</strong> Assembled from recovered public copy, BFF25 festival material and Wayback references. The festival has already happened; no ticket or VOD sale is active here.</p>
     </div>
     <figure class="bff25-poster">
       <img src="{{ '/25/25-assets/bff25-poster.png' | relative_url }}" srcset="{{ '/25/25-assets/bff25-poster-640w.jpg' | relative_url }} 640w, {{ '/25/25-assets/bff25-poster-1280w.jpg' | relative_url }} 1280w, {{ '/25/25-assets/bff25-poster.png' | relative_url }} 5138w" sizes="(max-width: 1000px) 92vw, 640px" alt="Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinoteka Warsaw" width="5138" height="3090">
@@ -187,7 +187,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
       <section class="bff25-film-notes" aria-labelledby="bff25-features">
         <p class="bff25-subsection-label">Recovered editorial details · part one</p>
         <h3 id="bff25-features">Feature films</h3>
-        <p>The feature source describes these four titles in detail. The film posters were referenced by the public source, but their image files were not present in the offline BFF25 folder, so this local preview keeps the text record without inventing replacement artwork.</p>
+        <p>The feature source describes these four titles in detail. The film posters were referenced by the public source, but their image files were not present in the offline BFF25 folder, so this page keeps the text record without inventing replacement artwork.</p>
 
         <details class="bff25-film" open>
           <summary><span>UNBANKABLE</span><small>Documentary · 67 min · 2024</small></summary>
@@ -291,7 +291,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
         <article>
           <h3>Film &amp; Bitcoin workshops</h3>
           <p>The Community Stage was open to participants and Warsaw locals for film workshops and Bitcoin workshops at Amondo on Friday and Saturday mornings.</p>
-          <img src="{{ '/25/25-assets/photo-143.png' | relative_url }}" srcset="{{ '/25/25-assets/photo-143-640w.jpg' | relative_url }} 640w, {{ '/25/25-assets/photo-143-1280w.jpg' | relative_url }} 1280w, {{ '/25/25-assets/photo-143.png' | relative_url }} 2000w" sizes="(max-width: 1000px) 92vw, 640px" alt="Bitcoin FilmFest 2025 community gathering in Warsaw" width="2000" height="1333">
+          <img src="{{ '/25/25-assets/photo-143.png' | relative_url }}" srcset="{{ '/25/25-assets/photo-143-640w.jpg' | relative_url }} 640w, {{ '/25/25-assets/photo-143-1280w.jpg' | relative_url }} 1280w, {{ '/25/25-assets/photo-143.webp' | relative_url }} 2000w" sizes="(max-width: 1000px) 92vw, 640px" alt="Bitcoin FilmFest 2025 community gathering in Warsaw" width="2000" height="1333">
         </article>
         <article>
           <h3>Parties &amp; satellite events</h3>
@@ -337,7 +337,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
       <details class="bff25-full-album">
         <summary><span>Full event album</span><strong>152 archive frames</strong></summary>
         <div class="bff25-full-album-body">
-          <p class="bff25-archive-note">The MVP now publishes all 152 photographs from the BFF25 event-photo folder as resized, lazy-loaded derivatives. The original delivery archive remains outside Git.</p>
+          <p class="bff25-archive-note">All 152 photographs from the BFF25 event-photo folder.</p>
           <div class="bff25-photo-ledger bff25-photo-ledger--full">
             {% for photo in site.data.bff25_gallery %}
               <figure><img src="{{ photo.path | relative_url }}" {% include responsive-attrs.html path=photo.path sizes="(max-width: 700px) 92vw, 380px" %} alt="{{ photo.alt }}" loading="lazy"><figcaption>{{ photo.caption }}</figcaption></figure>
@@ -447,7 +447,7 @@ image_alt: "Bitcoin FilmFest 2025 poster: Beyond the Frame, 22–25 May, Kinotek
       <ul class="bff25-name-list">
         <li><a href="https://cryptosteel.com/?ref=bitcoinfilmfest" target="_blank" rel="noopener">Cryptosteel</a></li>
         <li><a href="https://www.paywithflash.com/?ref=bitcoinfilmfest" target="_blank" rel="noopener">Flash</a></li>
-        <li><a href="https://www.angor.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener">Angor</a></li>
+        <li><a href="https://angor.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener">Angor</a></li>
         <li><a href="https://liberation.travel/?ref=bitcoinfilmfest" target="_blank" rel="noopener">Liberation Travel</a></li>
         <li><a href="https://ff.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener">FixedFloat</a></li>
         <li><a href="https://stealthex.io/?ref=bitcoinfilmfest" target="_blank" rel="noopener">StealthEX</a></li>

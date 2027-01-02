@@ -5,7 +5,7 @@ nav_label: "Films"
 description: "A curated list of Bitcoin films: documentaries, features, shorts and series, each with director, cast, synopsis and its Bitcoin angle."
 permalink: /cinema/films/
 screen: paper
-hero_image: /assets/images/cinema/films-db/films-db-hero.jpg
+hero_image: /assets/images/cinema/films-db/films-db-hero.webp
 hero_alt: "A wall of Bitcoin film posters from the database"
 image: /assets/images/social/pages/films-og.jpg
 image_alt: "Bitcoin film posters - Bitcoin FilmFest share card"

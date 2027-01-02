@@ -1,6 +1,6 @@
 {% comment %}
-Shared footer. It intentionally contains the newsletter form, social channels, and
-one utility link to the generated site map (not repeated primary navigation).
+Shared footer: newsletter form, social channels, a row of page links that are not in
+the primary navigation, and the utility links.
 The form behavior lives in assets/js/subscribe.js. Keep this footer in the shared layout.
 {% endcomment %}
 <footer class="site-footer" data-site-footer>
@@ -33,6 +33,16 @@ The form behavior lives in assets/js/subscribe.js. Keep this footer in the share
         <button type="submit">Subscribe</button>
         <p data-subscribe-status class="form-status" aria-live="polite"></p>
       </form>
+    </div>
+
+    <div class="footer-links" role="navigation" aria-label="Footer">
+      <a href="{{ '/press-and-media/' | relative_url }}">Press</a>
+      <a href="{{ '/presskit/' | relative_url }}">Press kit</a>
+      <a href="{{ '/partners/' | relative_url }}">Partners</a>
+      <a href="{{ '/sponsor/' | relative_url }}">Become a Friend</a>
+      <a href="{{ '/gallery/' | relative_url }}">Gallery</a>
+      <a href="{{ '/cinema/trailers/' | relative_url }}">Trailers</a>
+      <a href="mailto:{{ site.contact_email }}">Contact</a>
     </div>
 
     <div class="footer-meta">

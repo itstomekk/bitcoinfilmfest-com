@@ -32,6 +32,10 @@
     var src = card.getAttribute('data-episode-embed');
     if (autoplay) src += (src.indexOf('?') === -1 ? '?' : '&') + (src.indexOf('youtube') === -1 ? 'autoplay=2' : 'autoplay=1');
     frame.setAttribute('src', src);
+    // Click-to-load players start with a still picture instead of the iframe.
+    var facade = player.querySelector('[data-episode-load]');
+    if (facade) facade.remove();
+    frame.hidden = false;
     frame.setAttribute('title', (frame.getAttribute('data-episode-series') || 'Episode') + ', ' + (frame.getAttribute('data-episode-word') || 'transmission') + ' ' +
       card.getAttribute('data-episode-number') + ': ' + card.getAttribute('data-episode-name'));
 
@@ -72,6 +76,14 @@
     var players = document.querySelectorAll('[data-episode-player]');
     Array.prototype.forEach.call(players, function (player) {
       updateSteps(player, current(player), cards(player).length);
+      // YouTube serves a 120px grey picture when a video has no large thumbnail.
+      var still = player.querySelector('[data-episode-load] img[data-fallback]');
+      if (!still) return;
+      var swap = function () {
+        if (still.naturalWidth <= 120 && still.src !== still.dataset.fallback) still.src = still.dataset.fallback;
+      };
+      if (still.complete) swap(); else still.addEventListener('load', swap, { once: true });
+      still.addEventListener('error', swap, { once: true });
     });
   }
 
@@ -85,9 +97,17 @@
       return;
     }
 
+    var plain = !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0);
+    if (event.target.closest('[data-episode-load]')) {
+      if (!plain) return;
+      event.preventDefault();
+      play(player, current(player), true);
+      return;
+    }
+
     var card = event.target.closest('[data-episode-embed]');
     if (!card) return;
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    if (!plain) return;
     event.preventDefault();
     play(player, cards(player).indexOf(card), true);
     var screen = player.querySelector('.cinema-episodes-screen');

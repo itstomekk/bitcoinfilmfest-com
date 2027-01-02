@@ -17,7 +17,7 @@ studio: "Ankaboot Productions"
 company: null
 country: "USA"
 runtime: 79
-poster: "/assets/images/cinema/films/aimy-in-a-cage-poster.png"
+poster: "/assets/images/cinema/films/aimy-in-a-cage-poster.jpg"
 poster_alt: "Portrait sepia film poster for Aimy in a Cage, showing a solemn young woman with tear-like black makeup within a circular textured frame, with cast credits above and the title below."
 poster_credit: "Courtesy of Hooroo Jackson"
 poster_source: "Official Aimy in a Cage poster embedded on Hooroo Jackson's filmmaker page"

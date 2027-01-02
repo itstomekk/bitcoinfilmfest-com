@@ -687,12 +687,6 @@
   w: 308
   h: 200
   s: 12
-- slug: exch
-  name: "Exch"
-  url: "https://exch.cx"
-  kind: patron
-  role: "Sponsor"
-  editions: [24]
 - slug: keychainx
   name: "KeychainX"
   url: "https://keychainx.io"

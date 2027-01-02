@@ -30,7 +30,7 @@ GENESIS BLOCK — permissionless street art turning cities into canvases of prot
 
 — **Bitcoin Cinema: Reels to Keep an Eye On** —
 
-🎞️ **GET ON THE MISSION:** [Short film documenting](https://www.youtube.com/watch?v=125lp2jTzeM) how the [Bitcoin Veterans](https://x.com/BitcoinVeterans) took their movement to the next level. Discussions on financial and personal sovereignty, plus an invitation to the upcoming event in [Alaska](https://bitcoinalaska.org).
+🎞️ **GET ON THE MISSION:** [Short film documenting](https://www.youtube.com/watch?v=125lp2jTzeM) how the [Bitcoin Veterans](https://x.com/BitcoinVeterans) took their movement to the next level. Discussions on financial and personal sovereignty, plus an invitation to the upcoming event in Alaska.
 
 🎞️ **CYPHERPUNKS WRITE CODE:** A great topic to revisit through a four-part [documentary series](https://www.youtube.com/playlist?list=PLBuns9Evn1w-T2RwqMhUnTZbTTe-M-g42), presenting the epic movement that played a key role in the creation of Bitcoin, WikiLeaks, and more.
 

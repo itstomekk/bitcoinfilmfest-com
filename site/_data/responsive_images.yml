@@ -2085,6 +2085,150 @@
   - {path: "/25/25-assets/powies-2-640w.jpg", w: 640}
   - {path: "/25/25-assets/powies-2-1280w.jpg", w: 1280}
   - {path: "/25/25-assets/powies-2.png", w: 2314}
+"/26/26-assets/photos/bff23-1.jpg":
+  - {path: "/26/26-assets/photos/bff23-1-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-1.jpg", w: 1152}
+"/26/26-assets/photos/bff23-2.jpg":
+  - {path: "/26/26-assets/photos/bff23-2-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-2.jpg", w: 1600}
+"/26/26-assets/photos/bff23-3.jpg":
+  - {path: "/26/26-assets/photos/bff23-3-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-3.jpg", w: 1600}
+"/26/26-assets/photos/bff23-4.jpg":
+  - {path: "/26/26-assets/photos/bff23-4-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-4.jpg", w: 1600}
+"/26/26-assets/photos/bff23-5.jpg":
+  - {path: "/26/26-assets/photos/bff23-5-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-5.jpg", w: 1600}
+"/26/26-assets/photos/bff23-6.jpg":
+  - {path: "/26/26-assets/photos/bff23-6-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-6.jpg", w: 1600}
+"/26/26-assets/photos/bff23-7.jpg":
+  - {path: "/26/26-assets/photos/bff23-7-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-7.jpg", w: 1152}
+"/26/26-assets/photos/bff23-9.jpg":
+  - {path: "/26/26-assets/photos/bff23-9-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff23-9.jpg", w: 1600}
+"/26/26-assets/photos/bff25-108.jpg":
+  - {path: "/26/26-assets/photos/bff25-108-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-108.jpg", w: 1600}
+"/26/26-assets/photos/bff25-126.jpg":
+  - {path: "/26/26-assets/photos/bff25-126-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-126.jpg", w: 1600}
+"/26/26-assets/photos/bff25-143.jpg":
+  - {path: "/26/26-assets/photos/bff25-143-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-143.jpg", w: 1600}
+"/26/26-assets/photos/bff25-23.jpg":
+  - {path: "/26/26-assets/photos/bff25-23-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-23.jpg", w: 1600}
+"/26/26-assets/photos/bff25-27.jpg":
+  - {path: "/26/26-assets/photos/bff25-27-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-27.jpg", w: 1600}
+"/26/26-assets/photos/bff25-68.jpg":
+  - {path: "/26/26-assets/photos/bff25-68-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-68.jpg", w: 1600}
+"/26/26-assets/photos/bff25-72.jpg":
+  - {path: "/26/26-assets/photos/bff25-72-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-72.jpg", w: 1600}
+"/26/26-assets/photos/bff25-76.jpg":
+  - {path: "/26/26-assets/photos/bff25-76-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-76.jpg", w: 1600}
+"/26/26-assets/photos/bff25-hero.jpg":
+  - {path: "/26/26-assets/photos/bff25-hero-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/bff25-hero.jpg", w: 2000}
+"/26/26-assets/photos/e24-01.jpg":
+  - {path: "/26/26-assets/photos/e24-01-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-01.jpg", w: 960}
+"/26/26-assets/photos/e24-02.jpg":
+  - {path: "/26/26-assets/photos/e24-02-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-02.jpg", w: 1600}
+"/26/26-assets/photos/e24-03.jpg":
+  - {path: "/26/26-assets/photos/e24-03-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-03.jpg", w: 1600}
+"/26/26-assets/photos/e24-05.jpg":
+  - {path: "/26/26-assets/photos/e24-05-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-05.jpg", w: 960}
+"/26/26-assets/photos/e24-06.jpg":
+  - {path: "/26/26-assets/photos/e24-06-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-06.jpg", w: 1600}
+"/26/26-assets/photos/e24-07.jpg":
+  - {path: "/26/26-assets/photos/e24-07-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-07.jpg", w: 1600}
+"/26/26-assets/photos/e24-08.jpg":
+  - {path: "/26/26-assets/photos/e24-08-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-08.jpg", w: 1067}
+"/26/26-assets/photos/e24-09.jpg":
+  - {path: "/26/26-assets/photos/e24-09-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-09.jpg", w: 1600}
+"/26/26-assets/photos/e24-10.jpg":
+  - {path: "/26/26-assets/photos/e24-10-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-10.jpg", w: 1067}
+"/26/26-assets/photos/e24-11.jpg":
+  - {path: "/26/26-assets/photos/e24-11-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-11.jpg", w: 1067}
+"/26/26-assets/photos/e24-12.jpg":
+  - {path: "/26/26-assets/photos/e24-12-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-12.jpg", w: 1600}
+"/26/26-assets/photos/e24-13.jpg":
+  - {path: "/26/26-assets/photos/e24-13-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-13.jpg", w: 1600}
+"/26/26-assets/photos/e24-14.jpg":
+  - {path: "/26/26-assets/photos/e24-14-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-14.jpg", w: 1600}
+"/26/26-assets/photos/e24-15.jpg":
+  - {path: "/26/26-assets/photos/e24-15-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-15.jpg", w: 1600}
+"/26/26-assets/photos/e24-16.jpg":
+  - {path: "/26/26-assets/photos/e24-16-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-16.jpg", w: 1600}
+"/26/26-assets/photos/e24-17.jpg":
+  - {path: "/26/26-assets/photos/e24-17-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-17.jpg", w: 1200}
+"/26/26-assets/photos/e24-18.jpg":
+  - {path: "/26/26-assets/photos/e24-18-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-18.jpg", w: 1600}
+"/26/26-assets/photos/e24-19.jpg":
+  - {path: "/26/26-assets/photos/e24-19-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-19.jpg", w: 1600}
+"/26/26-assets/photos/e24-20.jpg":
+  - {path: "/26/26-assets/photos/e24-20-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-20.jpg", w: 1600}
+"/26/26-assets/photos/e24-21.jpg":
+  - {path: "/26/26-assets/photos/e24-21-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e24-21.jpg", w: 1600}
+"/26/26-assets/photos/e25-01.jpg":
+  - {path: "/26/26-assets/photos/e25-01-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-01.jpg", w: 1600}
+"/26/26-assets/photos/e25-02.jpg":
+  - {path: "/26/26-assets/photos/e25-02-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-02.jpg", w: 1067}
+"/26/26-assets/photos/e25-03.jpg":
+  - {path: "/26/26-assets/photos/e25-03-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-03.jpg", w: 1600}
+"/26/26-assets/photos/e25-04.jpg":
+  - {path: "/26/26-assets/photos/e25-04-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-04.jpg", w: 1600}
+"/26/26-assets/photos/e25-05.jpg":
+  - {path: "/26/26-assets/photos/e25-05-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-05.jpg", w: 1600}
+"/26/26-assets/photos/e25-06.jpg":
+  - {path: "/26/26-assets/photos/e25-06-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-06.jpg", w: 1600}
+"/26/26-assets/photos/e25-07.jpg":
+  - {path: "/26/26-assets/photos/e25-07-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-07.jpg", w: 1600}
+"/26/26-assets/photos/e25-08.jpg":
+  - {path: "/26/26-assets/photos/e25-08-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-08.jpg", w: 1600}
+"/26/26-assets/photos/e25-09.jpg":
+  - {path: "/26/26-assets/photos/e25-09-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-09.jpg", w: 1600}
+"/26/26-assets/photos/e25-10.jpg":
+  - {path: "/26/26-assets/photos/e25-10-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-10.jpg", w: 1067}
+"/26/26-assets/photos/e25-11.jpg":
+  - {path: "/26/26-assets/photos/e25-11-640w.jpg", w: 640}
+  - {path: "/26/26-assets/photos/e25-11.jpg", w: 1600}
 "/assets/images/brand/bff-rabbit.png":
   - {path: "/assets/images/brand/bff-rabbit-640w.webp", w: 640}
   - {path: "/assets/images/brand/bff-rabbit-1280w.webp", w: 1280}
@@ -2328,9 +2472,9 @@
   - {path: "/assets/images/cinema/films/searching-for-satoshi-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/searching-for-satoshi-poster-1280w.jpg", w: 1280}
   - {path: "/assets/images/cinema/films/searching-for-satoshi-poster.jpg", w: 1600}
-"/assets/images/cinema/films/seeding-bitcoin-poster.png":
+"/assets/images/cinema/films/seeding-bitcoin-poster.jpg":
   - {path: "/assets/images/cinema/films/seeding-bitcoin-poster-640w.jpg", w: 640}
-  - {path: "/assets/images/cinema/films/seeding-bitcoin-poster.png", w: 1295}
+  - {path: "/assets/images/cinema/films/seeding-bitcoin-poster.jpg", w: 1295}
 "/assets/images/cinema/films/self-custody-poster.jpg":
   - {path: "/assets/images/cinema/films/self-custody-poster-640w.jpg", w: 640}
   - {path: "/assets/images/cinema/films/self-custody-poster.jpg", w: 1200}

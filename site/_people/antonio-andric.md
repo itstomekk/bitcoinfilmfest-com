@@ -47,7 +47,6 @@ sources:
     url: "https://stacker.news/items/1408454"
   - label: "Bitcoin Serbia: Upoznajte BitChamler (text for the site credited to toni.ić, Nostr long-form copy, 10 Jan 2026)"
   - label: "Bitcoin Serbia: BitChamler series, Episode 2 summary (7 Jan 2026)"
-    url: "https://bitcoin-serbia.npub.pro/post/lrrbg526rzebjzqwu28xp/"
   - label: "IMDb: Antonio Andric (alternative name Antonio Toni Andric, nickname Toni; sound department credits)"
     url: "https://www.imdb.com/name/nm8271391/"
   - label: "TMDB: Antonio Toni Andrić (sound designer, sound editor, foley)"

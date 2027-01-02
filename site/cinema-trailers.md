@@ -19,11 +19,15 @@ screen: paper
 
   <section class="cinema-episodes" id="watch" aria-label="Trailer player" data-episode-player>
     <div class="cinema-episodes-screen">
+      <a class="trailer-facade" data-episode-load href="https://www.youtube.com/watch?v={{ first.id }}" target="_blank" rel="noopener noreferrer" aria-label="Play {{ first.title | escape }}: {{ first.kind | escape }}">
+        <img src="https://i.ytimg.com/vi/{{ first.id }}/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/{{ first.id }}/hqdefault.jpg" alt="" width="1280" height="720">
+        <span aria-hidden="true">▶ Play</span>
+      </a>
       <iframe
+        hidden
         data-episode-frame
         data-episode-series="Trailer"
         data-episode-word="number"
-        src="https://www.youtube-nocookie.com/embed/{{ first.id }}"
         title="{{ first.title | escape }}: {{ first.kind | escape }}"
         referrerpolicy="strict-origin-when-cross-origin"
         allow="autoplay; encrypted-media; fullscreen; picture-in-picture"

@@ -295,7 +295,7 @@ image_alt: "PoWies 2025 — POW! Bitcoin AD Awards artwork, Bitcoin FilmFest, Wa
           <p>Bitcoin FilmFest reserves the right to modify eligibility, categories, or award amounts with reasonable notice to entrants, except in unforeseen circumstances.</p>
 
           <h3>Contact</h3>
-          <p>For questions or support, email: <a href="mailto:info@bitcoinfilmfest.com">info@bitcoinfilmfest.com</a></p>
+          <p>For questions or support, email: <a href="mailto:hello@bitcoinfilmfest.com">hello@bitcoinfilmfest.com</a></p>
         </div>
       </details>
     </div>
