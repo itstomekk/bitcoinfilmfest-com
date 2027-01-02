@@ -37,6 +37,8 @@ official_links:
     url: "https://www.youtube.com/watch?v=ylzQRP1QWr0"
   - label: "Issue #2, Future Primitive, on YouTube (re-edit)"
     url: "https://www.youtube.com/watch?v=tgXR7auFX4s"
+  - label: "Issue #2.5, To the Moon with The Lunas, on YouTube"
+    url: "https://www.youtube.com/watch?v=cy5_wi_cTmg"
   - label: "Issue #3, Beans & Rice, on YouTube"
     url: "https://www.youtube.com/watch?v=wkOLBUg3Cck"
   - label: "Festival segment made for Bitcoin FilmFest 2026, on YouTube"
@@ -79,9 +81,10 @@ Each episode is an Issue of about 60 minutes by the official site's spec; on You
 
 ## Issues
 
-- **Issue #1, "The Genesis Issue"** premiered on YouTube on January 3, 2026.
-- **Issue #2, "Future Primitive"** is also on the official site. The YouTube upload is labelled a re-imagined re-edit and is dated May 16, 2026; an earlier release date for the first cut was not found.
-- **Issue #3, "Beans & Rice"** premiered on YouTube on December 12, 2026 and runs 83 minutes. Its chapters include Coldcard security lessons, a solo mining app, the Byzantine Generals problem, BitDevs in Mexico City and "The Mexican Magician", a profile of Josh. [Watch Issue #3](https://www.youtube.com/watch?v=wkOLBUg3Cck).
+- **[Issue #1, "The Genesis Issue"](https://www.youtube.com/watch?v=ylzQRP1QWr0)** premiered on YouTube on January 3, 2026.
+- **[Issue #2, "Future Primitive"](https://www.youtube.com/watch?v=tgXR7auFX4s)** is also on the official site. The YouTube upload is labelled a re-imagined re-edit and is dated May 16, 2026; an earlier release date for the first cut was not found.
+- **[Issue #2.5, "To the Moon with The Lunas"](https://www.youtube.com/watch?v=cy5_wi_cTmg)** is a podcast special uploaded on November 23, 2026.
+- **[Issue #3, "Beans & Rice"](https://www.youtube.com/watch?v=wkOLBUg3Cck)** premiered on YouTube on December 12, 2026 and runs 83 minutes. Its chapters include Coldcard security lessons, a solo mining app, the Byzantine Generals problem, BitDevs in Mexico City and "The Mexican Magician", a profile of Josh.
 
 ## The Bitcoin Motorcycle Diaries
 
